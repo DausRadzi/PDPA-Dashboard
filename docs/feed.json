@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:23:45.866431+00:00",
+ "generated": "2026-11-29T19:13:57.175889+00:00",
  "items": [
   {
    "id": "c377877369be",
@@ -3667,7 +3667,7 @@
    "approx": true,
    "v": 2,
    "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "047abf4787c0"
+   "story": "98f3f14c2d64"
   },
   {
    "id": "41e21736403d",
@@ -3691,7 +3691,7 @@
    "approx": true,
    "v": 2,
    "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "e67e31c7223b"
+   "story": "41e21736403d"
   },
   {
    "id": "18b4ded9d89a",
@@ -3714,116 +3714,6 @@
    "v": 2,
    "first_seen": "2026-10-02T02:08:16.107722+00:00",
    "story": "18b4ded9d89a"
-  },
-  {
-   "id": "ac303f4291f7",
-   "title": "cimbsecurities.com listed by inc ransom ransomware group",
-   "url": "https://www.ransomlook.io/group/inc%20ransom",
-   "source": "RansomLook (MY filter)",
-   "type": "Tracker",
-   "trust": "Actor claim",
-   "date": "2026-08-31T16:31:28.194477+00:00",
-   "snippet": "",
-   "score": 4,
-   "reasons": [
-    "Malaysian organisation"
-   ],
-   "lang": "EN",
-   "group": "incransom",
-   "victim": "cimbsecurities.com",
-   "site": "cimbsecurities.com",
-   "sector": "",
-   "v": 2,
-   "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "e67e31c7223b"
-  },
-  {
-   "id": "9560dc71eb1d",
-   "title": "EP Manufacturing Bhd listed by the gentlemen ransomware group",
-   "url": "https://www.ransomlook.io/group/the%20gentlemen",
-   "source": "RansomLook (MY filter)",
-   "type": "Tracker",
-   "trust": "Actor claim",
-   "date": "2026-08-31T13:50:15.628428+00:00",
-   "snippet": "",
-   "score": 4,
-   "reasons": [
-    "Malaysian organisation"
-   ],
-   "lang": "EN",
-   "group": "thegentlemen",
-   "victim": "EP Manufacturing Bhd",
-   "site": "",
-   "sector": "",
-   "v": 2,
-   "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "047abf4787c0"
-  },
-  {
-   "id": "047abf4787c0",
-   "title": "EP Manufacturing Bhd listed by thegentlemen ransomware group",
-   "url": "https://www.ransomware.live/group/thegentlemen",
-   "source": "ransomware.live search: malaysia",
-   "type": "Tracker",
-   "trust": "Actor claim",
-   "date": "2026-08-31T12:04:38.545752+00:00",
-   "snippet": "epmb.com.my zoominfo.com/c/ep-manufacturing-bhd/372140192 EPMB (7773, Bursa Malaysia) — Malaysian auto manufacturer, operating since 1982. Formerly made parts for Proton, Perodua, Honda, Toyota. Now assembles complete ca",
-   "score": 6,
-   "reasons": [
-    "Malaysian company name or .my domain"
-   ],
-   "lang": "EN",
-   "group": "thegentlemen",
-   "victim": "EP Manufacturing Bhd",
-   "site": "epmb.com.my",
-   "sector": "Manufacturing",
-   "v": 2,
-   "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "047abf4787c0"
-  },
-  {
-   "id": "18f865183b5f",
-   "title": "cimbsecurities.com listed by incransom ransomware group",
-   "url": "https://cti.fyi/",
-   "source": "CTI.FYI (MY filter)",
-   "type": "Tracker",
-   "trust": "Actor claim",
-   "date": "2026-08-31T12:02:14.276882+00:00",
-   "snippet": "",
-   "score": 4,
-   "reasons": [
-    "Malaysian organisation"
-   ],
-   "lang": "EN",
-   "group": "incransom",
-   "victim": "cimbsecurities.com",
-   "site": "cimbsecurities.com",
-   "sector": "",
-   "v": 2,
-   "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "e67e31c7223b"
-  },
-  {
-   "id": "e67e31c7223b",
-   "title": "cimbsecurities.com listed by incransom ransomware group",
-   "url": "https://www.ransomware.live/group/incransom",
-   "source": "ransomware.live victims (MY)",
-   "type": "Tracker",
-   "trust": "Actor claim",
-   "date": "2026-08-31T12:01:56.658064+00:00",
-   "snippet": "Bank",
-   "score": 6,
-   "reasons": [
-    "Country = MY per tracker"
-   ],
-   "lang": "EN",
-   "group": "incransom",
-   "victim": "cimbsecurities.com",
-   "site": "cimbsecurities.com",
-   "sector": "Financial Services",
-   "v": 2,
-   "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "e67e31c7223b"
   }
  ],
  "health": [
@@ -3833,7 +3723,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -3841,7 +3731,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -3849,7 +3739,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -3857,15 +3747,15 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -3873,7 +3763,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -3881,7 +3771,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -3889,7 +3779,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -3912,7 +3802,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-11-09T06:29:11.579296+00:00"
   },
   {
@@ -3921,7 +3811,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "The Record",
@@ -3929,7 +3819,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -3937,7 +3827,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "The Hacker News",
@@ -3945,7 +3835,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -3953,7 +3843,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -3961,31 +3851,31 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
    "type": "Tracker",
    "ok": true,
-   "count": 16,
+   "count": 14,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
    "type": "Tracker",
    "ok": true,
-   "count": 18,
+   "count": 17,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "ransomware.live victims (MY)",
    "type": "Tracker",
    "ok": true,
-   "count": 30,
+   "count": 28,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -3993,7 +3883,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -4001,7 +3891,7 @@
    "ok": true,
    "count": 6,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -4009,15 +3899,15 @@
    "ok": true,
    "count": 5,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
    "type": "Tracker",
    "ok": true,
-   "count": 16,
+   "count": 15,
    "error": "",
-   "last_ok": "2026-11-29T10:23:45.866431+00:00"
+   "last_ok": "2026-11-29T19:13:57.175889+00:00"
   }
  ],
  "cases": {},
