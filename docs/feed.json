@@ -1,6 +1,50 @@
 {
- "generated": "2026-12-01T02:02:58.606770+00:00",
+ "generated": "2026-12-01T19:16:19.102012+00:00",
  "items": [
+  {
+   "id": "5b1b6e941e1e",
+   "title": "Mandom (Malaysia) Sdn. Bhd listed by Deadlock ransomware group",
+   "url": "https://www.ransomware.live/group/Deadlock",
+   "source": "ransomware.live search: malaysia",
+   "type": "Tracker",
+   "trust": "Actor claim",
+   "date": "2026-12-01T14:51:00.970350+00:00",
+   "snippet": "Mandom (Malaysia) Sdn. Bhd. is a prominent Malaysian-based marketing and distribution subsidiary of the Japanese cosmetics manufacturer Mandom Corporation . Incorporated in May 1985 and headquartered in Petaling Jaya, Se",
+   "score": 6,
+   "reasons": [
+    "Malaysian company name or .my domain"
+   ],
+   "lang": "EN",
+   "group": "deadlock",
+   "victim": "Mandom (Malaysia) Sdn. Bhd",
+   "site": "",
+   "sector": "Manufacturing",
+   "v": 2,
+   "first_seen": "2026-12-01T19:16:19.102012+00:00",
+   "story": "5b1b6e941e1e",
+   "alerted": true
+  },
+  {
+   "id": "5d059788ae21",
+   "title": "葡眾企業流程管理系統遭網路攻擊，部分會員資料遭未經授權存取",
+   "url": "https://www.ithome.com.tw/news/180913",
+   "source": "ransomware.live cyberattacks (MY)",
+   "type": "Cyberattack log",
+   "trust": "Media report",
+   "date": "2026-11-30T00:00:00+00:00",
+   "snippet": "La filiale Uvaco de la société de produits de santé et de nutrition, Grape King Bio (1707), a été victime d'une attaque réseau anormale ciblant son système de gestion des processus d'entreprise (BPM). Des données de cert",
+   "score": 6,
+   "reasons": [
+    "Country = MY per ransomware.live"
+   ],
+   "lang": "EN",
+   "group": "",
+   "sector": "",
+   "v": 2,
+   "first_seen": "2026-12-01T19:16:19.102012+00:00",
+   "story": "5d059788ae21",
+   "alerted": true
+  },
   {
    "id": "c377877369be",
    "title": "HealthMetrics Sdn Bhd listed by orova ransomware group",
@@ -3723,7 +3767,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -3731,7 +3775,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -3739,15 +3783,15 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "Bing News (EN)",
    "type": "News",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -3755,7 +3799,7 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -3763,7 +3807,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -3771,7 +3815,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -3779,14 +3823,14 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "Reddit r/malaysia",
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-10T17:50:33.773344+00:00"
   },
   {
@@ -3811,7 +3855,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "The Record",
@@ -3819,7 +3863,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -3827,7 +3871,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "The Hacker News",
@@ -3835,7 +3879,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -3843,7 +3887,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -3851,7 +3895,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -3859,7 +3903,7 @@
    "ok": true,
    "count": 14,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -3867,23 +3911,23 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "ransomware.live victims (MY)",
    "type": "Tracker",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
    "type": "Cyberattack log",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -3891,7 +3935,7 @@
    "ok": true,
    "count": 6,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -3899,15 +3943,15 @@
    "ok": true,
    "count": 5,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
    "type": "Tracker",
    "ok": true,
-   "count": 15,
+   "count": 16,
    "error": "",
-   "last_ok": "2026-12-01T02:02:58.606770+00:00"
+   "last_ok": "2026-12-01T19:16:19.102012+00:00"
   }
  ],
  "cases": {},
