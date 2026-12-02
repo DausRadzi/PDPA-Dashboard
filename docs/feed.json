@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-01T19:16:19.102012+00:00",
+ "generated": "2026-12-02T16:06:44.844579+00:00",
  "items": [
+  {
+   "id": "eb66384a789b",
+   "title": "Hino Motors Sales Sdn Bhd listed by the gentlemen ransomware group",
+   "url": "https://www.ransomlook.io/group/the%20gentlemen",
+   "source": "RansomLook (MY filter)",
+   "type": "Tracker",
+   "trust": "Actor claim",
+   "date": "2026-12-02T08:12:28.279434+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "Malaysian organisation"
+   ],
+   "lang": "EN",
+   "group": "thegentlemen",
+   "victim": "Hino Motors Sales Sdn Bhd",
+   "site": "",
+   "sector": "",
+   "v": 2,
+   "first_seen": "2026-12-02T16:06:44.844579+00:00",
+   "story": "eb66384a789b",
+   "alerted": true
+  },
   {
    "id": "5b1b6e941e1e",
    "title": "Mandom (Malaysia) Sdn. Bhd listed by Deadlock ransomware group",
@@ -21,8 +44,8 @@
    "sector": "Manufacturing",
    "v": 2,
    "first_seen": "2026-12-01T19:16:19.102012+00:00",
-   "story": "5b1b6e941e1e",
-   "alerted": true
+   "alerted": true,
+   "story": "5b1b6e941e1e"
   },
   {
    "id": "5d059788ae21",
@@ -42,8 +65,8 @@
    "sector": "",
    "v": 2,
    "first_seen": "2026-12-01T19:16:19.102012+00:00",
-   "story": "5d059788ae21",
-   "alerted": true
+   "alerted": true,
+   "story": "5d059788ae21"
   },
   {
    "id": "c377877369be",
@@ -3767,7 +3790,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -3775,7 +3798,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -3783,7 +3806,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -3791,7 +3814,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -3799,7 +3822,7 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -3807,7 +3830,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -3815,7 +3838,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -3823,14 +3846,14 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "Reddit r/malaysia",
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-11-10T17:50:33.773344+00:00"
   },
   {
@@ -3846,7 +3869,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-09T06:29:11.579296+00:00"
   },
   {
@@ -3855,7 +3878,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "The Record",
@@ -3863,7 +3886,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -3871,7 +3894,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "The Hacker News",
@@ -3879,7 +3902,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -3887,7 +3910,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -3895,22 +3918,22 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
    "type": "Tracker",
    "ok": true,
-   "count": 14,
+   "count": 15,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
    "type": "Tracker",
-   "ok": true,
-   "count": 17,
-   "error": "",
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 401: Unauthorized",
    "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
@@ -3919,7 +3942,7 @@
    "ok": true,
    "count": 29,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -3927,7 +3950,7 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -3935,7 +3958,7 @@
    "ok": true,
    "count": 6,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -3943,7 +3966,7 @@
    "ok": true,
    "count": 5,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -3951,7 +3974,7 @@
    "ok": true,
    "count": 16,
    "error": "",
-   "last_ok": "2026-12-01T19:16:19.102012+00:00"
+   "last_ok": "2026-12-02T16:06:44.844579+00:00"
   }
  ],
  "cases": {},
