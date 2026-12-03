@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T16:06:44.844579+00:00",
+ "generated": "2026-12-03T18:09:45.988628+00:00",
  "items": [
   {
    "id": "eb66384a789b",
@@ -21,8 +21,8 @@
    "sector": "",
    "v": 2,
    "first_seen": "2026-12-02T16:06:44.844579+00:00",
-   "story": "eb66384a789b",
-   "alerted": true
+   "alerted": true,
+   "story": "eb66384a789b"
   },
   {
    "id": "5b1b6e941e1e",
@@ -3688,7 +3688,7 @@
    "approx": true,
    "v": 2,
    "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "18b4ded9d89a"
+   "story": "eac4c4cab667"
   },
   {
    "id": "9e5e1ee90a63",
@@ -3711,76 +3711,7 @@
    "approx": true,
    "v": 2,
    "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "18b4ded9d89a"
-  },
-  {
-   "id": "98f3f14c2d64",
-   "title": "EP Manufacturing Bhd listed by thegentlemen ransomware group",
-   "url": "https://socradar.io/free-tools/ransomware-intelligence/victims/ep-manufacturing-bhd-thegentlemen-968768b0",
-   "source": "SOCRadar ransomware (MY)",
-   "type": "Tracker",
-   "trust": "Actor claim",
-   "date": "2026-09-04T02:09:40.020560+00:00",
-   "snippet": "Source: SOCRadar free ransomware tracker. Date is approximate (page shows relative age).",
-   "score": 6,
-   "reasons": [
-    "Country = MY per SOCRadar"
-   ],
-   "lang": "EN",
-   "group": "thegentlemen",
-   "victim": "EP Manufacturing Bhd",
-   "sector": "Manufacturing",
-   "site": "epmb.com.my",
-   "approx": true,
-   "v": 2,
-   "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "98f3f14c2d64"
-  },
-  {
-   "id": "41e21736403d",
-   "title": "CIMB Securities listed by INC Ransom ransomware group",
-   "url": "https://socradar.io/free-tools/ransomware-intelligence/victims/cimb-securities-inc-ransom-16b88106",
-   "source": "SOCRadar ransomware (MY)",
-   "type": "Tracker",
-   "trust": "Actor claim",
-   "date": "2026-09-04T02:09:40.020560+00:00",
-   "snippet": "Source: SOCRadar free ransomware tracker. Date is approximate (page shows relative age).",
-   "score": 9,
-   "reasons": [
-    "Country = MY per SOCRadar",
-    "Watchlist: cimb"
-   ],
-   "lang": "EN",
-   "group": "incransom",
-   "victim": "CIMB Securities",
-   "sector": "Financial Services",
-   "site": "cimbsecurities.com",
-   "approx": true,
-   "v": 2,
-   "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "41e21736403d"
-  },
-  {
-   "id": "18b4ded9d89a",
-   "title": "myglobal.com listed by incransom ransomware group",
-   "url": "https://www.ransomware.live/group/incransom",
-   "source": "ransomware.live search: malaysia",
-   "type": "Tracker",
-   "trust": "Actor claim",
-   "date": "2026-09-03T18:25:31.491703+00:00",
-   "snippet": "My Global Services Sdn Bhd is the first authorized distributor of OLED LiFi in Malaysia, specializing in OLED LiFi technology, mechanical and electrical engineering, as well as civil and construction services. The compan",
-   "score": 6,
-   "reasons": [
-    "Malaysian company name or .my domain"
-   ],
-   "lang": "EN",
-   "group": "incransom",
-   "victim": "myglobal.com",
-   "site": "myglobal.com",
-   "sector": "Other",
-   "v": 2,
-   "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "18b4ded9d89a"
+   "story": "eac4c4cab667"
   }
  ],
  "health": [
@@ -3790,7 +3721,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -3798,15 +3729,15 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "Google News (PDPA)",
    "type": "News",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -3814,15 +3745,15 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
    "ok": true,
-   "count": 4,
+   "count": 2,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -3830,7 +3761,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -3838,7 +3769,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -3846,7 +3777,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -3878,7 +3809,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "The Record",
@@ -3886,7 +3817,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -3894,7 +3825,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "The Hacker News",
@@ -3902,7 +3833,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -3910,7 +3841,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -3918,7 +3849,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -3926,7 +3857,7 @@
    "ok": true,
    "count": 15,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -3940,9 +3871,9 @@
    "name": "ransomware.live victims (MY)",
    "type": "Tracker",
    "ok": true,
-   "count": 29,
+   "count": 28,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -3950,15 +3881,15 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
    "type": "Tracker",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -3966,15 +3897,15 @@
    "ok": true,
    "count": 5,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
    "type": "Tracker",
    "ok": true,
-   "count": 16,
+   "count": 15,
    "error": "",
-   "last_ok": "2026-12-02T16:06:44.844579+00:00"
+   "last_ok": "2026-12-03T18:09:45.988628+00:00"
   }
  ],
  "cases": {},
