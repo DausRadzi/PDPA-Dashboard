@@ -1,6 +1,28 @@
 {
- "generated": "2026-12-04T19:03:31.666876+00:00",
+ "generated": "2026-12-05T01:47:40.018565+00:00",
  "items": [
+  {
+   "id": "0529b9212cb9",
+   "title": "Hino Motors Sales Sdn Bhd listed by thegentlemen ransomware group",
+   "url": "https://www.ransomware.live/group/thegentlemen",
+   "source": "ransomware.live search: malaysia",
+   "type": "Tracker",
+   "trust": "Actor claim",
+   "date": "2026-12-04T19:29:42.478645+00:00",
+   "snippet": "hino.com.my Hino Motors Sales (Malaysia) Sdn. Bhd. (HMSM) — official Malaysian distributor of Hino trucks and buses (part of Toyota Group via Hino Motors Ltd., Japan), established 1977 as a JV (Sarawak Motors Industries ",
+   "score": 6,
+   "reasons": [
+    "Malaysian company name or .my domain"
+   ],
+   "lang": "EN",
+   "group": "thegentlemen",
+   "victim": "Hino Motors Sales Sdn Bhd",
+   "site": "hino.com.my",
+   "sector": "Transportation",
+   "v": 2,
+   "first_seen": "2026-12-05T01:47:40.018565+00:00",
+   "story": "eb66384a789b"
+  },
   {
    "id": "fa779cb60c71",
    "title": "Ransomware Attacks in Malaysia Double in 2026 - www.techbarrista.com",
@@ -53,8 +75,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-11-15T10:53:51.967183+00:00",
-   "story": "76fa69987c36",
-   "alerted": true
+   "alerted": true,
+   "story": "76fa69987c36"
   },
   {
    "id": "eb66384a789b",
@@ -3712,7 +3734,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -3720,7 +3742,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -3728,7 +3750,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -3736,7 +3758,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -3744,7 +3766,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -3752,7 +3774,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -3760,7 +3782,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -3768,7 +3790,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -3800,7 +3822,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "The Record",
@@ -3808,7 +3830,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -3816,7 +3838,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "The Hacker News",
@@ -3824,7 +3846,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -3832,7 +3854,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -3840,7 +3862,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -3848,7 +3870,7 @@
    "ok": true,
    "count": 15,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -3862,9 +3884,9 @@
    "name": "ransomware.live victims (MY)",
    "type": "Tracker",
    "ok": true,
-   "count": 28,
+   "count": 29,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -3872,31 +3894,31 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
    "type": "Tracker",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
    "type": "Tracker",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
    "type": "Tracker",
    "ok": true,
-   "count": 15,
+   "count": 16,
    "error": "",
-   "last_ok": "2026-12-04T19:03:31.666876+00:00"
+   "last_ok": "2026-12-05T01:47:40.018565+00:00"
   }
  ],
  "cases": {},
