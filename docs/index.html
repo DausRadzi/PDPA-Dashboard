@@ -44,9 +44,17 @@ aside section{margin-bottom:28px}aside h2{font:600 17px/1.3 var(--serif);margin:
 .b{display:grid;grid-template-columns:96px 1fr 22px;gap:8px;align-items:center;font-size:13px;margin:5px 0}.b em{font-style:normal;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.b s{display:block;height:8px;border-radius:4px;background:var(--gold);text-decoration:none}.b span{text-align:right}
 .src{display:grid;grid-template-columns:12px 1fr auto;gap:8px;align-items:center;padding:5px 0;border-bottom:1px solid var(--line);font-size:13px}.src i{width:8px;height:8px;border-radius:50%;background:var(--ok)}.src.f i{background:#e5484d}.src.f{color:var(--unv)}.src small{color:var(--mut)}
 [hidden]{display:none!important}.wl{background:var(--gold);color:#3a2800;padding:0 8px;border-radius:9px;font-weight:600;font-size:12px}.meta a{color:var(--off);font-weight:500}
+.role{display:inline-flex;border:1px solid #ffffff55;border-radius:8px;overflow:hidden}.role button{font:inherit;font-size:13px;border:0;background:none;color:#c9d6ee;padding:5px 12px;cursor:pointer}.role button[aria-pressed=true]{background:#fff;color:#13315c;font-weight:600}
+.acts{margin:10px 0 0}.assess{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--bar);background:none;color:var(--bar);border-radius:8px;padding:6px 12px;cursor:pointer}.assess:hover{background:var(--bar);color:var(--paper)}
+dialog{color:var(--ink);background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:20px 22px;width:min(640px,94vw);max-height:90vh;overflow:auto}dialog::backdrop{background:rgba(10,20,40,.55)}
+dialog h2{font:600 22px/1.2 var(--serif);margin:0 0 6px}fieldset{border:0;padding:0;margin:14px 0}legend{font-weight:600;font-size:14px;margin-bottom:6px;padding:0}fieldset label{display:block;padding:3px 0;font-size:14px;cursor:pointer}fieldset input{margin-right:8px}
+.gd{padding:9px 12px;border-left:4px solid var(--tc);background:var(--paper);border-radius:0 6px 6px 0;font-size:14px;margin:8px 0}.gd.off{--tc:var(--off)}.gd.med{--tc:var(--med)}.gd.claim{--tc:var(--claim)}.gd.unv{--tc:var(--unv)}
+.act{display:flex;gap:8px;flex-wrap:wrap}.act button{font:inherit;font-weight:600;border:1px solid var(--bar);background:var(--bar);color:var(--paper);border-radius:8px;padding:8px 16px;cursor:pointer}.act button.sec{background:none;color:var(--ink);border-color:var(--line)}
+.rs{margin-top:18px;border-top:1px solid var(--line);padding-top:14px}.rs h3{margin:0 0 4px;font:600 18px var(--serif)}.lv{display:inline-block;padding:1px 10px;border-radius:10px;color:#fff;font:600 13px var(--sans);margin-left:6px}.lv.High{background:var(--unv)}.lv.Medium{background:#a86400}.lv.Low{background:var(--med)}.lv.Monitor{background:#6b7588}
+.rs ul{padding-left:20px;margin:6px 0}.rs li{margin:5px 0}.rs .sub{margin:8px 0 0}
 .note{font-size:12.5px;color:var(--mut);border-top:1px solid var(--line);padding:16px 0 30px;max-width:80ch}
 </style></head><body>
-<header class="top"><div><span class="brand"><i></i>PDPA Breach Watch</span><span class="live"><b></b><span id="gen">Loading</span></span></div></header>
+<header class="top"><div><span class="brand"><i></i>PDPA Breach Watch</span><span class="role" role="group" aria-label="View"><button data-r="reg">Regulator</button><button data-r="dpo">DPO</button></span><span class="live"><b></b><span id="gen">Loading</span></span></div></header>
 <main class="wrap">
 <section class="hero" id="hero"><h1>Loading the latest stories</h1></section>
 <section class="pulse" aria-label="Stories per day over the last 90 days"><div class="pulse-h"><span>Stories per day, last 90 days</span><span class="key"><span>News and reports</span><span class="g">Ransomware listings</span></span></div><div class="strip" id="strip"></div></section>
@@ -61,7 +69,10 @@ aside section{margin-bottom:28px}aside h2{font:600 17px/1.3 var(--serif);margin:
 <section><h2>Source health</h2><p class="sub" id="hs"></p><div id="hl"></div></section></aside></div>
 <p class="note">Trust levels: Official means a regulator or CERT; Media report means a news outlet; Actor claim is a ransomware group's own listing and is not confirmed; Unverified is social media or forum content. Relevance counts how strongly a story points to Malaysia. The colour stripe on each story shows its trust level. Only titles, links and short snippets are stored, never leaked personal data. Stars and the New marker are saved in this browser only.</p>
 </main>
+<dialog id="dlg"><div id="dlgb"></div></dialog>
 <script>
+// EDIT HERE: legal settings. Check every value against the Personal Data Protection Act 2010 (as amended) and JPDP guidance.
+const SETTINGS={threshold:1000,hours:72,indivDays:7,notice:"Early-warning aid only, not legal advice. Thresholds and deadlines come from the SETTINGS block in this page and must be confirmed against the Personal Data Protection Act 2010 (as amended) and current JPDP guidance."};
 const $=i=>document.getElementById(i),TR={"Official":["off",4],"Media report":["med",3],"Actor claim":["claim",2],"Unverified":["unv",1]},TRK=["Tracker","Cyberattack log"];
 let F={items:[],health:[]},T="All",last=0,stars={};
 try{last=+localStorage.getItem("pbw_last")||0;stars=JSON.parse(localStorage.getItem("pbw_stars")||"{}")}catch(e){}
@@ -93,9 +104,47 @@ $("list").innerHTML=S.map(s=>{const t=s.top,c=TR[s.trust][0],isNew=Date.parse(s.
 return`<article class="st ${c}"><button class="star" data-s="${esc(s.id)}" aria-pressed="${!!stars[s.id]}" aria-label="Star this story">★</button><h3><a href="${safe(t.url)}" target="_blank" rel="noopener">${esc(t.title)}</a></h3>
 <p class="meta">${isNew?'<span class="new">New</span>':""}${s.watch?'<span class="wl">Watchlist</span>':""}<span class="tr">${esc(s.trust)}</span><span>${esc(s.types.join(", "))}</span><span>${ago(s.latest)}</span><span>${s.n} ${s.n>1?"sources":"source"}</span><span>${esc(t.lang)}</span>${F.cases&&F.cases[s.id]?`<a href="https://github.com/${esc(F.repo)}/issues/${F.cases[s.id]}" target="_blank" rel="noopener">Case #${F.cases[s.id]}</a>`:""}</p>
 <p class="why"><span class="meter" title="Relevance score ${t.score}">${[1,2,3,4,5].map(i=>`<u class="${i<=sc?"on":""}"></u>`).join("")}</span><span>Matched on ${esc(t.reasons.join(", "))}</span></p>${t.snippet?`<p class="snip">${esc(t.snippet)}</p>`:""}
-${s.items.length>1?`<details><summary>${s.items.length} mentions</summary>${s.items.map(i=>`<a href="${safe(i.url)}" target="_blank" rel="noopener">${esc(i.source)}: ${esc(i.title)}</a>`).join("")}</details>`:""}</article>`}).join("")||'<div class="empty"><b>No stories match these filters.</b><br>Widen the date range or clear the search to see more.</div>'}
+${s.items.length>1?`<details><summary>${s.items.length} mentions</summary>${s.items.map(i=>`<a href="${safe(i.url)}" target="_blank" rel="noopener">${esc(i.source)}: ${esc(i.title)}</a>`).join("")}</details>`:""}<p class="acts"><button class="assess" data-a="${esc(s.id)}">${role=="reg"?"Assess for follow-up":"Are we affected?"}</button></p></article>`}).join("")||'<div class="empty"><b>No stories match these filters.</b><br>Widen the date range or clear the search to see more.</div>'}
+let role="reg";try{role=localStorage.getItem("pbw_role")||"reg"}catch(e){}
+const setRole=r=>{role=r;try{localStorage.setItem("pbw_role",r)}catch(e){}document.querySelectorAll(".role button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r==r));if(F.items.length)draw()};
+document.querySelector(".role").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setRole(b.dataset.r)});setRole(role);
+const GUIDE={"Official":["Official source. Treat as confirmed and act now.","off"],"Media report":["Reported by the media. Likely real, but look for the organisation's own statement.","med"],"Actor claim":["Unconfirmed claim by the attacker. Verify internally before notifying anyone or saying anything publicly. Claims are often exaggerated or recycled.","claim"],"Unverified":["Unverified social media or forum post. Treat it as a lead only.","unv"]};
+const radios=(n,a,d)=>a.map(([v,l])=>`<label><input type="radio" name="${n}" value="${v}"${v==d?" checked":""}>${l}</label>`).join("");
+function assess(a,reg,s){const t=a.t,sens=t.some(x=>["id","fin","hl","cr"].includes(x)),unkT=!t.length||t.includes("un"),inv=a.i!="n",big=SETTINGS.threshold.toLocaleString();
+const level=!inv?"Monitor":sens&&a.n!="lo"?"High":(sens||a.n=="hi"||unkT)?"Medium":"Low",hot=level=="High"||level=="Medium",st=[];
+const posture=a.c=="yes"?"Treat this as confirmed.":a.c=="no"?"Claim only. Verify before contacting anyone or saying anything publicly.":"Not yet verified. Verify before acting outside your team.";
+if(a.c!="yes")st.push("Verify first: find a second source or the organisation's own statement. Record the link, date, time and who captured it.");
+if(reg){st.push("Identify the organisation, its registered entity and who handles data protection there.");
+if(!inv)st.push("");else if(a.nt=="y")st.push("Compare the notification you received with this story: data types, number of people and timeline.");
+else if(hot)st.push("Check your records. If nothing has been received, prepare an inquiry asking the organisation to confirm the breach and its notification status.");
+else st.push("Keep watching. No action yet unless new reports appear.");
+if(level=="High")st.push("Escalate to your supervisor or case officer and keep a dated log.");
+st.push("Do not download or keep leaked personal data. Record only the facts and where you found them.","Update the case status: New, Verifying, Contacted, Notified, Closed.")}
+else{if(!inv)st.push("No action needed now. Keep watching for updates to this story.");
+else{st.push("Confirm scope with IT or security: which of your systems, accounts or vendor connections could be affected?");
+if(a.i=="v")st.push("Ask the vendor for written incident details: what happened, when, and which of your data was involved.");
+if(hot)st.push("Contain: reset exposed credentials, revoke access tokens and review logs for misuse. Preserve evidence and note the times.");
+st.push("Assess harm: data types, number of people, and whether sensitive data is included.");
+if(level=="High")st.push("Brief management and legal now, and prepare the notifications to the Commissioner and to affected individuals.")}
+st.push("Do not pay or engage with the attackers, and do not download leaked data.","Document every decision and its time.")}
+let dl="";if(reg&&inv&&hot&&a.nt!="y")dl=`Indicative follow-up point: ${new Date(Date.parse(s.first)+SETTINGS.hours*36e5).toLocaleString()} (${SETTINGS.hours} hours after this story was first seen). The legal clock runs from when the organisation became aware, so use this only as a prompt.`;
+if(!reg&&level=="High"&&a.c!="no")dl=`If the breach is confirmed and significant, notification to the Commissioner is expected within ${SETTINGS.hours} hours of becoming aware, and to affected individuals within ${SETTINGS.indivDays} days. Confirm both against the amended PDPA and JPDP guidance.`;
+return{level,posture,steps:st.filter(Boolean),dl,big}}
+function openWz(id){const s=stories().find(x=>x.id==id);if(!s)return;const reg=role=="reg",tr=s.trust,big=SETTINGS.threshold.toLocaleString();
+$("dlgb").innerHTML=`<h2>${reg?"Assess for follow-up":"Are we affected?"}</h2><p class="gd ${GUIDE[tr][1]}">${GUIDE[tr][0]}</p><p class="sub"><b>${esc(s.top.title)}</b></p><form id="wz">
+<fieldset><legend>Confirmed by someone other than the attacker?</legend>${radios("c",[["yes","Yes (the organisation, an official source or credible media)"],["no","No, claim only"],["unk","Not sure"]],tr=="Official"||tr=="Media report"?"yes":"no")}</fieldset>
+<fieldset><legend>${reg?"Are Malaysian data subjects likely involved?":"Is your organisation or a vendor named or likely involved?"}</legend>${reg?radios("i",[["y","Yes"],["p","Probably"],["u","Unknown"]],"p"):radios("i",[["o","Yes, our organisation"],["v","Yes, a vendor or partner"],["u","Not sure"],["n","No"]],"u")}</fieldset>
+<fieldset><legend>Data types at risk</legend>${[["id","Identity (IC, MyKad, passport)"],["fin","Financial"],["hl","Health"],["cr","Login credentials"],["ct","Contact details only"],["un","Unknown"]].map(([v,l])=>`<label><input type="checkbox" name="t" value="${v}">${l}</label>`).join("")}</fieldset>
+<fieldset><legend>Roughly how many people?</legend>${radios("n",[["lo","Under "+big],["hi",big+" or more"],["unk","Unknown"]],"unk")}</fieldset>
+${reg?`<fieldset><legend>Has the organisation notified you?</legend>${radios("nt",[["y","Yes"],["n","No"],["u","Unknown"]],"u")}</fieldset>`:""}
+<div class="act"><button type="submit">Get assessment</button><button type="button" class="sec" id="wzx">Close</button></div></form><div id="res"></div>`;
+$("wzx").onclick=()=>$("dlg").close();
+$("wz").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),r=assess({c:f.get("c"),i:f.get("i"),n:f.get("n"),nt:f.get("nt"),t:f.getAll("t")},reg,s),txt=`${s.top.title}\nPriority: ${r.level}. ${r.posture}\n- ${r.steps.join("\n- ")}${r.dl?"\n"+r.dl:""}\n${SETTINGS.notice}`;
+$("res").innerHTML=`<div class="rs"><h3>Priority<span class="lv ${r.level}">${r.level}</span></h3><p>${esc(r.posture)}</p><h4 style="margin:12px 0 0">Suggested next steps</h4><ul>${r.steps.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${r.dl?`<p class="sub">${esc(r.dl)}</p>`:""}<p class="sub">${esc(SETTINGS.notice)}</p><div class="act" style="margin-top:12px"><button type="button" id="cp">Copy summary</button></div></div>`;
+$("cp").onclick=async function(){try{await navigator.clipboard.writeText(txt);this.textContent="Copied"}catch(x){this.textContent="Copy not allowed here"}};$("res").scrollIntoView({behavior:"smooth",block:"nearest"})};
+$("dlg").showModal()}
 $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){T=b.dataset.t;document.querySelectorAll("#tabs button").forEach(x=>x.setAttribute("aria-pressed",x==b));draw()}});
-$("list").addEventListener("click",e=>{const b=e.target.closest(".star");if(!b)return;const id=b.dataset.s;stars[id]?delete stars[id]:stars[id]=1;try{localStorage.setItem("pbw_stars",JSON.stringify(stars))}catch(x){}draw()});
+$("list").addEventListener("click",e=>{const a=e.target.closest(".assess");if(a){openWz(a.dataset.a);return}const b=e.target.closest(".star");if(!b)return;const id=b.dataset.s;stars[id]?delete stars[id]:stars[id]=1;try{localStorage.setItem("pbw_stars",JSON.stringify(stars))}catch(x){}draw()});
 ["q","rg","tr","mr","nw","sr","ds"].forEach(i=>$(i).addEventListener("input",draw));
 addEventListener("pagehide",()=>{try{localStorage.setItem("pbw_last",Date.now())}catch(e){}});
 </script></body></html>
