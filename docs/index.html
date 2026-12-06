@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ransomware Response Guide – Malaysia</title>
+<title>CyberLah – Ransomware response for Malaysia</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
 <style>
@@ -25,10 +25,10 @@ h1{font:600 clamp(26px,4.6vw,40px)/1.15 var(--serif);margin:0 0 10px;letter-spac
 textarea,input[type=text],input[type=datetime-local],select{width:100%;font:inherit;color:var(--ink);background:var(--surf);border:1px solid var(--line);border-radius:8px;padding:9px}textarea{height:150px;resize:vertical}#rrep{height:300px;font:13px/1.4 ui-monospace,Menlo,monospace}
 .sm{font:inherit;font-size:13px;font-weight:600;border:1px solid var(--bar);background:none;color:var(--bar);border-radius:8px;padding:6px 12px;cursor:pointer;margin-top:8px}.sm:hover{background:var(--bar);color:var(--paper)}
 .mic{font:inherit;font-weight:600;border:2px solid var(--unv);background:none;color:var(--unv);border-radius:24px;padding:8px 18px;cursor:pointer}.mic.on{background:var(--unv);color:#fff}
-.err{color:var(--unv);min-height:1.2em}.tips{columns:2;font-size:13.5px;color:var(--mut);padding-left:18px}@media(max-width:560px){.tips{columns:1}}.rv{display:grid;grid-template-columns:150px 1fr;gap:8px;align-items:center;margin:8px 0;font-size:14px}@media(max-width:560px){.rv{grid-template-columns:1fr}}
+.script p{margin:0 0 8px}.script mark{background:rgba(240,180,41,.35);color:inherit;border-radius:3px;padding:0 3px}.heard{min-height:54px;border:1px dashed var(--line);border-radius:8px;padding:9px;background:var(--surf)}.heard .int{opacity:.55}.err{color:var(--unv);min-height:1.2em}.tips{columns:2;font-size:13.5px;color:var(--mut);padding-left:18px}@media(max-width:560px){.tips{columns:1}}.rv{display:grid;grid-template-columns:150px 1fr;gap:8px;align-items:center;margin:8px 0;font-size:14px}@media(max-width:560px){.rv{grid-template-columns:1fr}}
 @media print{.top,.noprint{display:none}}
 </style></head><body class="v-home">
-<header class="top"><div><span class="brand" data-go="home"><i></i>Ransomware Response Guide</span></div></header>
+<header class="top"><div><span class="brand" data-go="home"><i></i>CyberLah</span></div></header>
 <main>
 <section class="view wrap" id="home"><h1>Hit by ransomware? Find out who to tell, and by when.</h1>
 <p class="lead">This guide helps Malaysian organisations respond to a ransomware attack. Describe what happened by voice or text, answer a few follow-up questions, and get the regulators to notify, the deadlines, what to do right now, and a draft report.</p>
@@ -47,21 +47,22 @@ const RULES=[
  dl:"Within {h} hours. The safe reading is to count from discovery. If late, send written reasons with a timeline of what happened and when.",
  req:[[["pd","y"],["n","hi"]],[["pd","y"],["sens","y"]]],chk:[[["pd","u"]],[["pd","y"],["n","u"]],[["pd","y"],["sens","u"]]],
  reqWhy:"Personal data is involved and either {t}+ people are affected or the data could cause significant harm.",chkWhy:"Not sure about the data, numbers or sensitivity. Find out quickly. If in doubt, notify.",noWhy:"Below the thresholds on your answers. Keep a written record of why you decided this.",
- where:"Prescribed breach notification form (DBN Guidelines, Annex B), by email or hard copy to JPDP."},
+ where:"Prescribed breach notification form (DBN Guidelines, Annex B), by email or hard copy to JPDP.",email:"dbnpdp@pdp.gov.my"},
 {id:"indiv",reg:"Affected individuals (PDPA)",verified:"2026-12-06",dl:"Without unnecessary delay, within {d} days of notifying JPDP.",
  req:[[["pd","y"],["sens","y"],["stolen","y"]]],chk:[[["pd","y"],["n","hi"]],[["pd","y"],["sens","y"]],[["pd","u"]]],
  reqWhy:"Sensitive personal data was stolen, so significant harm is likely.",chkWhy:"Required if significant harm is likely. Decide once you know what was taken.",noWhy:"Significant harm does not look likely on your answers.",where:"A direct, plain-language message to each affected person where practicable."},
 {id:"nacsa",urg:1,reg:"NACSA, Cyber Security Act 2024",verified:"2026-12-06",dl:"Initial notification immediately, further information within 6 hours, then within 14 days.",
  req:[[["ncii","y"]]],chk:[[["ncii","u"]]],reqWhy:"You are a designated NCII entity.",chkWhy:"Confirm with your NCII sector lead whether you are designated.",noWhy:"Applies only to designated NCII entities.",where:"NACSA or your NCII sector lead."},
 {id:"bnm",urg:1,reg:"BNM, Bank Negara Malaysia",verified:null,dl:"Report immediately. Do not wait for your investigation to finish. Confirm the exact channel and template with BNM.",
- req:[[["sector","bank"]]],chk:[],reqWhy:"You are a BNM-regulated institution.",noWhy:"Applies to BNM-regulated institutions.",where:"BNM incident reporting channel."},
+ req:[[["reg","bnm"]],[["reg","both"]]],chk:[[["reg","u"]]],reqWhy:"You are a financial institution regulated by BNM.",chkWhy:"You are not sure who regulates you. Confirm with your compliance team. If BNM regulates you, report immediately.",noWhy:"Applies to financial institutions regulated by BNM.",where:"BNM incident reporting channel.",email:"mylod@bnm.gov.my"},
 {id:"sc",urg:1,reg:"SC, Securities Commission",verified:null,dl:"Report immediately. Do not wait for your investigation to finish. Confirm the exact channel with the SC.",
- req:[[["sector","capital"]]],chk:[],reqWhy:"You are a capital market entity regulated by the SC.",noWhy:"Applies to capital market entities.",where:"SC."},
+ req:[[["reg","sc"]],[["reg","both"]]],chk:[[["reg","u"]]],reqWhy:"You are a capital market entity regulated by the SC.",chkWhy:"You are not sure who regulates you. Confirm with your compliance team. If the SC regulates you, report immediately.",noWhy:"Applies to capital market entities regulated by the SC.",where:"SC."},
 {id:"pdrm",reg:"PDRM, police report",verified:null,dl:"No fixed deadline verified. Do it early.",rec:1,recWhy:"Ransomware is an offence under the Computer Crimes Act. A report helps insurance claims and your evidence trail.",where:"Nearest police station or PDRM commercial crime unit."},
-{id:"c999",reg:"CyberSecurity Malaysia, Cyber999",verified:null,dl:"No fixed deadline. Contact as soon as you can.",rec:1,recWhy:"National incident help channel. Can advise on containment and recovery.",where:"Cyber999 incident reporting."}];
+{id:"c999",reg:"CyberSecurity Malaysia, Cyber999",verified:null,dl:"No fixed deadline. Contact as soon as you can.",rec:1,recWhy:"National incident help channel. Can advise on containment and recovery.",where:"Cyber999 incident reporting.",email:"cyber999@cybersecurity.my"}];
 /* Questions. l = short label, s = prompt shown on the describe screen. */
 const RQ=[
-{id:"sector",l:"Organisation type",s:"What type of organisation you are (bank, insurer, capital market firm, other)",q:"What kind of organisation are you?",help:"This decides which regulators apply. BNM and SC firms must report immediately.",o:[["bank","Bank, insurer, payment or other BNM-regulated firm"],["capital","Capital market firm (SC-regulated)"],["other","Any other business"]]},
+{id:"sector",l:"Organisation type",s:"Financial Institution or Non Financial Institution",q:"What kind of organisation are you?",help:"Financial institutions regulated by BNM or the SC must report immediately.",o:[["fi","Financial Institution"],["nfi","Non Financial Institution"]]},
+{id:"reg",l:"Regulator",s:"Who regulates you",q:"Which regulator supervises you?",help:"Banks, insurers, payment and e-money firms are usually BNM. Brokers and fund managers are usually the SC.",o:[["bnm","BNM (Bank Negara Malaysia)"],["sc","SC (Securities Commission)"],["both","Both BNM and SC"],["u","Not sure"]],skip:s=>s.sector!=="fi"},
 {id:"ncii",l:"NCII designation",s:"Whether you are a designated NCII entity",q:"Are you designated as National Critical Information Infrastructure (NCII)?",help:"Most SMEs are not. You would have been told formally.",o:[["n","No"],["y","Yes"],["u","Not sure"]]},
 {id:"found",l:"Discovered",s:"When you found out (for example, 3am today)",q:"When did you discover the attack?",help:"This starts the countdown. Use your best estimate.",dt:1},
 {id:"scope",l:"What is affected",s:"What is affected (a few computers, a server, most of the network, cloud or email)",q:"What has been affected?",help:"Choose the closest match.",o:[["few","A few computers"],["srv","A server or database"],["most","Most of our network"],["cloud","Cloud or email accounts"]]},
@@ -90,35 +91,46 @@ const rHead=()=>'<h1>Report a ransomware attack</h1>';
 /* Step 1: who */
 function rWho(){$("resp").innerHTML=rHead()+`<div class="pb"><i style="width:4%"></i></div><div class="q">Who is reporting?</div><p class="sub">These go in your draft report. They stay on this page.</p>
 <p class="sub" style="margin:12px 0 3px">Company name</p><input type="text" id="rorg" value="${esc(RS.org||"")}" autocomplete="organization">
-<p class="sub" style="margin:12px 0 3px">Person in charge (name, phone, email)</p><input type="text" id="rcon" value="${esc(RS.contact||"")}">
+<p class="sub" style="margin:12px 0 3px">Person in charge (name, and phone or email)</p><input type="text" id="rcon" value="${esc(RS.contact||"")}">
 <p class="err" id="rerr"></p><button class="big" data-ra="who">Continue</button><p class="noprint"><button class="sm" data-go="home">← Home</button> <button class="sm" data-ra="demo">Try demo: logistics firm hit at 3am</button></p>`}
 /* Step 2: describe, by voice or text */
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-function rDesc(){$("resp").innerHTML=rHead()+`<div class="pb"><i style="width:15%"></i></div><div class="q">Tell us what happened</div><p class="sub">Speak or type, in English or Bahasa Malaysia. We will pick out the answers we can, and ask only about what is missing.</p>
+const rScript=()=>{const n=RS.contact||"[your name]",o=RS.org||"[your company]";return[`Hi, my name is ${n}. I am from ${o}.`,
+`We are a [Financial Institution or Non Financial Institution]. [If financial: we are regulated by BNM, the SC, or both.]`,
+`On [date, like 6/12/2026] at [time, like 3am], we found out that our system has been infected by ransomware.`,
+`What is affected is [a few computers, a server or database, most of our network, or cloud and email accounts]. [We can still run the business, it is partly disrupted, or operations are down.]`,
+`[There is a ransom note, or there is no ransom note.] [We have not contacted the attackers and have not paid anything, or we are in contact with them, or we made a payment.]`,
+`Our backups are [safe and intact, partly affected, or not available].`,
+`The affected systems [do or do not] hold personal data, about [number] people, [including or not including] IC, financial or health information.`,
+`The attackers [did steal data, did not steal data, or we are not sure].`]};
+function rDesc(){const sc=rScript();$("resp").innerHTML=rHead()+`<div class="pb"><i style="width:15%"></i></div><div class="q">Tell us what happened</div><p class="sub">Read the script below out loud, filling in the highlighted parts, or type in your own words. We will pick out the answers we can, and ask only about what is missing.</p>
+<div class="card script">${sc.map(l=>`<p>${esc(l).replace(/\[(.*?)\]/g,"<mark>$1</mark>")}</p>`).join("")}<button class="sm noprint" data-ra="usescript" type="button">Put this script in the box so I can type the blanks</button></div>
 ${SR?`<p><select id="rlang" style="width:auto;margin-right:8px" aria-label="Speaking language"><option value="en-MY">English</option><option value="ms-MY">Bahasa Malaysia</option></select><button class="mic" id="mic" data-ra="mic" type="button">🎤 Start speaking</button> <span class="sub" id="mics"></span></p>
-<p class="sub">Voice input uses your browser’s speech service. In Chrome the audio is sent to Google to turn it into text. Type instead if you prefer.</p>`:'<p class="sub">Voice input is not available in this browser. Please type your description.</p>'}
-<textarea id="rdesc" placeholder="For example: We found out at 3am today that our file server is encrypted. There is a ransom note. Our backups are offline and safe. The server holds about 2,000 customer records with IC numbers...">${esc(RS.desc||"")}</textarea>
-<p class="sub" style="margin:12px 0 4px">Try to mention:</p><ul class="tips">${RQ.map(q=>`<li>${esc(q.s)}</li>`).join("")}</ul>
+<p class="sub">Voice input uses your browser’s speech service. In Chrome the audio is sent to Google to turn it into text. Type instead if you prefer.</p>
+<p class="sub" style="margin:8px 0 3px">Live preview: what the microphone is hearing</p><div class="heard" id="heard" aria-live="polite"><span class="sub">Nothing yet. Press Start speaking.</span></div>`:'<p class="sub">Voice input is not available in this browser. Please type your description.</p>'}
+<p class="sub" style="margin:12px 0 3px">Your description (you can edit it)</p><textarea id="rdesc" placeholder="Type here, or speak using the microphone.">${esc(RS.desc||"")}</textarea>
 <button class="big" data-ra="desc">Continue</button><p class="noprint"><button class="sm" data-ra="back">Back</button> <button class="sm" data-ra="skip">Skip, I will answer the questions</button></p>`}
 function micStop(){try{rec&&rec.stop()}catch(e){}}
-function micToggle(){const ta=$("rdesc"),b=$("mic");if(rec){micStop();return}
+function micToggle(){const ta=$("rdesc"),b=$("mic"),hd=$("heard");if(rec){micStop();return}
  rec=new SR();rec.lang=$("rlang").value;rec.continuous=true;rec.interimResults=true;const base=ta.value.trim()?ta.value.trim()+" ":"";
- rec.onresult=e=>{let t="";for(let i=0;i<e.results.length;i++)t+=e.results[i][0].transcript;ta.value=base+t};
+ rec.onresult=e=>{let f="",t="";for(let i=0;i<e.results.length;i++)(e.results[i].isFinal?(f+=e.results[i][0].transcript):(t+=e.results[i][0].transcript));hd.innerHTML=esc(f)+'<span class="int">'+esc(t)+"</span>";ta.value=base+f+t};
  rec.onerror=e=>{$("mics").textContent=e.error=="not-allowed"||e.error=="service-not-allowed"?"Microphone blocked. Allow it in your browser, or type instead.":"Voice input stopped ("+e.error+"). You can type instead."};
  rec.onend=()=>{rec=null;const m=$("mic");if(m){m.classList.remove("on");m.textContent="🎤 Start speaking"}};
- try{rec.start();b.classList.add("on");b.textContent="⏹ Stop";$("mics").textContent="Listening..."}catch(e){rec=null}}
+ try{rec.start();b.classList.add("on");b.textContent="⏹ Stop";$("mics").textContent="Listening...";hd.innerHTML=""}catch(e){rec=null}}
 /* Pick answers out of the description (keywords, English and Malay). The person reviews everything afterwards. */
-function rParse(t){let s=" "+t.toLowerCase()+" ",o={},T=SETTINGS.threshold,now=new Date(),m;
+function rParse(t){let s=" "+t.replace(/\[[^\]]*\]/g," ").toLowerCase()+" ",o={},T=SETTINGS.threshold,now=new Date(),m;
  if(/\bncii\b/.test(s))o.ncii=/(not|bukan|isn't|no)\s+(an?\s+)?ncii/.test(s)?"n":"y";
- if(/(we are|we're|kami (ialah|adalah)|sebuah)\s+(a |an )?(licensed )?(bank|insurance|insurer|takaful|e-?wallet|money ?changer|remittance|payment)|(regulated by|under) (the )?(bnm|bank negara)|bnm[- ]regulated|licensed (bank|insurer)/.test(s))o.sector="bank";
- else if(/(we are|we're|sebuah)\s+(a |an )?(licensed )?(stock ?broker|broking|securities|fund manag|unit trust|capital market)|regulated by (the )?sc\b|bursa participant/.test(s))o.sector="capital";
- let d=null,rel=0;
- if(m=s.match(/(\d+)\s*(hours?|hrs?|jam)\s*(ago|lalu|yang lalu)/)){d=new Date(now-m[1]*36e5);rel=1}
+ if(/non[- ]?financial|bukan kewangan/.test(s))o.sector="nfi";
+ else if(/financial institution|institusi kewangan|(we are|we're|kami (ialah|adalah)|sebuah)\s+(a |an )?(licensed )?(bank|insurance|insurer|takaful|e-?wallet|money ?changer|remittance|payment|stock ?broker|broking|securities|fund manag|unit trust|capital market)/.test(s))o.sector="fi";
+ const bn=/\bbnm\b|bank negara|(we are|we're|sebuah)\s+(a |an )?(licensed )?(bank|insurance|insurer|takaful|e-?wallet|money ?changer|remittance)/.test(s),sc=/\bsc\b|securities commission|suruhanjaya sekuriti|(we are|we're|sebuah)\s+(a |an )?(licensed )?(stock ?broker|broking|securities|fund manag|unit trust|capital market)|bursa participant/.test(s);
+ if(o.sector!="nfi"&&(bn||sc)){o.sector="fi";o.reg=bn&&sc?"both":bn?"bnm":"sc"}
+ let d=null,rel=0,ab=0;
+ if(m=s.match(/(\d{1,2})[\/.-](\d{1,2})[\/.-](20\d\d)/)){d=new Date(+m[3],+m[2]-1,+m[1],0,0);ab=1}else if(m=s.match(/(\d+)\s*(hours?|hrs?|jam)\s*(ago|lalu|yang lalu)/)){d=new Date(now-m[1]*36e5);rel=1}
  else if(m=s.match(/(\d+)\s*(days?|hari)\s*(ago|lalu|yang lalu)/)){d=new Date(now-m[1]*864e5);rel=1}
  else if(/\b(yesterday|semalam|last night|malam tadi)\b/.test(s))d=new Date(now-864e5);
  else if(/\b(just now|this morning|tonight|today|hari ini|pagi tadi|tadi|baru sebentar|sebentar tadi)\b/.test(s))d=new Date(now);
- if(d&&!rel&&(m=s.match(/\b(\d{1,2})(?::(\d{2}))?\s*(am|pm|pagi|petang|malam)\b/))){let hh=+m[1]%12;if(/pm|petang|malam/.test(m[3]))hh+=12;d.setHours(hh,+(m[2]||0),0,0)}
- if(d){if(d>now)d=new Date(d-864e5);o.found=lt(d)}
+ if(d&&!rel){if(m=s.match(/\b(\d{1,2})(?::(\d{2}))?\s*(am|pm|pagi|petang|malam)\b/)){let hh=+m[1]%12;if(/pm|petang|malam/.test(m[3]))hh+=12;d.setHours(hh,+(m[2]||0),0,0)}else if(m=s.match(/\bat\s+(\d{1,2}):(\d{2})\b/))d.setHours(+m[1],+m[2],0,0)}
+ if(d){if(d>now&&!ab)d=new Date(d-864e5);o.found=lt(d)}
  if(/(whole|entire|all (of )?(our|the)|everything|most of (our|the)|semua|seluruh)\s*(network|system|computer|pc|server|rangkaian|sistem|komputer)?/.test(s)&&/(network|systems|computers|rangkaian|sistem|everything|semua)/.test(s))o.scope="most";
  else if(/\b(server|database|nas|pelayan|pangkalan data)\b/.test(s))o.scope="srv";
  else if(/\b(cloud|e-?mail|emel|microsoft 365|office 365|o365|google workspace)\b/.test(s))o.scope="cloud";
@@ -148,14 +160,14 @@ function rAsk(){const L=rlive(),q=L.find(x=>RS[x.id]===undefined);if(!q){rSt="do
  const done=L.filter(x=>RS[x.id]!==undefined).length,
  d=q.dt?`<input type="datetime-local" id="rdt" value="${lt(new Date())}"><button class="big" data-ra="dt">Next</button>`:q.o.map(([v,l])=>`<button class="big" data-ra="${q.id}:${v}">${esc(rf(l))}</button>`).join("");
  $("resp").innerHTML=rHead()+`<div class="pb"><i style="width:${30+done/L.length*70}%"></i></div><div class="sub">${done} of ${L.length} answered</div><div class="q">${esc(rf(q.q))}</div>${q.help?`<p class="sub">${esc(q.help)}</p>`:""}${d}<p class="noprint"><button class="sm" data-ra="back">Back</button></p>`}
-function rDemo(){RS={org:"Demo Logistics Sdn Bhd",contact:"Operations manager",desc:"We found out at 3am today that our file server is encrypted. There is a ransom note. Our backups are offline and safe. The server holds about 2,000 customer records with IC numbers.",sector:"other",ncii:"n",found:lt(new Date(Date.now()-5*36e5)),scope:"srv",ops:"part",note:"y",pay:"n",backups:"ok",pd:"y",n:"hi",sens:"y",stolen:"u"};rSt="done";rShow()}
+function rDemo(){RS={org:"Demo Logistics Sdn Bhd",contact:"Operations manager",desc:"We found out at 3am today that our file server is encrypted. There is a ransom note. Our backups are offline and safe. The server holds about 2,000 customer records with IC numbers.",sector:"nfi",ncii:"n",found:lt(new Date(Date.now()-5*36e5)),scope:"srv",ops:"part",note:"y",pay:"n",backups:"ok",pd:"y",n:"hi",sens:"y",stolen:"u"};rSt="done";rShow()}
 /* Results */
 const ACTS=()=>RACT;
 function rDone(){const R=RULES.map(r=>({r,...rEval(r)})),j=R[0],dl=new Date(Date.parse(RS.found)+SETTINGS.hours*36e5),
  S=[...R].sort((a,b)=>RO[a.st]-RO[b.st]||(!!b.r.urg-!!a.r.urg)),ur=R.filter(x=>x.r.urg&&x.st=="required");
  $("resp").innerHTML=rHead()+(ur.length?`<div class="cd"><b style="font-size:26px">Report immediately</b><div>${ur.map(x=>esc(x.r.reg)).join(" and ")}. Do not wait until your investigation is finished.</div></div>`:"")+
  (j.st!=="notrequired"?`<div class="cd"><div class="sub">${j.st=="required"?"Time left to notify JPDP":"If JPDP applies, time left"}</div><b id="rcd">--</b><div class="sub">Discovered ${rfmt(RS.found)}. Deadline ${rfmt(dl)}.</div></div>`:"")+
- `<h2>Who to tell</h2>`+S.map(({r,st,why})=>`<div class="card"><div class="row"><b>${esc(r.reg)}</b><span class="tg ${st}">${RL[st]}</span></div><div>${esc(why)}</div><div class="sub">${esc(rf(r.dl))}</div><div class="sub">Where: ${esc(r.where)}</div><div class="sub">${r.verified?"Verified as of "+r.verified:"Needs confirmation before you rely on this"}</div></div>`).join("")+
+ `<h2>Who to tell</h2>`+S.map(({r,st,why})=>`<div class="card"><div class="row"><b>${esc(r.reg)}</b><span class="tg ${st}">${RL[st]}</span></div><div>${esc(why)}</div><div class="sub">${esc(rf(r.dl))}</div><div class="sub">Where: ${esc(r.where)}</div>${r.email?`<div class="sub">Email: <a href="mailto:${r.email}">${r.email}</a></div>`:""}<div class="sub">${r.verified?"Verified as of "+r.verified:"Needs confirmation before you rely on this"}</div></div>`).join("")+
  `<h2>Do this now</h2><div class="card"><ol>${ACTS().map(a=>`<li>${a}</li>`).join("")}</ol>${RS.backups!=="ok"?"<p><b>Your backups may be affected.</b> Do not connect any backup drive to the infected network. Cyber999 can help with recovery.</p>":""}</div>
  <h2>Draft report</h2><div class="card"><p class="sub">A summary of what happened and what you are required to do. Review and complete it before sending. Nothing is submitted for you.</p><textarea id="rrep" readonly></textarea><button class="sm noprint" data-ra="copy">Copy text</button> <button class="sm noprint" data-ra="print">Print or save as PDF</button></div>
  <p class="noprint"><button class="sm" data-ra="reset">Start over</button></p><p class="note">${esc(SETTINGS.notice)}</p>`;
@@ -163,14 +175,15 @@ function rDone(){const R=RULES.map(r=>({r,...rEval(r)})),j=R[0],dl=new Date(Date
 function rtick(){const e=$("rcd");if(!e)return;const ms=Date.parse(RS.found)+SETTINGS.hours*36e5-Date.now();if(ms<=0){e.textContent="Deadline passed";return}const p=n=>String(n).padStart(2,"0");e.textContent=`${p(Math.floor(ms/36e5))}:${p(Math.floor(ms/6e4)%60)}:${p(Math.floor(ms/1e3)%60)}`}
 function rReport(R){const T=SETTINGS.threshold.toLocaleString(),m=(o,k)=>o[RS[k]]||"";
  const data=RS.pd=="y"?`Personal data is involved (${m({hi:"more than "+T+" people",lo:"fewer than "+T+" people",u:"number of people not yet known"},"n")}${RS.sens=="y"?", including sensitive data":RS.sens=="u"?", sensitivity not yet known":""}). ${m({y:"Data theft is suspected or confirmed.",n:"There is no sign of data theft.",u:"It is not yet known whether data was stolen."},"stolen")}`:RS.pd=="n"?"No personal data is involved.":"It is not yet known whether personal data is involved.";
- const sum=[`On ${rfmt(RS.found)}, ${RS.org||"the organisation"} discovered a suspected ransomware attack.`,m({few:"A few computers are affected.",srv:"A server or database is affected.",most:"Most of the network is affected.",cloud:"Cloud or email accounts are affected."},"scope"),m({ok:"Operations are mostly normal.",part:"Operations are partly disrupted.",down:"Operations are down."},"ops"),m({y:"A ransom note was found.",n:"No ransom note was found, but files are locked or renamed."},"note"),m({n:"The attackers have not been contacted and no payment has been made.",talk:"The organisation is in contact with the attackers.",paid:"A payment has been made."},"pay"),m({ok:"Backups are intact.",part:"Backups are partly affected or uncertain.",none:"No usable backups are available."},"backups"),data].filter(Boolean).join(" ");
+ const sum=[`On ${rfmt(RS.found)}, ${RS.org||"the organisation"} discovered a suspected ransomware attack.`,RS.sector=="fi"?`The organisation is a financial institution${{bnm:" regulated by BNM",sc:" regulated by the SC",both:" regulated by BNM and the SC",u:" (regulator to be confirmed)"}[RS.reg]||""}.`:RS.sector=="nfi"?"The organisation is a non-financial institution.":"",m({few:"A few computers are affected.",srv:"A server or database is affected.",most:"Most of the network is affected.",cloud:"Cloud or email accounts are affected."},"scope"),m({ok:"Operations are mostly normal.",part:"Operations are partly disrupted.",down:"Operations are down."},"ops"),m({y:"A ransom note was found.",n:"No ransom note was found, but files are locked or renamed."},"note"),m({n:"The attackers have not been contacted and no payment has been made.",talk:"The organisation is in contact with the attackers.",paid:"A payment has been made."},"pay"),m({ok:"Backups are intact.",part:"Backups are partly affected or uncertain.",none:"No usable backups are available."},"backups"),data].filter(Boolean).join(" ");
  const srt=(a,b)=>RO[a.st]-RO[b.st]||(!!b.r.urg-!!a.r.urg),need=R.filter(x=>x.st=="required"||x.st=="check").sort(srt),rec=R.filter(x=>x.st=="recommended"),no=R.filter(x=>x.st=="notrequired");
- const blk=x=>[`- [${RL[x.st].toUpperCase()}] ${x.r.reg}`,`  When: ${rf(x.r.dl)}`,`  Why: ${x.why}`,`  Where: ${x.r.where}`].join("\n");
+ const blk=x=>[`- [${RL[x.st].toUpperCase()}] ${x.r.reg}`,`  When: ${rf(x.r.dl)}`,`  Why: ${x.why}`,`  Where: ${x.r.where}`].concat(x.r.email?[`  Email: ${x.r.email}`]:[]).join("\n");
  return["RANSOMWARE INCIDENT REPORT (DRAFT, NOT SUBMITTED)","Prepared "+rfmt(new Date()),"","Organisation: "+(RS.org||"________________"),"Person in charge: "+(RS.contact||"________________"),"","1. SUMMARY OF THE INCIDENT",sum].concat(RS.desc?["","In the organisation’s own words:",RS.desc]:[],["","2. WHAT YOU ARE REQUIRED TO DO",need.length?need.map(blk).join("\n"):"No mandatory notification identified on your answers. Review again as you learn more.","","3. ALSO RECOMMENDED",rec.map(blk).join("\n"),"","4. NOT REQUIRED ON CURRENT ANSWERS",no.map(x=>"- "+x.r.reg).join("\n")||"-","","5. IMMEDIATE ACTIONS"],ACTS().map((a,i)=>`${i+1}. ${a}`)).join("\n")}
 /* Events */
 $("resp").addEventListener("click",e=>{const b=e.target.closest("[data-ra]");if(!b)return;const a=b.dataset.ra,ta=$("rdesc");
  if(a=="mic")micToggle();
  else if(a=="who"){const o=$("rorg").value.trim(),c=$("rcon").value.trim();if(!o||!c){$("rerr").textContent="Please fill in both the company name and the person in charge.";return}RS.org=o;RS.contact=c;rSt="desc";rShow()}
+ else if(a=="usescript"){ta.value=(ta.value.trim()?ta.value.trim()+"\n\n":"")+rScript().join("\n");ta.focus()}
  else if(a=="desc"||a=="skip"){RS.desc=ta.value.trim();RA=[];rH=[];if(a=="desc"&&RS.desc){const f=rParse(RS.desc);RA=Object.keys(f);RA.forEach(k=>RS[k]=f[k])}rSt=RA.length?"rev":"q";rShow()}
  else if(a=="rev"){document.querySelectorAll("#resp [data-rv]").forEach(i=>{if(i.value)RS[i.dataset.rv]=i.value;else delete RS[i.dataset.rv]});rH=[];rSt="q";rShow()}
  else if(a=="back"){if(rSt=="desc"){RS.desc=ta.value.trim();rSt="who"}else if(rSt=="rev")rSt="desc";else if(rH.length)delete RS[rH.pop()];else rSt=RA.length?"rev":"desc";rShow()}
