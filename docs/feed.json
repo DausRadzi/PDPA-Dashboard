@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T01:00:11.661628+00:00",
+ "generated": "2026-12-06T08:52:10.840662+00:00",
  "items": [
   {
    "id": "c4ca3034c396",
@@ -21,8 +21,8 @@
    "sector": "",
    "v": 2,
    "first_seen": "2026-12-06T01:00:11.661628+00:00",
-   "story": "c0840c48adb0",
-   "alerted": true
+   "alerted": true,
+   "story": "c0840c48adb0"
   },
   {
    "id": "c0840c48adb0",
@@ -44,8 +44,8 @@
    "sector": "Manufacturing",
    "v": 2,
    "first_seen": "2026-12-06T01:00:11.661628+00:00",
-   "story": "c0840c48adb0",
-   "alerted": true
+   "alerted": true,
+   "story": "c0840c48adb0"
   },
   {
    "id": "0529b9212cb9",
@@ -3777,26 +3777,26 @@
   {
    "name": "Google News (EN)",
    "type": "News",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "error": "",
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "Google News (BM)",
    "type": "News",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "error": "",
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "Google News (PDPA)",
    "type": "News",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTP Error 503: Service Unavailable",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "error": "",
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -3804,7 +3804,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -3812,7 +3812,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -3820,7 +3820,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -3828,7 +3828,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -3836,7 +3836,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -3851,7 +3851,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-11-10T09:50:28.250768+00:00"
   },
   {
@@ -3868,7 +3868,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "The Record",
@@ -3876,7 +3876,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -3884,7 +3884,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "The Hacker News",
@@ -3892,7 +3892,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -3900,7 +3900,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -3908,7 +3908,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -3916,7 +3916,7 @@
    "ok": true,
    "count": 16,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -3932,7 +3932,7 @@
    "ok": true,
    "count": 30,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -3940,7 +3940,7 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -3948,7 +3948,7 @@
    "ok": true,
    "count": 6,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -3956,7 +3956,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -3964,7 +3964,7 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-06T01:00:11.661628+00:00"
+   "last_ok": "2026-12-06T08:52:10.840662+00:00"
   }
  ],
  "cases": {},
