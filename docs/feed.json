@@ -1,6 +1,52 @@
 {
- "generated": "2026-12-05T19:14:49.455381+00:00",
+ "generated": "2026-12-06T01:00:11.661628+00:00",
  "items": [
+  {
+   "id": "c4ca3034c396",
+   "title": "Mudajaya Group Berhad listed by lamashtu ransomware group",
+   "url": "https://www.ransomlook.io/group/lamashtu",
+   "source": "RansomLook (MY filter)",
+   "type": "Tracker",
+   "trust": "Actor claim",
+   "date": "2026-12-05T21:17:55.099773+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "Malaysian organisation"
+   ],
+   "lang": "EN",
+   "group": "lamashtu",
+   "victim": "Mudajaya Group Berhad",
+   "site": "",
+   "sector": "",
+   "v": 2,
+   "first_seen": "2026-12-06T01:00:11.661628+00:00",
+   "story": "c0840c48adb0",
+   "alerted": true
+  },
+  {
+   "id": "c0840c48adb0",
+   "title": "Mudajaya Group Berhad listed by lamashtu ransomware group",
+   "url": "https://www.ransomware.live/group/lamashtu",
+   "source": "ransomware.live search: malaysia",
+   "type": "Tracker",
+   "trust": "Actor claim",
+   "date": "2026-12-05T19:40:31.122171+00:00",
+   "snippet": "Mudajaya Group Berhad is a Malaysian company engaged in construction, infrastructure development, property development, power generation, and the manufacturing and trading of building materials, including cement and cons",
+   "score": 6,
+   "reasons": [
+    "Malaysian company name or .my domain"
+   ],
+   "lang": "EN",
+   "group": "lamashtu",
+   "victim": "Mudajaya Group Berhad",
+   "site": "mudajaya.com",
+   "sector": "Manufacturing",
+   "v": 2,
+   "first_seen": "2026-12-06T01:00:11.661628+00:00",
+   "story": "c0840c48adb0",
+   "alerted": true
+  },
   {
    "id": "0529b9212cb9",
    "title": "Hino Motors Sales Sdn Bhd listed by thegentlemen ransomware group",
@@ -3731,25 +3777,25 @@
   {
    "name": "Google News (EN)",
    "type": "News",
-   "ok": true,
-   "count": 1,
-   "error": "",
+   "ok": false,
+   "count": 0,
+   "error": "HTTP Error 503: Service Unavailable",
    "last_ok": "2026-12-05T19:14:49.455381+00:00"
   },
   {
    "name": "Google News (BM)",
    "type": "News",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": "",
+   "error": "HTTP Error 503: Service Unavailable",
    "last_ok": "2026-12-05T19:14:49.455381+00:00"
   },
   {
    "name": "Google News (PDPA)",
    "type": "News",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": "",
+   "error": "HTTP Error 503: Service Unavailable",
    "last_ok": "2026-12-05T19:14:49.455381+00:00"
   },
   {
@@ -3758,7 +3804,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -3766,15 +3812,15 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   },
   {
    "name": "Bing News (PDPA)",
    "type": "News",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "not well-formed (invalid token): line 1, column 41",
-   "last_ok": "2026-12-05T10:42:00.816527+00:00"
+   "error": "",
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -3782,7 +3828,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -3790,7 +3836,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -3805,7 +3851,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-10T09:50:28.250768+00:00"
   },
   {
@@ -3813,7 +3859,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-11-09T06:29:11.579296+00:00"
   },
   {
@@ -3822,7 +3868,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   },
   {
    "name": "The Record",
@@ -3830,7 +3876,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -3838,7 +3884,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   },
   {
    "name": "The Hacker News",
@@ -3846,7 +3892,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -3854,7 +3900,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -3862,15 +3908,15 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
    "type": "Tracker",
    "ok": true,
-   "count": 15,
+   "count": 16,
    "error": "",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -3884,9 +3930,9 @@
    "name": "ransomware.live victims (MY)",
    "type": "Tracker",
    "ok": true,
-   "count": 29,
+   "count": 30,
    "error": "",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -3894,7 +3940,7 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -3902,23 +3948,23 @@
    "ok": true,
    "count": 6,
    "error": "",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
    "type": "Tracker",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "error": "",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
    "type": "Tracker",
    "ok": true,
-   "count": 16,
+   "count": 17,
    "error": "",
-   "last_ok": "2026-12-05T19:14:49.455381+00:00"
+   "last_ok": "2026-12-06T01:00:11.661628+00:00"
   }
  ],
  "cases": {},
