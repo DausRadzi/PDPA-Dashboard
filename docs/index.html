@@ -64,7 +64,7 @@ body.resp .hero,body.resp .pulse,body.resp .cols,body.resp .note{display:none}#r
 @media print{.top,.noprint{display:none}}
 .note{font-size:12.5px;color:var(--mut);border-top:1px solid var(--line);padding:16px 0 30px;max-width:80ch}
 </style></head><body>
-<header class="top"><div><span class="brand"><i></i>PDPA Breach Watch</span><span class="role" role="group" aria-label="View"><button data-r="reg">Regulator</button><button data-r="dpo">DPO</button><button data-r="resp">Respond</button></span><span class="live"><b></b><span id="gen">Loading</span></span></div></header>
+<header class="top"><div><span class="brand"><i></i>PDPA Breach Watch</span><span class="live"><b></b><span id="gen">Loading</span></span></div></header>
 <main class="wrap">
 <section class="hero" id="hero"><h1>Loading the latest stories</h1></section>
 <section class="pulse" aria-label="Stories per day over the last 90 days"><div class="pulse-h"><span>Stories per day, last 90 days</span><span class="key"><span>News and reports</span><span class="g">Ransomware listings</span></span></div><div class="strip" id="strip"></div></section>
@@ -80,7 +80,6 @@ body.resp .hero,body.resp .pulse,body.resp .cols,body.resp .note{display:none}#r
 <p class="note">Trust levels: Official means a regulator or CERT; Media report means a news outlet; Actor claim is a ransomware group's own listing and is not confirmed; Unverified is social media or forum content. Relevance counts how strongly a story points to Malaysia. The colour stripe on each story shows its trust level. Only titles, links and short snippets are stored, never leaked personal data. Stars and the New marker are saved in this browser only.</p>
 <section class="wrap" id="resp" aria-label="Ransomware incident response"></section>
 </main>
-<dialog id="dlg"><div id="dlgb"></div></dialog>
 <script>
 // EDIT HERE: legal settings. Check every value against the Personal Data Protection Act 2010 (as amended) and JPDP guidance.
 const SETTINGS={threshold:1000,hours:72,indivDays:7,notice:"Early-warning aid only, not legal advice. Thresholds and deadlines come from the SETTINGS block in this page and must be confirmed against the Personal Data Protection Act 2010 (as amended) and current JPDP guidance."};
@@ -115,47 +114,10 @@ $("list").innerHTML=S.map(s=>{const t=s.top,c=TR[s.trust][0],isNew=Date.parse(s.
 return`<article class="st ${c}"><button class="star" data-s="${esc(s.id)}" aria-pressed="${!!stars[s.id]}" aria-label="Star this story">★</button><h3><a href="${safe(t.url)}" target="_blank" rel="noopener">${esc(t.title)}</a></h3>
 <p class="meta">${isNew?'<span class="new">New</span>':""}${s.watch?'<span class="wl">Watchlist</span>':""}<span class="tr">${esc(s.trust)}</span><span>${esc(s.types.join(", "))}</span><span>${ago(s.latest)}</span><span>${s.n} ${s.n>1?"sources":"source"}</span><span>${esc(t.lang)}</span>${F.cases&&F.cases[s.id]?`<a href="https://github.com/${esc(F.repo)}/issues/${F.cases[s.id]}" target="_blank" rel="noopener">Case #${F.cases[s.id]}</a>`:""}</p>
 <p class="why"><span class="meter" title="Relevance score ${t.score}">${[1,2,3,4,5].map(i=>`<u class="${i<=sc?"on":""}"></u>`).join("")}</span><span>Matched on ${esc(t.reasons.join(", "))}</span></p>${t.snippet?`<p class="snip">${esc(t.snippet)}</p>`:""}
-${s.items.length>1?`<details><summary>${s.items.length} mentions</summary>${s.items.map(i=>`<a href="${safe(i.url)}" target="_blank" rel="noopener">${esc(i.source)}: ${esc(i.title)}</a>`).join("")}</details>`:""}<p class="acts"><button class="assess" data-a="${esc(s.id)}">${role=="reg"?"Assess for follow-up":"Are we affected?"}</button></p></article>`}).join("")||'<div class="empty"><b>No stories match these filters.</b><br>Widen the date range or clear the search to see more.</div>'}
-let role="reg";try{role=localStorage.getItem("pbw_role")||"reg"}catch(e){}
-const setRole=r=>{role=r;try{localStorage.setItem("pbw_role",r)}catch(e){}document.querySelectorAll(".role button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r==r));document.body.classList.toggle("resp",r=="resp");if(window.onRole)onRole(r);if(F.items.length)draw()};
-document.querySelector(".role").addEventListener("click",e=>{const b=e.target.closest("button");if(b)setRole(b.dataset.r)});setRole(role);
+${s.items.length>1?`<details><summary>${s.items.length} mentions</summary>${s.items.map(i=>`<a href="${safe(i.url)}" target="_blank" rel="noopener">${esc(i.source)}: ${esc(i.title)}</a>`).join("")}</details>`:""}<p class="acts"><button class="assess" data-a="${esc(s.id)}">Are we affected?</button></p></article>`}).join("")||'<div class="empty"><b>No stories match these filters.</b><br>Widen the date range or clear the search to see more.</div>'}
 const GUIDE={"Official":["Official source. Treat as confirmed and act now.","off"],"Media report":["Reported by the media. Likely real, but look for the organisation's own statement.","med"],"Actor claim":["Unconfirmed claim by the attacker. Verify internally before notifying anyone or saying anything publicly. Claims are often exaggerated or recycled.","claim"],"Unverified":["Unverified social media or forum post. Treat it as a lead only.","unv"]};
-const radios=(n,a,d)=>a.map(([v,l])=>`<label><input type="radio" name="${n}" value="${v}"${v==d?" checked":""}>${l}</label>`).join("");
-function assess(a,reg,s){const t=a.t,sens=t.some(x=>["id","fin","hl","cr"].includes(x)),unkT=!t.length||t.includes("un"),inv=a.i!="n",big=SETTINGS.threshold.toLocaleString();
-const level=!inv?"Monitor":sens&&a.n!="lo"?"High":(sens||a.n=="hi"||unkT)?"Medium":"Low",hot=level=="High"||level=="Medium",st=[];
-const posture=a.c=="yes"?"Treat this as confirmed.":a.c=="no"?"Claim only. Verify before contacting anyone or saying anything publicly.":"Not yet verified. Verify before acting outside your team.";
-if(a.c!="yes")st.push("Verify first: find a second source or the organisation's own statement. Record the link, date, time and who captured it.");
-if(reg){st.push("Identify the organisation, its registered entity and who handles data protection there.");
-if(!inv)st.push("");else if(a.nt=="y")st.push("Compare the notification you received with this story: data types, number of people and timeline.");
-else if(hot)st.push("Check your records. If nothing has been received, prepare an inquiry asking the organisation to confirm the breach and its notification status.");
-else st.push("Keep watching. No action yet unless new reports appear.");
-if(level=="High")st.push("Escalate to your supervisor or case officer and keep a dated log.");
-st.push("Do not download or keep leaked personal data. Record only the facts and where you found them.","Update the case status: New, Verifying, Contacted, Notified, Closed.")}
-else{if(!inv)st.push("No action needed now. Keep watching for updates to this story.");
-else{st.push("Confirm scope with IT or security: which of your systems, accounts or vendor connections could be affected?");
-if(a.i=="v")st.push("Ask the vendor for written incident details: what happened, when, and which of your data was involved.");
-if(hot)st.push("Contain: reset exposed credentials, revoke access tokens and review logs for misuse. Preserve evidence and note the times.");
-st.push("Assess harm: data types, number of people, and whether sensitive data is included.");
-if(level=="High")st.push("Brief management and legal now, and prepare the notifications to the Commissioner and to affected individuals.")}
-st.push("Do not pay or engage with the attackers, and do not download leaked data.","Document every decision and its time.")}
-let dl="";if(reg&&inv&&hot&&a.nt!="y")dl=`Indicative follow-up point: ${new Date(Date.parse(s.first)+SETTINGS.hours*36e5).toLocaleString()} (${SETTINGS.hours} hours after this story was first seen). The legal clock runs from when the organisation became aware, so use this only as a prompt.`;
-if(!reg&&level=="High"&&a.c!="no")dl=`If the breach is confirmed and significant, notification to the Commissioner is expected within ${SETTINGS.hours} hours of becoming aware, and to affected individuals within ${SETTINGS.indivDays} days. Confirm both against the amended PDPA and JPDP guidance.`;
-return{level,posture,steps:st.filter(Boolean),dl,big}}
-function openWz(id){const s=stories().find(x=>x.id==id);if(!s)return;const reg=role=="reg",tr=s.trust,big=SETTINGS.threshold.toLocaleString();
-$("dlgb").innerHTML=`<h2>${reg?"Assess for follow-up":"Are we affected?"}</h2><p class="gd ${GUIDE[tr][1]}">${GUIDE[tr][0]}</p><p class="sub"><b>${esc(s.top.title)}</b></p><form id="wz">
-<fieldset><legend>Confirmed by someone other than the attacker?</legend>${radios("c",[["yes","Yes (the organisation, an official source or credible media)"],["no","No, claim only"],["unk","Not sure"]],tr=="Official"||tr=="Media report"?"yes":"no")}</fieldset>
-<fieldset><legend>${reg?"Are Malaysian data subjects likely involved?":"Is your organisation or a vendor named or likely involved?"}</legend>${reg?radios("i",[["y","Yes"],["p","Probably"],["u","Unknown"]],"p"):radios("i",[["o","Yes, our organisation"],["v","Yes, a vendor or partner"],["u","Not sure"],["n","No"]],"u")}</fieldset>
-<fieldset><legend>Data types at risk</legend>${[["id","Identity (IC, MyKad, passport)"],["fin","Financial"],["hl","Health"],["cr","Login credentials"],["ct","Contact details only"],["un","Unknown"]].map(([v,l])=>`<label><input type="checkbox" name="t" value="${v}">${l}</label>`).join("")}</fieldset>
-<fieldset><legend>Roughly how many people?</legend>${radios("n",[["lo","Under "+big],["hi",big+" or more"],["unk","Unknown"]],"unk")}</fieldset>
-${reg?`<fieldset><legend>Has the organisation notified you?</legend>${radios("nt",[["y","Yes"],["n","No"],["u","Unknown"]],"u")}</fieldset>`:""}
-<div class="act"><button type="submit">Get assessment</button><button type="button" class="sec" id="wzx">Close</button></div></form><div id="res"></div>`;
-$("wzx").onclick=()=>$("dlg").close();
-$("wz").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),r=assess({c:f.get("c"),i:f.get("i"),n:f.get("n"),nt:f.get("nt"),t:f.getAll("t")},reg,s),txt=`${s.top.title}\nPriority: ${r.level}. ${r.posture}\n- ${r.steps.join("\n- ")}${r.dl?"\n"+r.dl:""}\n${SETTINGS.notice}`;
-$("res").innerHTML=`<div class="rs"><h3>Priority<span class="lv ${r.level}">${r.level}</span></h3><p>${esc(r.posture)}</p><h4 style="margin:12px 0 0">Suggested next steps</h4><ul>${r.steps.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${r.dl?`<p class="sub">${esc(r.dl)}</p>`:""}<p class="sub">${esc(SETTINGS.notice)}</p><div class="act" style="margin-top:12px"><button type="button" id="cp">Copy summary</button>${!reg&&r.level!="Monitor"?'<button type="button" class="sec" id="gor">Start incident response</button>':""}</div></div>`;
-$("cp").onclick=async function(){try{await navigator.clipboard.writeText(txt);this.textContent="Copied"}catch(x){this.textContent="Copy not allowed here"}};{const g=$("gor");if(g)g.onclick=()=>{$("dlg").close();setRole("resp")}};$("res").scrollIntoView({behavior:"smooth",block:"nearest"})};
-$("dlg").showModal()}
 $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){T=b.dataset.t;document.querySelectorAll("#tabs button").forEach(x=>x.setAttribute("aria-pressed",x==b));draw()}});
-$("list").addEventListener("click",e=>{const a=e.target.closest(".assess");if(a){openWz(a.dataset.a);return}const b=e.target.closest(".star");if(!b)return;const id=b.dataset.s;stars[id]?delete stars[id]:stars[id]=1;try{localStorage.setItem("pbw_stars",JSON.stringify(stars))}catch(x){}draw()});
+$("list").addEventListener("click",e=>{const a=e.target.closest(".assess");if(a){startResp(a.dataset.a);return}const b=e.target.closest(".star");if(!b)return;const id=b.dataset.s;stars[id]?delete stars[id]:stars[id]=1;try{localStorage.setItem("pbw_stars",JSON.stringify(stars))}catch(x){}draw()});
 ["q","rg","tr","mr","nw","sr","ds"].forEach(i=>$(i).addEventListener("input",draw));
 addEventListener("pagehide",()=>{try{localStorage.setItem("pbw_last",Date.now())}catch(e){}});
 </script><script>
@@ -180,6 +142,7 @@ const RULES=[
 {id:"pdrm",reg:"PDRM, police report",verified:null,dl:"No fixed deadline verified. Do it early.",rec:1,recWhy:"Ransomware is an offence under the Computer Crimes Act. A report helps insurance claims and your evidence trail.",where:"Nearest police station or PDRM commercial crime unit."},
 {id:"c999",reg:"CyberSecurity Malaysia, Cyber999",verified:null,dl:"No fixed deadline. Contact as soon as you can.",rec:1,recWhy:"National incident help channel. Can advise on containment and recovery.",where:"Cyber999 incident reporting."}];
 const RQ=[
+{id:"inv",q:"Is your organisation or a vendor named or likely involved?",o:[["o","Yes, our organisation"],["v","Yes, a vendor or partner"],["u","Not sure"],["n","No"]]},
 {id:"sector",q:"What kind of organisation are you?",help:"This decides which regulators apply.",o:[["bank","Bank, insurer, payment or other BNM-regulated firm"],["capital","Capital market firm (SC-regulated)"],["other","Any other business"]]},
 {id:"ncii",q:"Are you designated as National Critical Information Infrastructure (NCII)?",help:"Most SMEs are not. You would have been told formally.",o:[["n","No"],["y","Yes"],["u","Not sure"]]},
 {id:"found",q:"When did you discover the attack?",help:"This starts the countdown. Use your best estimate.",dt:1},
@@ -197,17 +160,21 @@ const rfmt=d=>new Date(d).toLocaleString("en-MY",{dateStyle:"medium",timeStyle:"
 const rlive=()=>RQ.filter(x=>!(x.skip&&x.skip(RS)));
 const rhit=(a,s)=>(a||[]).some(g=>g.every(([k,v])=>s[k]===v));
 function rEval(r){if(rhit(r.req,RS))return{st:"required",why:rf(r.reqWhy)};if(rhit(r.chk,RS))return{st:"check",why:rf(r.chkWhy)};if(r.rec)return{st:"recommended",why:r.recWhy};return{st:"notrequired",why:rf(r.noWhy)}}
-function onRole(r){if(r!=="resp"){clearInterval(rTimer);return}if(!rOn){rOn=1;rReset()}else rtick()}
+let RX=null;
+function startResp(id){RX=stories().find(x=>x.id==id);if(!RX)return;document.body.classList.add("resp");scrollTo(0,0);rReset()}
+function backFeed(){clearInterval(rTimer);document.body.classList.remove("resp");scrollTo(0,0)}
+const ACTS=()=>(RS.inv=="v"?["Ask the vendor for written incident details: what happened, when, and which of your data was involved."]:[]).concat(RACT);
+function rNo(){$("resp").innerHTML=rHead()+'<div class="card"><b>No action needed now.</b><p>Keep watching this story for updates. If you later find your organisation or a vendor is involved, start again.</p><button class="sm" data-ra="feed">Back to stories</button></div>'}
 function rReset(){clearInterval(rTimer);RS={};rStep=0;rLog=[];rAsk()}
-function rDemo(){RS={sector:"other",ncii:"n",found:new Date(Date.now()-5*36e5).toISOString().slice(0,16),note:"y",backups:"part",pd:"y",n:"hi",sens:"y",stolen:"u"};rLog=[{t:new Date().toISOString(),x:"Demo: 15-person logistics firm, discovered 3am, files encrypted."}];rDone()}
-function rHead(){return'<h1>Ransomware response</h1><p class="lead">Answer a few questions. You will get who to notify, by when, and what to do now. Nothing you enter is stored or sent anywhere.</p>'}
-function rAsk(){const L=rlive(),q=L[rStep];if(!q)return rDone();
+function rDemo(){RS={inv:"o",sector:"other",ncii:"n",found:new Date(Date.now()-5*36e5).toISOString().slice(0,16),note:"y",backups:"part",pd:"y",n:"hi",sens:"y",stolen:"u"};rLog=[{t:new Date().toISOString(),x:"Demo: 15-person logistics firm, discovered 3am, files encrypted."}];rDone()}
+function rHead(){const g=RX?GUIDE[RX.trust]:null;return'<p class="noprint"><button class="sm" data-ra="feed">← Back to stories</button></p><h1>Are we affected?</h1>'+(RX?`<p class="sub">About: <b>${esc(RX.top.title)}</b></p>`+(g?`<p class="gd ${g[1]}">${esc(g[0])}</p>`:""):"")+'<p class="lead">Answer a few questions. You will get who to notify, by when, and what to do now. Nothing you enter is stored or sent anywhere.</p>'}
+function rAsk(){if(RS.inv==="n")return rNo();const L=rlive(),q=L[rStep];if(!q)return rDone();
  const d=q.dt?`<input type="datetime-local" id="rdt" value="${RS.found||new Date().toISOString().slice(0,16)}"><button class="big" data-ra="dt">Next</button>`:q.o.map(([v,l])=>`<button class="big" data-ra="${q.id}:${v}">${esc(rf(l))}</button>`).join("");
  $("resp").innerHTML=rHead()+`<div class="pb"><i style="width:${rStep/L.length*100}%"></i></div><div class="sub">Question ${rStep+1} of ${L.length}</div><div class="q">${esc(rf(q.q))}</div>${q.help?`<p class="sub">${esc(q.help)}</p>`:""}${d}<p class="noprint">${rStep?'<button class="sm" data-ra="back">Back</button>':'<button class="sm" data-ra="demo">Try demo: logistics firm hit at 3am</button>'}</p>`}
 function rDone(){const R=RULES.map(r=>({r,...rEval(r)})),j=R[0],dl=new Date(Date.parse(RS.found)+SETTINGS.hours*36e5);
  $("resp").innerHTML=rHead()+(j.st!=="notrequired"?`<div class="cd"><div class="sub">${j.st=="required"?"Time left to notify JPDP":"If JPDP applies, time left"}</div><b id="rcd">--</b><div class="sub">Discovered ${rfmt(RS.found)}. Deadline ${rfmt(dl)}.</div></div>`:"")+
  `<h2>Who to tell</h2>`+R.map(({r,st,why})=>`<div class="card"><div class="row"><b>${esc(r.reg)}</b><span class="tg ${st}">${RL[st]}</span></div><div>${esc(why)}</div><div class="sub">${esc(rf(r.dl))}</div><div class="sub">Where: ${esc(r.where)}</div><div class="sub">${r.verified?"Verified as of "+r.verified:"Needs confirmation before you rely on this"}</div></div>`).join("")+
- `<h2>Do this now</h2><div class="card"><ol>${RACT.map(a=>`<li>${a}</li>`).join("")}</ol>${RS.backups!=="ok"?"<p><b>Your backups may be affected.</b> Do not connect any backup drive to the infected network. Cyber999 can help with recovery.</p>":""}</div>
+ `<h2>Do this now</h2><div class="card"><ol>${ACTS().map(a=>`<li>${a}</li>`).join("")}</ol>${RS.backups!=="ok"?"<p><b>Your backups may be affected.</b> Do not connect any backup drive to the infected network. Cyber999 can help with recovery.</p>":""}</div>
  <h2>Evidence log</h2><div class="card"><p class="sub">Record every action with a time. If you notify late, this log is your supporting evidence.</p><div class="noprint"><input type="text" id="rev" placeholder="e.g. Unplugged finance PC from the network"><button class="sm" data-ra="log">Add entry</button></div><ul id="rlg"></ul></div>
  <h2>Draft report</h2><div class="card"><p class="sub">A summary to adapt into the official forms. Review before sending. Nothing is submitted for you.</p><textarea id="rrep" readonly></textarea><button class="sm noprint" data-ra="copy">Copy text</button> <button class="sm noprint" data-ra="print">Print or save as PDF</button></div>
  <p class="noprint"><button class="sm" data-ra="reset">Start over</button></p><p class="note">${esc(SETTINGS.notice)}</p>`;
@@ -216,10 +183,9 @@ function rtick(){const e=$("rcd");if(!e)return;const dl=Date.parse(RS.found)+SET
 function rDraw(R){R=R||RULES.map(r=>({r,...rEval(r)}));$("rlg").innerHTML=rLog.map(l=>`<li><span class="sub">${rfmt(l.t)}</span> ${esc(l.x)}</li>`).join("")||'<li class="sub">No entries yet.</li>';
  const Y={y:"Yes",n:"No",u:"Unsure"},t=["INCIDENT SUMMARY (DRAFT, NOT SUBMITTED)","Generated "+rfmt(new Date()),"","Incident type: Suspected ransomware","Discovered: "+rfmt(RS.found),"Ransom note present: "+(Y[RS.note]||"-"),"Backups: "+({ok:"Intact",part:"Partly affected or unsure",none:"Not available"}[RS.backups]||"-"),"Personal data involved: "+(Y[RS.pd]||"-"),"People affected: "+({hi:"More than "+SETTINGS.threshold.toLocaleString(),lo:"Fewer than "+SETTINGS.threshold.toLocaleString(),u:"Unknown"}[RS.n]||"n/a"),"Sensitive data: "+(Y[RS.sens]||"n/a"),"Data theft suspected: "+(Y[RS.stolen]||"-"),"","REGULATOR ASSESSMENT"].concat(R.map(({r,st,why})=>`- ${r.reg}: ${RL[st].toUpperCase()}. ${why}`),["","TIMELINE"],rLog.map(l=>`${rfmt(l.t)}  ${l.x}`),["","Organisation / contact / DPO: ________________"]);$("rrep").value=t.join("\n")}
 $("resp").addEventListener("click",e=>{const b=e.target.closest("[data-ra]");if(!b)return;const a=b.dataset.ra;
- if(a=="dt"){RS.found=$("rdt").value||RS.found;rStep++;rAsk()}else if(a=="back"){rStep--;rAsk()}else if(a=="demo")rDemo();else if(a=="reset")rReset();
+ if(a=="dt"){RS.found=$("rdt").value||RS.found;rStep++;rAsk()}else if(a=="back"){rStep--;rAsk()}else if(a=="demo")rDemo();else if(a=="reset")rReset();else if(a=="feed")backFeed();
  else if(a=="log"){const v=$("rev").value.trim();if(v){rLog.push({t:new Date().toISOString(),x:v});$("rev").value="";rDraw()}}
  else if(a=="copy"){const t=$("rrep");t.select();try{navigator.clipboard.writeText(t.value)}catch(x){}}else if(a=="print")print();
  else{const[k,v]=a.split(":");RS[k]=v;rStep++;rAsk()}});
-if(role=="resp"){document.body.classList.add("resp");onRole("resp")}
 </script>
 </body></html>
