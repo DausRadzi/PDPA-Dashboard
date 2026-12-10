@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T20:58:55.550762+00:00",
+ "generated": "2026-12-10T09:37:48.883146+00:00",
  "items": [
   {
    "id": "487ddcf75c7b",
@@ -87,6 +87,28 @@
    "lang": "EN",
    "first_seen": "2026-12-06T17:52:30.570962+00:00",
    "story": "0f63290f0fb7"
+  },
+  {
+   "id": "114524c65b61",
+   "title": "Hunza Group listed by lamashtu ransomware group",
+   "url": "https://www.ransomware.live/group/lamashtu",
+   "source": "ransomware.live victims (MY)",
+   "type": "Tracker",
+   "trust": "Actor claim",
+   "date": "2026-12-05T16:36:21.235965+00:00",
+   "snippet": "With more than four and a half decades of experience across a diverse suite of residential and commercial properties under its belt, Hunza Group is trusted by homeowners in the region for its high-quality homes and servi",
+   "score": 6,
+   "reasons": [
+    "Country = MY per tracker"
+   ],
+   "lang": "EN",
+   "group": "lamashtu",
+   "victim": "Hunza Group",
+   "site": "hunzagroup.com",
+   "sector": "Other",
+   "v": 2,
+   "first_seen": "2026-12-10T09:37:48.883146+00:00",
+   "story": "114524c65b61"
   },
   {
    "id": "0529b9212cb9",
@@ -3772,26 +3794,6 @@
    "lang": "EN",
    "first_seen": "2026-10-07T08:39:17.427263+00:00",
    "story": "428ef8b6a13f"
-  },
-  {
-   "id": "d302f5037ea2",
-   "title": "联合药业遭网络攻击 个人资料或外泄",
-   "url": "https://www.klsescreener.com/v2/news/view/1790765/联合药业遭网络攻击_个人资料或外泄",
-   "source": "ransomware.live cyberattacks (MY)",
-   "type": "Cyberattack log",
-   "trust": "Media report",
-   "date": "2026-09-11T00:00:00+00:00",
-   "snippet": "La société de produits pharmaceutiques Duopharma Biotech a été victime d'une cyberattaque, avec des intrus non autorisés accédant à son infrastructure informatique. Une enquête préliminaire suggère que des archives, pote",
-   "score": 6,
-   "reasons": [
-    "Country = MY per ransomware.live"
-   ],
-   "lang": "EN",
-   "group": "",
-   "sector": "",
-   "v": 2,
-   "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "d302f5037ea2"
   }
  ],
  "health": [
@@ -3801,15 +3803,15 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "Google News (BM)",
    "type": "News",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -3817,7 +3819,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -3825,7 +3827,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -3833,7 +3835,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -3841,15 +3843,15 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "Lowyat.NET",
    "type": "News",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "error": "HTTP Error 502: Bad Gateway",
-   "last_ok": "2026-12-09T05:45:56.863202+00:00"
+   "error": "",
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -3857,7 +3859,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -3872,7 +3874,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-11-10T09:50:28.250768+00:00"
   },
   {
@@ -3880,7 +3882,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-09T06:29:11.579296+00:00"
   },
   {
@@ -3889,7 +3891,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "The Record",
@@ -3897,7 +3899,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -3905,7 +3907,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "The Hacker News",
@@ -3913,7 +3915,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -3921,7 +3923,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -3929,7 +3931,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -3937,7 +3939,7 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -3951,17 +3953,17 @@
    "name": "ransomware.live victims (MY)",
    "type": "Tracker",
    "ok": true,
-   "count": 30,
+   "count": 31,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
    "type": "Cyberattack log",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -3969,7 +3971,7 @@
    "ok": true,
    "count": 6,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -3977,7 +3979,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -3985,7 +3987,7 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-09T20:58:55.550762+00:00"
+   "last_ok": "2026-12-10T09:37:48.883146+00:00"
   }
  ],
  "cases": {},
