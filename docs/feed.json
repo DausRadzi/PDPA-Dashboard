@@ -1,6 +1,67 @@
 {
- "generated": "2026-12-10T09:37:48.883146+00:00",
+ "generated": "2026-12-11T03:27:52.716602+00:00",
  "items": [
+  {
+   "id": "852f6a905f3f",
+   "title": "Malaysia Berjaya Atasi Serangan Siber Meski Terpaksa Berbelanja Besar – PM Anwar – Harapan Madani - Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE83YWYwSkFvbm54OVlCYmVic1Q5Y2dyMHdJUzk0V1ZDcXhtVUtZYnZhdldTQ2ViUDA5MnE0?oc=5",
+   "source": "Howl.Link (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-10T16:36:31+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-11T03:27:52.716602+00:00",
+   "story": "852f6a905f3f",
+   "alerted": true
+  },
+  {
+   "id": "1a6467a870d7",
+   "title": "Puluhan ribu serangan siber sebulan, Malaysia berjaya tangkis - Harian Metro",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObk9pME9yUHU2dWJrVVBoWmV4YXA1M0xGY1pWM1pSdzRhbGV3WktRdEQzcW9seHhRUk5MZjhqdENpZzQ2RHFzblZaWjA4dzVIa0NTZl8yVF9jelFyOXNScXp4X3VfOWJfS3FpYzR1WDAtMU4zQ0t2OXVPMEk0UlhtNWhMemtzVFBzNWZSakM0ek8tV01oT3pRNzlqZlE3Tkh5UHFiZ2NnU19yN1loZnFBUNIBtgFBVV95cUxNY20yNlo3bkVMeENRN1hWdE9EMzdERmEteDBUS1lwUVpRbGVDMldXYWw2Z0VScmFJSm5LQzVkZmVmLUlNZlhhRTlSaGp1cDBkS2FIYWNKcl96a0UzNVdULVNSbGRCVEFRSzVZd2lZQjNKcHN3UFYyS3FfOTZ2WlAyYXo0cndnRmdBWmNhd2s0VTh3dnpFTkc5Q3JrVHJIdnpyTktYb2dMbkE4MzRibnlCV0h2N19ldw?oc=5",
+   "source": "Harian Metro (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-10T12:08:17+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-11T03:27:52.716602+00:00",
+   "story": "1a6467a870d7",
+   "alerted": true
+  },
+  {
+   "id": "33102c5b3374",
+   "title": "O’Briens listed by thegentlemen ransomware group",
+   "url": "https://www.ransomware.live/group/thegentlemen",
+   "source": "ransomware.live search: malaysia",
+   "type": "Tracker",
+   "trust": "Actor claim",
+   "date": "2026-12-10T09:11:04.690408+00:00",
+   "snippet": "obriens.com.my O’Briens Irish Sandwich Cafe Malaysia is the Malaysian arm of the Irish sandwich-café chain founded in Dublin in 1988 by Brody Sweeney. CEO Brian Pua opened the first Malaysian café at Great Eastern Mall, ",
+   "score": 6,
+   "reasons": [
+    "Malaysian company name or .my domain"
+   ],
+   "lang": "EN",
+   "group": "thegentlemen",
+   "victim": "O’Briens",
+   "site": "obriens.com.my",
+   "sector": "Retail & E-Commerce",
+   "v": 2,
+   "first_seen": "2026-12-11T03:27:52.716602+00:00",
+   "story": "33102c5b3374",
+   "alerted": true
+  },
   {
    "id": "487ddcf75c7b",
    "title": "Mandom (Malaysia) Sdn. Bhd listed by deadlock ransomware group",
@@ -3732,68 +3793,6 @@
    ],
    "lang": "EN",
    "story": "seed000001"
-  },
-  {
-   "id": "ed6a7e764250",
-   "title": "Port of Tanjung Pelepas listed by direwolf ransomware group",
-   "url": "https://socradar.io/free-tools/ransomware-intelligence/victims/port-of-tanjung-pelepas-direwolf-4f699272",
-   "source": "SOCRadar ransomware (MY)",
-   "type": "Tracker",
-   "trust": "Actor claim",
-   "date": "2026-09-12T02:09:40.020560+00:00",
-   "snippet": "Source: SOCRadar free ransomware tracker. Date is approximate (page shows relative age).",
-   "score": 6,
-   "reasons": [
-    "Country = MY per SOCRadar"
-   ],
-   "lang": "EN",
-   "group": "direwolf",
-   "victim": "Port of Tanjung Pelepas",
-   "sector": "Transportation",
-   "site": "ptp.com.my",
-   "approx": true,
-   "v": 2,
-   "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "b2c26ff68e01"
-  },
-  {
-   "id": "b2c26ff68e01",
-   "title": "Port of Tanjung Pelepas listed by direwolf ransomware group",
-   "url": "https://www.ransomware.live/group/direwolf",
-   "source": "ransomware.live victims (MY)",
-   "type": "Tracker",
-   "trust": "Actor claim",
-   "date": "2026-09-11T15:54:58.991295+00:00",
-   "snippet": "Marine Shipping & Transportation",
-   "score": 6,
-   "reasons": [
-    "Country = MY per tracker"
-   ],
-   "lang": "EN",
-   "group": "direwolf",
-   "victim": "Port of Tanjung Pelepas",
-   "site": "ptp.com.my",
-   "sector": "Transportation",
-   "v": 2,
-   "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "b2c26ff68e01"
-  },
-  {
-   "id": "428ef8b6a13f",
-   "title": "Personal data believed stolen in cyberattack at pharma company",
-   "url": "https://www.freemalaysiatoday.com/category/nation/2026/09/11/personal-data-believed-stolen-in-cyberattack-at-pharma-company",
-   "source": "Bing News (EN)",
-   "type": "News",
-   "trust": "Media report",
-   "date": "2026-09-11T12:46:00+00:00",
-   "snippet": "Duopharma Biotech Bhd says preliminary investigations showed a set of data files had been removed but there was no disruption to business operations.",
-   "score": 3,
-   "reasons": [
-    "Malaysian organisation"
-   ],
-   "lang": "EN",
-   "first_seen": "2026-10-07T08:39:17.427263+00:00",
-   "story": "428ef8b6a13f"
   }
  ],
  "health": [
@@ -3803,15 +3802,15 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "Google News (BM)",
    "type": "News",
    "ok": true,
-   "count": 0,
+   "count": 2,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -3819,7 +3818,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -3827,7 +3826,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -3835,7 +3834,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -3843,7 +3842,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -3851,7 +3850,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -3859,7 +3858,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -3882,7 +3881,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-11-09T06:29:11.579296+00:00"
   },
   {
@@ -3891,7 +3890,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "The Record",
@@ -3899,7 +3898,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -3907,7 +3906,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "The Hacker News",
@@ -3915,7 +3914,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -3923,7 +3922,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -3931,7 +3930,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -3939,7 +3938,7 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -3955,7 +3954,7 @@
    "ok": true,
    "count": 31,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -3963,15 +3962,15 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
    "type": "Tracker",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -3979,15 +3978,15 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
    "type": "Tracker",
    "ok": true,
-   "count": 17,
+   "count": 18,
    "error": "",
-   "last_ok": "2026-12-10T09:37:48.883146+00:00"
+   "last_ok": "2026-12-11T03:27:52.716602+00:00"
   }
  ],
  "cases": {},
