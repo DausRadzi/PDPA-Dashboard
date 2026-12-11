@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-11T03:27:52.716602+00:00",
+ "generated": "2026-12-11T20:53:14.294412+00:00",
  "items": [
+  {
+   "id": "3d934d042baf",
+   "title": "Star Concord Logistics listed by thegentlemen ransomware group",
+   "url": "https://www.ransomware.live/group/thegentlemen",
+   "source": "ransomware.live search: malaysia",
+   "type": "Tracker",
+   "trust": "Actor claim",
+   "date": "2026-12-11T16:52:53.709930+00:00",
+   "snippet": "starconcord.com.my Star Concord Logistics handles ocean and air freight forwarding, consolidation, customs brokerage, warehousing and bonded trucking from three Malaysian offices in Port Klang, Penang and Pasir Gudang.In",
+   "score": 6,
+   "reasons": [
+    "Malaysian company name or .my domain"
+   ],
+   "lang": "EN",
+   "group": "thegentlemen",
+   "victim": "Star Concord Logistics",
+   "site": "starconcord.com.my",
+   "sector": "Transportation",
+   "v": 2,
+   "first_seen": "2026-12-11T20:53:14.294412+00:00",
+   "story": "3d934d042baf",
+   "alerted": true
+  },
   {
    "id": "852f6a905f3f",
    "title": "Malaysia Berjaya Atasi Serangan Siber Meski Terpaksa Berbelanja Besar – PM Anwar – Harapan Madani - Howl.Link",
@@ -17,8 +40,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-11T03:27:52.716602+00:00",
-   "story": "852f6a905f3f",
-   "alerted": true
+   "alerted": true,
+   "story": "852f6a905f3f"
   },
   {
    "id": "1a6467a870d7",
@@ -40,6 +63,24 @@
    "alerted": true
   },
   {
+   "id": "115b57516ea8",
+   "title": "Puluhan ribu serangan siber sebulan, Malaysia berjaya tangkis - Harian Metro",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNm1lSUEtMGdUNXRWc1RMNGpkVXpjTHlMWUJBM0lLSHNEclozb1NIMnIwUUk0UmRjMWtrblN5ZEFoUFdBb3R5MXBpdVA3S0FCdmVSaHY3elpMWFBqMUdESFpEY2FzdDhWWFAwVUhGU08wR1Q2Q0ZEREF3cGkwMzljTnE3aUo4VnBTZ2dPOENLc3hCUDRVa2dwaUJHQlk5anhWT084Y1p2Qnp5MlRXQ0xpeG5KWkN5NjVELVhSS05oaGdjWDjSAbYBQVVfeXFMTWNtMjZaN25FTHhDUTdYVnRPRDM3REZhLXgwVEtZcFFaUWxlQzJXV2FsNmdFUnJhSUpuS0M1ZGZlZi1JTWZYYUU5UmhqdXAwZEthSGFjSnJfemtFMzVXVC1TUmxkQlRBUUs1WXdpWUIzSnBzd1BWMktxXzk2dlpQMmF6NHJ3Z0ZnQVpjYXdrNFU4d3Z6RU5HOUNya1RySHZ6ck5LWG9nTG5BODM0Ym55QldIdjdfZXc?oc=5",
+   "source": "Harian Metro (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-10T12:08:17+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-11T20:53:14.294412+00:00",
+   "story": "1a6467a870d7"
+  },
+  {
    "id": "33102c5b3374",
    "title": "O’Briens listed by thegentlemen ransomware group",
    "url": "https://www.ransomware.live/group/thegentlemen",
@@ -59,8 +100,8 @@
    "sector": "Retail & E-Commerce",
    "v": 2,
    "first_seen": "2026-12-11T03:27:52.716602+00:00",
-   "story": "33102c5b3374",
-   "alerted": true
+   "alerted": true,
+   "story": "33102c5b3374"
   },
   {
    "id": "487ddcf75c7b",
@@ -3802,7 +3843,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -3810,7 +3851,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -3818,7 +3859,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -3826,7 +3867,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -3834,7 +3875,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -3842,7 +3883,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -3850,7 +3891,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -3858,7 +3899,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -3890,7 +3931,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "The Record",
@@ -3898,7 +3939,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -3906,7 +3947,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "The Hacker News",
@@ -3914,7 +3955,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -3922,7 +3963,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -3930,7 +3971,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -3938,7 +3979,7 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -3952,9 +3993,9 @@
    "name": "ransomware.live victims (MY)",
    "type": "Tracker",
    "ok": true,
-   "count": 31,
+   "count": 32,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -3962,7 +4003,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -3970,7 +4011,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -3978,15 +4019,15 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
    "type": "Tracker",
    "ok": true,
-   "count": 18,
+   "count": 19,
    "error": "",
-   "last_ok": "2026-12-11T03:27:52.716602+00:00"
+   "last_ok": "2026-12-11T20:53:14.294412+00:00"
   }
  ],
  "cases": {},
