@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-13T02:54:38.832870+00:00",
+ "generated": "2026-12-13T17:42:54.396203+00:00",
  "items": [
+  {
+   "id": "1e72e9474814",
+   "title": "NACSA Warns Of AI-Driven Cyber Threats Following Petron Attack",
+   "url": "https://www.lowyat.net/2026/411478/nacsa-ai-cyber-threats-petron/",
+   "source": "Lowyat.NET",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-13T04:33:48+00:00",
+   "snippet": "The National Cyber Security Agency (NACSA) has warned of growing cyber threats driven by artificial intelligence (AI), following a recent cyberattack on Petron Malaysia’s Fleet Card system. The agency cautioned that mali",
+   "score": 6,
+   "reasons": [
+    "mentions Malaysia",
+    "Malaysian regulator/law"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-13T17:42:54.396203+00:00",
+   "story": "1e72e9474814",
+   "alerted": true
+  },
   {
    "id": "3d934d042baf",
    "title": "Star Concord Logistics listed by thegentlemen ransomware group",
@@ -3824,7 +3843,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -3832,7 +3851,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -3840,7 +3859,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -3848,14 +3867,14 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
-   "ok": true,
-   "count": 2,
-   "error": "",
+   "ok": false,
+   "count": 0,
+   "error": "not well-formed (invalid token): line 1, column 41",
    "last_ok": "2026-12-13T02:54:38.832870+00:00"
   },
   {
@@ -3864,15 +3883,15 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "Lowyat.NET",
    "type": "News",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -3880,7 +3899,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -3912,7 +3931,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "The Record",
@@ -3920,7 +3939,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -3928,7 +3947,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "The Hacker News",
@@ -3936,7 +3955,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -3944,7 +3963,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -3952,7 +3971,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -3960,7 +3979,7 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -3976,7 +3995,7 @@
    "ok": true,
    "count": 32,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -3984,7 +4003,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -3992,7 +4011,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -4000,7 +4019,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -4008,7 +4027,7 @@
    "ok": true,
    "count": 19,
    "error": "",
-   "last_ok": "2026-12-13T02:54:38.832870+00:00"
+   "last_ok": "2026-12-13T17:42:54.396203+00:00"
   }
  ],
  "cases": {},
