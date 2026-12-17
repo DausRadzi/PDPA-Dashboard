@@ -1,6 +1,23 @@
 {
- "generated": "2026-12-17T09:50:19.053571+00:00",
+ "generated": "2026-12-17T16:34:53.678433+00:00",
  "items": [
+  {
+   "id": "c17a5d399577",
+   "title": "The Edge Malaysia confirms subscriber data breach, urges immediate password reset",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/17/the-edge-malaysia-confirms-subscriber-data-breach-urges-immediate-password-reset/247540",
+   "source": "Bing News (PDPA)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-17T07:42:00+00:00",
+   "snippet": "The Edge Malaysia has confirmed that subscribers’ personal data has been compromised in a cybersecurity breach involving a third-party service ...",
+   "score": 3,
+   "reasons": [
+    "mentions Malaysia"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-17T09:50:19.053571+00:00",
+   "story": "c8607c0c21be"
+  },
   {
    "id": "09982380e9a0",
    "title": "The Edge Malaysia confirms subscriber data breach, urges immediate password reset - Malay Mail",
@@ -16,7 +33,24 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-17T09:50:19.053571+00:00",
-   "story": "c17a5d399577"
+   "story": "c8607c0c21be"
+  },
+  {
+   "id": "277bb297b95b",
+   "title": "The Edge Malaysia confirms subscriber data breach, urges immediate password reset - Malay Mail",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdjhGSUhkdC1jYjVIU3h4Z21BYnhNM1dOaTJSNktRc3dRYlZ6cU5uY1J2a21LeDllM3Nsa0NQcHV0ZmRjenZETS1UdHl6RzRBWnFDbVZNUW9EV2tDeUhGQ0JseXVkZS1fdzRZbnlTd1NBM3BDUS1VdVI5dlpTUV9kX1c2WnNtY2ZmMnZOcUkyUGRtMFhNTEVKcW1Da1FjMGNxeEtoNDRTWXNnT2NoQ2NqLW1ULTUybmpUTHlpTU9YY1FIaEFESkFZemNFT2pzU25hSlRqetIB2gFBVV95cUxOYTNJZTNIMHhWY2pMOGVvWmhJSU01dUNrbk5xLURHVWRJSloyUU5ycDR5RU9DM24zQlpqcjZNanJmUmdyTVJJZGpPYkcxTkVmU08telJyMFF4MjMybFoyRElYTzlHcVVBLW12M0M2YnNuYW15dVB5akk1TUJQdWxVVGRIYkpRTUd4RnpXQldjMF9wZUdNbWhCNzRkVFpvMjl0Z0tzaXdpTVQ0bjZJV3J1OG94YlZrZXFkSkJ0X2p5ZzNJSlJHb3QtLVFDVGw1YmhNS1pjYTlYWngyQQ?oc=5",
+   "source": "Malay Mail (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-17T07:41:51+00:00",
+   "snippet": "",
+   "score": 3,
+   "reasons": [
+    "mentions Malaysia"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-17T16:34:53.678433+00:00",
+   "story": "c8607c0c21be"
   },
   {
    "id": "c8607c0c21be",
@@ -33,24 +67,7 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-17T09:50:19.053571+00:00",
-   "story": "c17a5d399577"
-  },
-  {
-   "id": "c17a5d399577",
-   "title": "The Edge Malaysia confirms subscriber data breach, urges immediate password reset",
-   "url": "https://www.malaymail.com/news/malaysia/2026/12/17/the-edge-malaysia-confirms-subscriber-data-breach-urges-immediate-password-reset/247540",
-   "source": "Bing News (PDPA)",
-   "type": "News",
-   "trust": "Media report",
-   "date": "2026-12-16T17:42:00+00:00",
-   "snippet": "The Edge Malaysia has confirmed that subscribers’ personal data has been compromised in a cybersecurity breach involving a third-party service ...",
-   "score": 3,
-   "reasons": [
-    "mentions Malaysia"
-   ],
-   "lang": "EN",
-   "first_seen": "2026-12-17T09:50:19.053571+00:00",
-   "story": "c17a5d399577"
+   "story": "c8607c0c21be"
   },
   {
    "id": "4b285d7b1d4e",
@@ -3928,15 +3945,15 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "Google News (BM)",
    "type": "News",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -3944,7 +3961,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -3952,7 +3969,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -3960,7 +3977,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -3968,7 +3985,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -3976,7 +3993,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -3984,14 +4001,14 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "Reddit r/malaysia",
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-11-10T17:50:33.773344+00:00"
   },
   {
@@ -4016,7 +4033,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "The Record",
@@ -4024,7 +4041,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -4032,7 +4049,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "The Hacker News",
@@ -4040,7 +4057,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -4048,7 +4065,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -4056,7 +4073,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -4064,7 +4081,7 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -4080,7 +4097,7 @@
    "ok": true,
    "count": 33,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -4088,7 +4105,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -4096,7 +4113,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -4104,7 +4121,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -4112,7 +4129,7 @@
    "ok": true,
    "count": 19,
    "error": "",
-   "last_ok": "2026-12-17T09:50:19.053571+00:00"
+   "last_ok": "2026-12-17T16:34:53.678433+00:00"
   }
  ],
  "cases": {},
