@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-18T13:52:45.220975+00:00",
+ "generated": "2026-12-18T18:54:44.368326+00:00",
  "items": [
+  {
+   "id": "3c9718f0ec9f",
+   "title": "PM Anwar Arah Agensi Kerajaan Hebahkan Kepada Rakyat Tentang Serangan Siber Yang Semakin Meningkat Ukraine antara lokasi serangan siber terhadap Malaysia dikesan, namun pangkalan sebenar penyerang suk",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRlZNUjY2MlA0dzZkSV9zNE9ld0hMSnBiR1NTUURUaEZZcGdUSjYxUlJnTDlWOVQ4dVE1Zm1vMlhDRGtIck1VdURtWjU3eVpUdUM0RlVhYjE1ZFlwb19DSUJvZUhmbEl4ZWp4SDRIamoxXzVWZGNiYnh3blItZ1FiS3A5U3BXQldKc2pNR0NhNnFjODI3RndGY0RXMk1kSGdKYUZYc2NQelpUZkpOU3BmXzhBbzBQbkZWckZqNUFLWFdmY1dIcjdxV3VCQmdfdllQX05KVnFUX0hXN0gyY3c?oc=5",
+   "source": "Facebook (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-18T15:53:59+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-18T13:52:45.220975+00:00",
+   "alerted": true,
+   "story": "3c9718f0ec9f"
+  },
   {
    "id": "8d17b11b9a1b",
    "title": "Ukraine jadi pangkalan serangan siber terhadap Malaysia - THE MALAYSIA PRESS",
@@ -17,8 +36,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-18T13:52:45.220975+00:00",
-   "story": "aaf727c75983",
-   "alerted": true
+   "alerted": true,
+   "story": "aaf727c75983"
   },
   {
    "id": "33527ee3a0e4",
@@ -36,27 +55,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-18T13:52:45.220975+00:00",
-   "story": "aaf727c75983",
-   "alerted": true
-  },
-  {
-   "id": "3c9718f0ec9f",
-   "title": "PM Anwar Arah Agensi Kerajaan Hebahkan Kepada Rakyat Tentang Serangan Siber Yang Semakin Meningkat Ukraine antara lokasi serangan siber terhadap Malaysia dikesan, namun pangkalan sebenar penyerang suk",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRlZNUjY2MlA0dzZkSV9zNE9ld0hMSnBiR1NTUURUaEZZcGdUSjYxUlJnTDlWOVQ4dVE1Zm1vMlhDRGtIck1VdURtWjU3eVpUdUM0RlVhYjE1ZFlwb19DSUJvZUhmbEl4ZWp4SDRIamoxXzVWZGNiYnh3blItZ1FiS3A5U3BXQldKc2pNR0NhNnFjODI3RndGY0RXMk1kSGdKYUZYc2NQelpUZkpOU3BmXzhBbzBQbkZWckZqNUFLWFdmY1dIcjdxV3VCQmdfdllQX05KVnFUX0hXN0gyY3c?oc=5",
-   "source": "Facebook (Google News)",
-   "type": "News",
-   "trust": "Media report",
-   "date": "2026-12-18T11:11:40+00:00",
-   "snippet": "",
-   "score": 4,
-   "reasons": [
-    "mentions Malaysia",
-    "Bahasa Malaysia breach terms"
-   ],
-   "lang": "BM",
-   "first_seen": "2026-12-18T13:52:45.220975+00:00",
-   "story": "3c9718f0ec9f",
-   "alerted": true
+   "alerted": true,
+   "story": "aaf727c75983"
   },
   {
    "id": "c1f126340ddb",
@@ -95,6 +95,24 @@
    "alerted": true
   },
   {
+   "id": "05e6f7703e09",
+   "title": "Ukraine dikesan antara lokasi pangkalan serangan siber ke atas Malaysia – Anwar - Saluran 122",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeG1NSEk2Y05JSElBQlFaM0tPVDJ4SWVqYkZxTXZGamVwN1ZNWXJwUkNlOWpmc0xGYWtKQUhXNUJBT200Z3NCQVllRUM5cVlCeUJvMTVPV1VBY1RSTGhvWGduUkQyMDc5VnFZajRsLWxpalhPaHc3Q0V0QUxqQkdPWWtQNU5YY0lyR3dhY09hT1l2N2dZcV9SU3o3RTJDdnRybnNuM3JRekhTb21TdEJSNjFqLWM?oc=5",
+   "source": "Saluran 122 (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-18T08:20:00+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-18T18:54:44.368326+00:00",
+   "story": "aaf727c75983"
+  },
+  {
    "id": "2503b086f238",
    "title": "Lokasi sebenar serangan siber ke atas Malaysia sukar dikesan – Anwar - Malaysia Tribune",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSEc4SjZCWjAzdEk2YzZsb0dhamFQS0VHVVVwWm5LajJiTDcyNDFFQzRJV1hMMTY2OEZZMUZ1MWw5N0F2Y093TnkyWFlXajR5M0NHM2tqaldLQXhWMGZPbEsydWRSN2E5WWZjZGdONUt0MzZVSGlyX1JuVkE2UVVVTHFTcEZOS3ZSaWVYOWR2eUtnazhHbEdzRWxfdlU?oc=5",
@@ -110,8 +128,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-18T13:52:45.220975+00:00",
-   "story": "2503b086f238",
-   "alerted": true
+   "alerted": true,
+   "story": "2503b086f238"
   },
   {
    "id": "aaf727c75983",
@@ -129,8 +147,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-18T13:52:45.220975+00:00",
-   "story": "aaf727c75983",
-   "alerted": true
+   "alerted": true,
+   "story": "aaf727c75983"
   },
   {
    "id": "f55f5c249ab0",
@@ -148,8 +166,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-18T13:52:45.220975+00:00",
-   "story": "f55f5c249ab0",
-   "alerted": true
+   "alerted": true,
+   "story": "f55f5c249ab0"
   },
   {
    "id": "f70f8772134b",
@@ -184,8 +202,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-18T13:52:45.220975+00:00",
-   "story": "0903f674b02e",
-   "alerted": true
+   "alerted": true,
+   "story": "0903f674b02e"
   },
   {
    "id": "c17a5d399577",
@@ -4149,7 +4167,7 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -4157,7 +4175,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -4165,7 +4183,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -4173,7 +4191,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -4181,7 +4199,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -4189,7 +4207,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -4197,7 +4215,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -4205,7 +4223,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -4237,7 +4255,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "The Record",
@@ -4245,7 +4263,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -4253,7 +4271,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "The Hacker News",
@@ -4261,7 +4279,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -4269,7 +4287,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -4277,7 +4295,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -4285,7 +4303,7 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -4301,7 +4319,7 @@
    "ok": true,
    "count": 33,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -4309,7 +4327,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -4317,7 +4335,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -4325,7 +4343,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -4333,7 +4351,7 @@
    "ok": true,
    "count": 19,
    "error": "",
-   "last_ok": "2026-12-18T13:52:45.220975+00:00"
+   "last_ok": "2026-12-18T18:54:44.368326+00:00"
   }
  ],
  "cases": {},
