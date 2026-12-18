@@ -1,6 +1,156 @@
 {
- "generated": "2026-12-18T06:35:35.536817+00:00",
+ "generated": "2026-12-18T13:52:45.220975+00:00",
  "items": [
+  {
+   "id": "8d17b11b9a1b",
+   "title": "Ukraine jadi pangkalan serangan siber terhadap Malaysia - THE MALAYSIA PRESS",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTHhWTTd1ODlZZFNZbXR6SXRYR3lseDM5Ym9iS2hoYjh1OFJFWDBHM0JRcDNHWnFFMXBLejQ2eWl5WW9yRk9vMzI4bGc4d2pOZmdzaWVQekZvSHlKSDNuLUJjV2UtRERMWmZBRHljZkxKWE5STXQtUGxxUFFVVDFTenRDSVZfdGcyZkRrc0VR?oc=5",
+   "source": "THE MALAYSIA PRESS (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-18T12:20:42+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-18T13:52:45.220975+00:00",
+   "story": "aaf727c75983",
+   "alerted": true
+  },
+  {
+   "id": "33527ee3a0e4",
+   "title": "Ukraine Antara Pangkalan Utama Serangan Siber Terhadap Malaysia - PM - Newswav",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZHRid0F5eHZjRU9CVEJOcHJkZGJlZ0tUeE1BOW9KUnZ5NWFuSDEybU1pQ2hSYjRoc05kQkxKNXpReFF1bTVpR0U1bWVVVmNsVDNXeTlOY3NNT2lrelJCd3NzbFFicGNWWXdnTzRmcE05VmxEcTNqd0RwX3pQcmhmTHlBYm5WM3h3My0wVjdMWG1TblUxWWQzM20wMnRXbHBZR3FaTEY3MHpKeXM?oc=5",
+   "source": "Newswav (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-18T12:08:00+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-18T13:52:45.220975+00:00",
+   "story": "aaf727c75983",
+   "alerted": true
+  },
+  {
+   "id": "3c9718f0ec9f",
+   "title": "PM Anwar Arah Agensi Kerajaan Hebahkan Kepada Rakyat Tentang Serangan Siber Yang Semakin Meningkat Ukraine antara lokasi serangan siber terhadap Malaysia dikesan, namun pangkalan sebenar penyerang suk",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRlZNUjY2MlA0dzZkSV9zNE9ld0hMSnBiR1NTUURUaEZZcGdUSjYxUlJnTDlWOVQ4dVE1Zm1vMlhDRGtIck1VdURtWjU3eVpUdUM0RlVhYjE1ZFlwb19DSUJvZUhmbEl4ZWp4SDRIamoxXzVWZGNiYnh3blItZ1FiS3A5U3BXQldKc2pNR0NhNnFjODI3RndGY0RXMk1kSGdKYUZYc2NQelpUZkpOU3BmXzhBbzBQbkZWckZqNUFLWFdmY1dIcjdxV3VCQmdfdllQX05KVnFUX0hXN0gyY3c?oc=5",
+   "source": "Facebook (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-18T11:11:40+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-18T13:52:45.220975+00:00",
+   "story": "3c9718f0ec9f",
+   "alerted": true
+  },
+  {
+   "id": "c1f126340ddb",
+   "title": "Anwar: Cyberattacks Target Govt Agencies, Banks And Private Firms; Ukraine Among Possible Origins",
+   "url": "https://www.lowyat.net/2026/411949/anwar-cyberattacks-govt-agencies/",
+   "source": "Lowyat.NET",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-18T10:02:05+00:00",
+   "snippet": "Prime Minister Datuk Seri Anwar Ibrahim has ordered security agencies to strengthen Malaysia’s cyber defences following a wave of cyberattacks targeting government agencies, financial institutions and private companies. ",
+   "score": 3,
+   "reasons": [
+    "mentions Malaysia"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-18T13:52:45.220975+00:00",
+   "story": "c1f126340ddb"
+  },
+  {
+   "id": "2c1e8babd23c",
+   "title": "Ukraine dikesan antara lokasi pangkalan serangan siber ke atas Malaysia – Anwar - Malaysia Dateline",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0ExTmw3NEZTNE1zd20wMnQxQldSbElscUFJTHphLTcwMEhmRVctVEVxWXJ5aWFlWmFYLWE1N3NFZ2hpX3I1MjcwMUNfLVU1aWMybTZnUUI1SmVzUmRLN0xicm9wZVNPZFJOUzNLZGJ2ampiUi1aeXI3c0traXBrTlgtVlUtX1pDOTFRbno5ME5hY2RPcEtEU2NITVd3VnRlam00OTlNVUtyZUVtc0VwYQ?oc=5",
+   "source": "Malaysia Dateline (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-18T09:00:00+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-18T13:52:45.220975+00:00",
+   "story": "aaf727c75983",
+   "alerted": true
+  },
+  {
+   "id": "2503b086f238",
+   "title": "Lokasi sebenar serangan siber ke atas Malaysia sukar dikesan – Anwar - Malaysia Tribune",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSEc4SjZCWjAzdEk2YzZsb0dhamFQS0VHVVVwWm5LajJiTDcyNDFFQzRJV1hMMTY2OEZZMUZ1MWw5N0F2Y093TnkyWFlXajR5M0NHM2tqaldLQXhWMGZPbEsydWRSN2E5WWZjZGdONUt0MzZVSGlyX1JuVkE2UVVVTHFTcEZOS3ZSaWVYOWR2eUtnazhHbEdzRWxfdlU?oc=5",
+   "source": "Malaysia Tribune (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-18T08:13:58+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-18T13:52:45.220975+00:00",
+   "story": "2503b086f238",
+   "alerted": true
+  },
+  {
+   "id": "aaf727c75983",
+   "title": "Ukraine antara lokasi dikesan jadi pangkalan serangan siber terhadap Malaysia - Anwar | Sinar Harian - Sinar Harian",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcWJwRXdVQUxrc0FqM256UGxyVUdDaGpNNzNDNnZ4bmxEcEV3NlhQbjNRZHpCd1dReWE1bEltTmNldmZBNll1YWxmZkREVGJXT1g4U2ozR1ZselFYM1UyT2V1eDBFelE3bFlkVXNtX0oySDY1cklOWFFJbmVXYW9hblBrYnVaUXZfNWJQdkhNN0VJVjZOb0V6VE9ieDNZVjZyeURvUFVidWJnWFdnYzZEN1k4ZWRiS2d6a3FBZjFSelJpUjdOUlB0NzlXY3dVZ3NudmNaTlRURDFEcXl5dzdCUNIBXEFVX3lxTE9sakJwV0hRSHpEd1F0U2xieHNvN0VnVHNtNjJSenJiYzR3ZkJiZXllczB4U1pxSkptSnhZWElESEl3V1lOWmtVeHM1ak9iSllCY2JnMVZiampVTmsx?oc=5",
+   "source": "Sinar Harian (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-18T07:47:00+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-18T13:52:45.220975+00:00",
+   "story": "aaf727c75983",
+   "alerted": true
+  },
+  {
+   "id": "f55f5c249ab0",
+   "title": "Sebahagian serangan siber terhadap Malaysia dilancarkan dari Ukraine - PM - mStar",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdHpVTGQtY3AyVEhMSHY0RU1SY2ZweWo2SDVaYjVleXFlU2Vwb0xYWVg5cGR0bk85WjVTX04xUXBfQ0JPVk9iTFE5SzExR1plY2hOeUU4Qk85LU1weVpXbUFiVHVlV0pncTM1LXdnVWtWbkswS3pOUU56TVRpcThKc3V6dVllbEJHc19CSmxfRmVkaXY4NkE1TzBPSjA4dTFYMno4UmV6TUpRREF4c0VWZXJHNldOdVZRVEdvakhQdw?oc=5",
+   "source": "mStar (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-18T07:45:00+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-18T13:52:45.220975+00:00",
+   "story": "f55f5c249ab0",
+   "alerted": true
+  },
   {
    "id": "f70f8772134b",
    "title": "Malaysia detects dozens to hundreds of attempted cyberattacks on national institutions daily, Anwar Ibrahim says - The Online Citizen",
@@ -17,6 +167,25 @@
    "lang": "EN",
    "first_seen": "2026-12-18T06:35:35.536817+00:00",
    "story": "f70f8772134b"
+  },
+  {
+   "id": "0903f674b02e",
+   "title": "Malaysia faces cyberattacks every day, says Anwar",
+   "url": "https://www.msn.com/en-my/news/national/malaysia-faces-cyberattacks-every-day-says-anwar/ar-AA2jOjuB",
+   "source": "Bing News (EN)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-17T15:00:00+00:00",
+   "snippet": "PUTRAJAYA: Malaysia is not taking the growing threat of cyberattacks lightly, with Datuk Seri Anwar Ibrahim revealing that he receives daily reports on attempts to breach the country's systems.",
+   "score": 6,
+   "reasons": [
+    "mentions Malaysia",
+    "Malaysian place"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-18T13:52:45.220975+00:00",
+   "story": "0903f674b02e",
+   "alerted": true
   },
   {
    "id": "c17a5d399577",
@@ -3980,15 +4149,15 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "Google News (BM)",
    "type": "News",
    "ok": true,
-   "count": 1,
+   "count": 8,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -3996,15 +4165,15 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "Bing News (EN)",
    "type": "News",
    "ok": true,
-   "count": 0,
+   "count": 2,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -4012,7 +4181,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -4020,15 +4189,15 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "Lowyat.NET",
    "type": "News",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -4036,7 +4205,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -4059,7 +4228,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-09T06:29:11.579296+00:00"
   },
   {
@@ -4068,7 +4237,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "The Record",
@@ -4076,7 +4245,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -4084,7 +4253,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "The Hacker News",
@@ -4092,7 +4261,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -4100,7 +4269,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -4108,7 +4277,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -4116,7 +4285,7 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -4132,7 +4301,7 @@
    "ok": true,
    "count": 33,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -4140,7 +4309,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -4148,7 +4317,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -4156,7 +4325,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -4164,7 +4333,7 @@
    "ok": true,
    "count": 19,
    "error": "",
-   "last_ok": "2026-12-18T06:35:35.536817+00:00"
+   "last_ok": "2026-12-18T13:52:45.220975+00:00"
   }
  ],
  "cases": {},
