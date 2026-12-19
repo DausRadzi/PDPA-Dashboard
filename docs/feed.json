@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T14:10:40.383470+00:00",
+ "generated": "2026-12-19T18:27:09.667477+00:00",
  "items": [
   {
    "id": "3c9718f0ec9f",
@@ -19,6 +19,24 @@
    "first_seen": "2026-12-18T13:52:45.220975+00:00",
    "alerted": true,
    "story": "3c9718f0ec9f"
+  },
+  {
+   "id": "195b786ed1c4",
+   "title": "Malaysia Airlines says IT systems unaffected by Amadeus data breach - NST Online",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUUUxVW01Q0lYU0FQYmpnSTBGTm56RWkwRXlfeGk5TWFPSGhMQl9Fdm1FQzhNWlVXSFJnc1BuS1UtdEtic1VKbHI1SXVyTVVNdWdHN0F2azhWdDU3X1VNcE9JTnU1SVZDM2RjT3FrbTlTOUtKX3lOVmVLZEFsaGJldWJHN211Z2ZNbVYtdzVxN2pNeGxQekpYd2tqZnhVb3d2MTZTelNTMUU5cW00ZWFvNk9SOHBrSjhFcW5SRlhLdXhPOUQzVmM1aTdmSnFHT2daNmNPLdIBxAFBVV95cUxNNlNSQWZvaUUyOGc3MEZuTWc1VlRfQlVWMnZMc1d3SURTZ1pDZ2hWN040aTdrVkFVTFg4ajFCVjN2OTYxUFZwdHlHSERkN0J3QmJyTE0zbzA4bFVBVDVtWHVmZVZWUm1WbUdxOUxabUduVHhzalQzQ1NpM2NZQzFOQ19qV3FMajI2dXhQanFkM2NEbzZoalFFTFE0aGdVM2ZpMnFLRlVvX3dUY1R5M3NWbkRXei0wd1NobUdiNDk0NGh1aEdY?oc=5",
+   "source": "NST Online (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-18T20:41:35+00:00",
+   "snippet": "",
+   "score": 6,
+   "reasons": [
+    "mentions Malaysia",
+    "Watchlist: malaysia airlines"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-18T06:35:35.536817+00:00",
+   "story": "0460e49a71ec"
   },
   {
    "id": "8d17b11b9a1b",
@@ -384,24 +402,6 @@
    "lang": "EN",
    "first_seen": "2026-12-17T16:34:53.678433+00:00",
    "story": "c8607c0c21be"
-  },
-  {
-   "id": "195b786ed1c4",
-   "title": "Malaysia Airlines says IT systems unaffected by Amadeus data breach - NST Online",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUUUxVW01Q0lYU0FQYmpnSTBGTm56RWkwRXlfeGk5TWFPSGhMQl9Fdm1FQzhNWlVXSFJnc1BuS1UtdEtic1VKbHI1SXVyTVVNdWdHN0F2azhWdDU3X1VNcE9JTnU1SVZDM2RjT3FrbTlTOUtKX3lOVmVLZEFsaGJldWJHN211Z2ZNbVYtdzVxN2pNeGxQekpYd2tqZnhVb3d2MTZTelNTMUU5cW00ZWFvNk9SOHBrSjhFcW5SRlhLdXhPOUQzVmM1aTdmSnFHT2daNmNPLdIBxAFBVV95cUxNNlNSQWZvaUUyOGc3MEZuTWc1VlRfQlVWMnZMc1d3SURTZ1pDZ2hWN040aTdrVkFVTFg4ajFCVjN2OTYxUFZwdHlHSERkN0J3QmJyTE0zbzA4bFVBVDVtWHVmZVZWUm1WbUdxOUxabUduVHhzalQzQ1NpM2NZQzFOQ19qV3FMajI2dXhQanFkM2NEbzZoalFFTFE0aGdVM2ZpMnFLRlVvX3dUY1R5M3NWbkRXei0wd1NobUdiNDk0NGh1aEdY?oc=5",
-   "source": "NST Online (Google News)",
-   "type": "News",
-   "trust": "Media report",
-   "date": "2026-12-17T06:12:20+00:00",
-   "snippet": "",
-   "score": 6,
-   "reasons": [
-    "mentions Malaysia",
-    "Watchlist: malaysia airlines"
-   ],
-   "lang": "EN",
-   "first_seen": "2026-12-18T06:35:35.536817+00:00",
-   "story": "0460e49a71ec"
   },
   {
    "id": "c8607c0c21be",
@@ -4330,9 +4330,9 @@
    "name": "Google News (EN)",
    "type": "News",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -4340,7 +4340,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -4348,7 +4348,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -4356,23 +4356,23 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "Bing News (PDPA)",
    "type": "News",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -4380,7 +4380,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -4388,7 +4388,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -4403,7 +4403,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-10T09:50:28.250768+00:00"
   },
   {
@@ -4420,7 +4420,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "The Record",
@@ -4428,7 +4428,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -4436,7 +4436,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "The Hacker News",
@@ -4444,7 +4444,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -4452,7 +4452,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -4460,7 +4460,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -4468,7 +4468,7 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -4484,7 +4484,7 @@
    "ok": true,
    "count": 33,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -4492,7 +4492,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -4500,7 +4500,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -4508,7 +4508,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -4516,7 +4516,7 @@
    "ok": true,
    "count": 19,
    "error": "",
-   "last_ok": "2026-12-19T14:10:40.383470+00:00"
+   "last_ok": "2026-12-19T18:27:09.667477+00:00"
   }
  ],
  "cases": {},
