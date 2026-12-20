@@ -1,6 +1,24 @@
 {
- "generated": "2026-12-20T13:19:42.332467+00:00",
+ "generated": "2026-12-20T18:22:19.367417+00:00",
  "items": [
+  {
+   "id": "c600a4a6c5ed",
+   "title": "KILASAN: Jumlah peserta lawatan pembelajaran ke luar negara MENDAKI naik hampir 3 kali ganda; Data pelanggan IKEA SG terdedah akibat kebocoran data pihak ketiga; Malaysia beri jaminan sistem perbankan",
+   "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNVGRQWVg0TXlPSUx1VlN1WnRVVkZSQkR0OVdJUF9vOG9TUlFoVzI4NVBGLU5BSjdWRWlyN1V3TGNGLWlTSWlYOUFxUVc2X1VVVkMtSHByalNoUDRpcG43OXFmc2QyVm5wT0ZHMmlveDFOalNpbk52TjlpbXcyeUpyVXo2a2NwbWFZanE3TnRsSWd4MWVVeGhvNzdjNXlKRkhBRHJjNlpKUzF0QkZhYzRLTU1GZ0J1c1p6Y0lZd1lTbmJYbGpKbkVSS3VwZjJYazRmZnBKbnNFel94aFI2RTV0Zlp2a0xNbVBCZHhFRW5pWldBajJxM2dteGpOdlViQUxKVzNMMHBQZDI4a1JIY3ZWMWkxWmVIMU1zRDQ2SzFHX2djeTJWYzBnWXdlNmE3b1NhaG1BTjJXOHBWalN3QVhaLVFMc2lDNE5wTDZkUk00VERjVkt0R0tTODBDYW55dw?oc=5",
+   "source": "BERITA Mediacorp (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-20T11:53:00+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-20T18:22:19.367417+00:00",
+   "story": "c600a4a6c5ed"
+  },
   {
    "id": "7d00ec5c470c",
    "title": "Tiada Serangan Siber Ceroboh Akaun Bank Rakyat Malaysia - Fahmi - Newswav",
@@ -18,8 +36,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-20T13:19:42.332467+00:00",
-   "story": "7d00ec5c470c",
-   "alerted": true
+   "alerted": true,
+   "story": "7d00ec5c470c"
   },
   {
    "id": "5cac25df0342",
@@ -37,8 +55,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-20T13:19:42.332467+00:00",
-   "story": "5cac25df0342",
-   "alerted": true
+   "alerted": true,
+   "story": "5cac25df0342"
   },
   {
    "id": "b284db54a25b",
@@ -109,8 +127,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-20T13:19:42.332467+00:00",
-   "story": "dd387efc722d",
-   "alerted": true
+   "alerted": true,
+   "story": "dd387efc722d"
   },
   {
    "id": "5732c8e8edd3",
@@ -147,8 +165,8 @@
    ],
    "lang": "BM",
    "first_seen": "2026-12-20T13:19:42.332467+00:00",
-   "story": "23b6639df558",
-   "alerted": true
+   "alerted": true,
+   "story": "23b6639df558"
   },
   {
    "id": "ae0831e167e3",
@@ -614,7 +632,7 @@
    "id": "c8607c0c21be",
    "title": "The Edge Malaysia confirms subscriber data breach, urges immediate password reset",
    "url": "https://malaysia.news.yahoo.com/edge-malaysia-confirms-subscriber-data-073700132.html",
-   "source": "Bing News (PDPA)",
+   "source": "Bing News (EN)",
    "type": "News",
    "trust": "Media report",
    "date": "2026-12-16T23:37:00+00:00",
@@ -4559,15 +4577,15 @@
    "ok": true,
    "count": 5,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "Google News (BM)",
    "type": "News",
    "ok": true,
-   "count": 8,
+   "count": 9,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -4575,7 +4593,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -4583,23 +4601,23 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "Bing News (PDPA)",
    "type": "News",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -4607,7 +4625,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -4615,14 +4633,14 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "Reddit r/malaysia",
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-10T17:50:33.773344+00:00"
   },
   {
@@ -4638,7 +4656,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-11-09T06:29:11.579296+00:00"
   },
   {
@@ -4647,7 +4665,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "The Record",
@@ -4655,7 +4673,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -4663,7 +4681,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "The Hacker News",
@@ -4671,7 +4689,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -4679,7 +4697,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -4687,14 +4705,14 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
    "type": "Tracker",
    "ok": false,
    "count": 0,
-   "error": "IncompleteRead(81652 bytes read, 402479 more expected)",
+   "error": "IncompleteRead(98036 bytes read, 385230 more expected)",
    "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
@@ -4711,7 +4729,7 @@
    "ok": true,
    "count": 33,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -4719,7 +4737,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -4727,7 +4745,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -4735,7 +4753,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -4743,7 +4761,7 @@
    "ok": true,
    "count": 19,
    "error": "",
-   "last_ok": "2026-12-20T13:19:42.332467+00:00"
+   "last_ok": "2026-12-20T18:22:19.367417+00:00"
   }
  ],
  "cases": {},
