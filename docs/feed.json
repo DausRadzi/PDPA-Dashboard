@@ -1,6 +1,45 @@
 {
- "generated": "2026-12-20T06:19:38.427513+00:00",
+ "generated": "2026-12-20T13:19:42.332467+00:00",
  "items": [
+  {
+   "id": "7d00ec5c470c",
+   "title": "Tiada Serangan Siber Ceroboh Akaun Bank Rakyat Malaysia - Fahmi - Newswav",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWC1wWlZtMzI1YkJ4QXd6ZU10dmRUcEZNNHozbnlBWGF3WVJwNUY4VlRnNnNnWlhPeDdJSnhldmJjZURIY3RZN2x6V1R3S3lVdGtsZHk0d3hmMGFQVkhhQTEyakJpNlZDeXpieHlNbUVVWGlVZ3JETWJZWERsN0hMdkdUV01QVzREYnBvYzFwblJuYXVIZUpXYjd3SmZxc3RqRUFfOA?oc=5",
+   "source": "Newswav (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-20T09:12:00+00:00",
+   "snippet": "",
+   "score": 7,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms",
+    "Watchlist: bank rakyat"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-20T13:19:42.332467+00:00",
+   "story": "7d00ec5c470c",
+   "alerted": true
+  },
+  {
+   "id": "5cac25df0342",
+   "title": "Fahmi: No Savings Theft Due To Cyberattacks",
+   "url": "https://www.lowyat.net/2026/411977/fahmi-no-savings-theft-cyberattacks/",
+   "source": "Lowyat.NET",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-20T08:12:46+00:00",
+   "snippet": "A couple of days ago, the National Security Council (MKN) announced the raising of Malaysia’s National Cybersecurity Threat Level from Moderate to Alert in the next few days. Bank Negara Malaysia (BNM) has also directed ",
+   "score": 6,
+   "reasons": [
+    "mentions Malaysia",
+    "Watchlist: bank negara"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-20T13:19:42.332467+00:00",
+   "story": "5cac25df0342",
+   "alerted": true
+  },
   {
    "id": "b284db54a25b",
    "title": "No cyberattack has directly compromised Malaysians' bank savings, Fahmi assures public - Newswav",
@@ -34,6 +73,82 @@
    "lang": "EN",
    "first_seen": "2026-12-20T06:19:38.427513+00:00",
    "story": "ae0831e167e3"
+  },
+  {
+   "id": "0e1076256872",
+   "title": "Peningkatan Tahap Ancaman Tuntut Kesiapsiagaan Menyeluruh Hadapi Serangan Siber - Pakar",
+   "url": "https://www.bernama.com/bm/am/news.php?id=2650142",
+   "source": "Bing News (BM)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-20T04:26:00+00:00",
+   "snippet": "KUALA LUMPUR, 20 Dis (Bernama) -- Peningkatan Tahap Ancaman Keselamatan Siber Negara (NCTL) daripada Sederhana kepada Waspada menuntut kesiapsiagaan lebih menyeluruh bagi mendepani ancaman siber yang ...",
+   "score": 4,
+   "reasons": [
+    "Malaysian place",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-20T13:19:42.332467+00:00",
+   "story": "2d2027fcd508"
+  },
+  {
+   "id": "dd387efc722d",
+   "title": "Sistem perbankan kekal selamat, simpanan rakyat tidak terancam – Fahmi",
+   "url": "https://themalaysiapress.com/sistem-perbankan-kekal-selamat-simpanan-rakyat-tidak-terancam-fahmi/",
+   "source": "Bing News (BM)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-20T01:00:00+00:00",
+   "snippet": "KUALA LUMPUR - Tiada simpanan rakyat Malaysia dilaporkan dicuri menerusi serangan siber, sekali gus membuktikan sistem perbankan negara masih berada dalam ...",
+   "score": 7,
+   "reasons": [
+    "mentions Malaysia",
+    "Malaysian place",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-20T13:19:42.332467+00:00",
+   "story": "dd387efc722d",
+   "alerted": true
+  },
+  {
+   "id": "5732c8e8edd3",
+   "title": "Sistem perbankan selamat, tiada kecurian simpanan akibat serangan siber setakat ini – Fahmi",
+   "url": "https://wartaoriental.com/2026/12/20/sistem-perbankan-selamat-tiada-kecurian-simpanan-akibat-serangan-siber-setakat-ini-fahmi/",
+   "source": "Bing News (BM)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-20T00:28:00+00:00",
+   "snippet": "Fahmi Fadzil KUALA LUMPUR (Bernama): Menteri Komunikasi Datuk Seri Fahmi Fadzil memaklumkan sistem perbankan negara berada dalam keadaan selamat dan terkawal, tanpa sebarang insiden kecurian simpanan ...",
+   "score": 4,
+   "reasons": [
+    "Malaysian place",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-20T13:19:42.332467+00:00",
+   "story": "23b6639df558",
+   "alerted": true
+  },
+  {
+   "id": "23b6639df558",
+   "title": "Sistem perbankan selamat, tiada kes duit dicuri akibat serangan siber",
+   "url": "https://mediaselangor.com/ms/2026/12/413832",
+   "source": "Bing News (BM)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-19T23:13:00+00:00",
+   "snippet": "KUALA LUMPUR, 20 DIS: Menteri Komunikasi Datuk Seri Fahmi Fadzil memaklumkan sistem perbankan negara berada dalam keadaan selamat dan terkawal, tanpa sebarang insiden kecurian simpanan rakyat akibat ...",
+   "score": 4,
+   "reasons": [
+    "Malaysian place",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-20T13:19:42.332467+00:00",
+   "story": "23b6639df558",
+   "alerted": true
   },
   {
    "id": "ae0831e167e3",
@@ -70,25 +185,6 @@
    "first_seen": "2026-12-20T06:19:38.427513+00:00",
    "story": "2d2027fcd508",
    "alerted": true
-  },
-  {
-   "id": "3c9718f0ec9f",
-   "title": "PM Anwar Arah Agensi Kerajaan Hebahkan Kepada Rakyat Tentang Serangan Siber Yang Semakin Meningkat Ukraine antara lokasi serangan siber terhadap Malaysia dikesan, namun pangkalan sebenar penyerang suk",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRlZNUjY2MlA0dzZkSV9zNE9ld0hMSnBiR1NTUURUaEZZcGdUSjYxUlJnTDlWOVQ4dVE1Zm1vMlhDRGtIck1VdURtWjU3eVpUdUM0RlVhYjE1ZFlwb19DSUJvZUhmbEl4ZWp4SDRIamoxXzVWZGNiYnh3blItZ1FiS3A5U3BXQldKc2pNR0NhNnFjODI3RndGY0RXMk1kSGdKYUZYc2NQelpUZkpOU3BmXzhBbzBQbkZWckZqNUFLWFdmY1dIcjdxV3VCQmdfdllQX05KVnFUX0hXN0gyY3c?oc=5",
-   "source": "Facebook (Google News)",
-   "type": "News",
-   "trust": "Media report",
-   "date": "2026-12-19T10:26:00+00:00",
-   "snippet": "",
-   "score": 4,
-   "reasons": [
-    "mentions Malaysia",
-    "Bahasa Malaysia breach terms"
-   ],
-   "lang": "BM",
-   "first_seen": "2026-12-18T13:52:45.220975+00:00",
-   "alerted": true,
-   "story": "3c9718f0ec9f"
   },
   {
    "id": "195b786ed1c4",
@@ -153,7 +249,7 @@
    "source": "The Sun Malaysia (Google News)",
    "type": "News",
    "trust": "Media report",
-   "date": "2026-12-18T11:14:39+00:00",
+   "date": "2026-12-18T11:05:50+00:00",
    "snippet": "",
    "score": 4,
    "reasons": [
@@ -198,6 +294,25 @@
    "lang": "EN",
    "first_seen": "2026-12-18T13:52:45.220975+00:00",
    "story": "c1f126340ddb"
+  },
+  {
+   "id": "3c9718f0ec9f",
+   "title": "PM Anwar Arah Agensi Kerajaan Hebahkan Kepada Rakyat Tentang Serangan Siber Yang Semakin Meningkat Ukraine antara lokasi serangan siber terhadap Malaysia dikesan, namun pangkalan sebenar penyerang suk",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRlZNUjY2MlA0dzZkSV9zNE9ld0hMSnBiR1NTUURUaEZZcGdUSjYxUlJnTDlWOVQ4dVE1Zm1vMlhDRGtIck1VdURtWjU3eVpUdUM0RlVhYjE1ZFlwb19DSUJvZUhmbEl4ZWp4SDRIamoxXzVWZGNiYnh3blItZ1FiS3A5U3BXQldKc2pNR0NhNnFjODI3RndGY0RXMk1kSGdKYUZYc2NQelpUZkpOU3BmXzhBbzBQbkZWckZqNUFLWFdmY1dIcjdxV3VCQmdfdllQX05KVnFUX0hXN0gyY3c?oc=5",
+   "source": "Facebook (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-18T10:01:21+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-18T13:52:45.220975+00:00",
+   "alerted": true,
+   "story": "3c9718f0ec9f"
   },
   {
    "id": "ef285a327b0e",
@@ -499,7 +614,7 @@
    "id": "c8607c0c21be",
    "title": "The Edge Malaysia confirms subscriber data breach, urges immediate password reset",
    "url": "https://malaysia.news.yahoo.com/edge-malaysia-confirms-subscriber-data-073700132.html",
-   "source": "Bing News (EN)",
+   "source": "Bing News (PDPA)",
    "type": "News",
    "trust": "Media report",
    "date": "2026-12-16T23:37:00+00:00",
@@ -4442,17 +4557,17 @@
    "name": "Google News (EN)",
    "type": "News",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "Google News (BM)",
    "type": "News",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -4460,39 +4575,39 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "Bing News (EN)",
    "type": "News",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
    "ok": true,
-   "count": 2,
+   "count": 4,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "Bing News (PDPA)",
    "type": "News",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "Lowyat.NET",
    "type": "News",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -4500,7 +4615,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -4523,7 +4638,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-09T06:29:11.579296+00:00"
   },
   {
@@ -4532,7 +4647,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "The Record",
@@ -4540,7 +4655,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -4548,7 +4663,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "The Hacker News",
@@ -4556,7 +4671,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -4564,7 +4679,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -4572,14 +4687,14 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
    "type": "Tracker",
-   "ok": true,
-   "count": 17,
-   "error": "",
+   "ok": false,
+   "count": 0,
+   "error": "IncompleteRead(81652 bytes read, 402479 more expected)",
    "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
@@ -4596,7 +4711,7 @@
    "ok": true,
    "count": 33,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -4604,7 +4719,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -4612,7 +4727,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -4620,7 +4735,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -4628,7 +4743,7 @@
    "ok": true,
    "count": 19,
    "error": "",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "last_ok": "2026-12-20T13:19:42.332467+00:00"
   }
  ],
  "cases": {},
