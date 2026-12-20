@@ -1,6 +1,76 @@
 {
- "generated": "2026-12-20T00:57:35.268626+00:00",
+ "generated": "2026-12-20T06:19:38.427513+00:00",
  "items": [
+  {
+   "id": "b284db54a25b",
+   "title": "No cyberattack has directly compromised Malaysians' bank savings, Fahmi assures public - Newswav",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2Ywb2N2aTNHOTRUUjFMb05pRWlQQy1yc2J3MjFTeDBvNy1uQkthQzhoeDlMYnhDYlZiRHYxOXQ2TXJlYmJoeGliZk5DNkJPTE41bUt2ZVp2MUpLN0RyYjdhMDdJTVg2b3M5OUNvenBRRmNnSWtwUV82b1d3bmJGeGdIZU1WalluYXJNbHNramRKdS1teFpRUWFGZVB1d092SkdKUWVhSV9rT2laLUNydGVrSXJKYTg?oc=5",
+   "source": "Newswav (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-20T05:20:00+00:00",
+   "snippet": "",
+   "score": 3,
+   "reasons": [
+    "mentions Malaysia"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-20T06:19:38.427513+00:00",
+   "story": "b284db54a25b"
+  },
+  {
+   "id": "fa6943c403e0",
+   "title": "Malaysia faces growing cyber threats. Cyber defence alone is not enough",
+   "url": "https://soyacincau.com/2026/12/20/malaysia-faces-growing-cyber-threats-cyber-defence-alone-is-not-enough/",
+   "source": "SoyaCincau",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-20T04:57:41+00:00",
+   "snippet": "The cyberattacks are no longer a warning. Malaysia must answer them with a national strategy built on two pillars: resilience at home and diplomacy abroad. The warning has become reality On 3 November, Prime Minister Dat",
+   "score": 3,
+   "reasons": [
+    "mentions Malaysia"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-20T06:19:38.427513+00:00",
+   "story": "ae0831e167e3"
+  },
+  {
+   "id": "ae0831e167e3",
+   "title": "Malaysia faces growing cyber threats. Cyber defence alone is not enough",
+   "url": "https://www.msn.com/en-my/lifestyle/other/malaysia-faces-growing-cyber-threats-cyber-defence-alone-is-not-enough/ar-AA2jXqbd",
+   "source": "Bing News (EN)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-19T20:57:41+00:00",
+   "snippet": "The cyberattacks are no longer a warning. Malaysia must answer them with a national strategy built on two pillars: resilience at home and diplomacy abroad. The warning has become reality On 3 November ...",
+   "score": 3,
+   "reasons": [
+    "mentions Malaysia"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-20T06:19:38.427513+00:00",
+   "story": "ae0831e167e3"
+  },
+  {
+   "id": "2d2027fcd508",
+   "title": "PENINGKATAN TAHAP ANCAMAN TUNTUT KESIAPSIAGAAN MENYELURUH HADAPI SERANGAN SIBER - PAKAR",
+   "url": "https://www.bernama.com/radio/news.php?id=2650142",
+   "source": "Bing News (BM)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-19T16:00:00+00:00",
+   "snippet": "KUALA LUMPUR, 20 Dis (Bernama) -- Peningkatan Tahap Ancaman Keselamatan Siber Negara (NCTL) daripada Sederhana kepada Waspada menuntut kesiapsiagaan lebih menyeluruh bagi mendepani ancaman siber yang ...",
+   "score": 4,
+   "reasons": [
+    "Malaysian place",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-20T06:19:38.427513+00:00",
+   "story": "2d2027fcd508",
+   "alerted": true
+  },
   {
    "id": "3c9718f0ec9f",
    "title": "PM Anwar Arah Agensi Kerajaan Hebahkan Kepada Rakyat Tentang Serangan Siber Yang Semakin Meningkat Ukraine antara lokasi serangan siber terhadap Malaysia dikesan, namun pangkalan sebenar penyerang suk",
@@ -422,8 +492,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-17T16:34:53.678433+00:00",
-   "story": "c8607c0c21be",
-   "alerted": true
+   "alerted": true,
+   "story": "c8607c0c21be"
   },
   {
    "id": "c8607c0c21be",
@@ -440,8 +510,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-17T09:50:19.053571+00:00",
-   "story": "c8607c0c21be",
-   "alerted": true
+   "alerted": true,
+   "story": "c8607c0c21be"
   },
   {
    "id": "cc9cb078457d",
@@ -4374,7 +4444,7 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -4382,7 +4452,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -4390,7 +4460,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -4398,7 +4468,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -4406,7 +4476,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -4414,7 +4484,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -4422,15 +4492,15 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "SoyaCincau",
    "type": "News",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -4462,7 +4532,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "The Record",
@@ -4470,7 +4540,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -4478,7 +4548,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "The Hacker News",
@@ -4486,7 +4556,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -4494,7 +4564,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -4502,7 +4572,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -4510,7 +4580,7 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -4526,7 +4596,7 @@
    "ok": true,
    "count": 33,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -4534,7 +4604,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -4542,7 +4612,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -4550,7 +4620,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -4558,7 +4628,7 @@
    "ok": true,
    "count": 19,
    "error": "",
-   "last_ok": "2026-12-20T00:57:35.268626+00:00"
+   "last_ok": "2026-12-20T06:19:38.427513+00:00"
   }
  ],
  "cases": {},
