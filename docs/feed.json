@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-21T02:04:35.884863+00:00",
+ "generated": "2026-12-21T08:54:23.979059+00:00",
  "items": [
+  {
+   "id": "4e5e4edcfa16",
+   "title": "Militer Malaysia telah menempatkan diri pada tingkat siaga tertinggi di tengah ancaman serangan siber. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTk1hNWhyZE1ZR0xwMERJR1lUQ2VIQnlpa2NyNm5fTFljTUJYbGlMcGlITjBTUXdkZEt5LW0xaEl5NU9zT3Z2SGVfRkVnclAyVTBaVUpwNlhSNmVNN3ZtdXRfNTQ4OFp5eHdQaFJiOUtXaURSbFJtVDB2alp0SnBCUTQ3NVBUOE83N2V5NDMwMnBjdzZLZ2Z6TzM5RHo?oc=5",
+   "source": "Vietnam.vn (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-21T04:27:29+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-21T08:54:23.979059+00:00",
+   "story": "4e5e4edcfa16",
+   "alerted": true
+  },
   {
    "id": "c600a4a6c5ed",
    "title": "KILASAN: Jumlah peserta lawatan pembelajaran ke luar negara MENDAKI naik hampir 3 kali ganda; Data pelanggan IKEA SG terdedah akibat kebocoran data pihak ketiga; Malaysia beri jaminan sistem perbankan",
@@ -701,6 +720,23 @@
    "lang": "EN",
    "first_seen": "2026-12-17T16:34:53.678433+00:00",
    "alerted": true,
+   "story": "c8607c0c21be"
+  },
+  {
+   "id": "2043392d5c84",
+   "title": "The Edge Malaysia confirms subscriber data breach, urges immediate password reset - Newswav",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdnN4SVo0OXVUdXBURGh4YVhjSC1MaVpiY1JaRGlOcVkydzRfRWxOUFBmUXYzdE9VMHdxWDVodzBldEwzLWpRQkx5X0hDRG9VRE9ydlBoVmhGLVV6UXhuOWhJRTlTc200M1ZTakpGczE4U1JpSTdrRy0yYlpSeVFNLU14ZVpGUFU4MThoZjBvWlI0WlFSOF9GdU5Lb2pTWkdWeS1kelVqTlhxeUpQTVlScDFvZ0FiQQ?oc=5",
+   "source": "Newswav (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-17T07:37:00+00:00",
+   "snippet": "",
+   "score": 3,
+   "reasons": [
+    "mentions Malaysia"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-21T08:54:23.979059+00:00",
    "story": "c8607c0c21be"
   },
   {
@@ -4650,9 +4686,9 @@
    "name": "Google News (EN)",
    "type": "News",
    "ok": true,
-   "count": 5,
+   "count": 3,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -4660,7 +4696,7 @@
    "ok": true,
    "count": 9,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -4668,7 +4704,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -4676,15 +4712,15 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
    "ok": true,
-   "count": 4,
+   "count": 1,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -4692,15 +4728,15 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "Lowyat.NET",
    "type": "News",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -4708,14 +4744,14 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "Reddit r/malaysia",
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-10T17:50:33.773344+00:00"
   },
   {
@@ -4740,7 +4776,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "The Record",
@@ -4748,7 +4784,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -4756,7 +4792,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "The Hacker News",
@@ -4764,7 +4800,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -4772,7 +4808,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -4780,15 +4816,15 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
    "type": "Tracker",
-   "ok": false,
-   "count": 0,
-   "error": "IncompleteRead(98036 bytes read, 382319 more expected)",
-   "last_ok": "2026-12-20T06:19:38.427513+00:00"
+   "ok": true,
+   "count": 17,
+   "error": "",
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -4804,7 +4840,7 @@
    "ok": true,
    "count": 33,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -4812,7 +4848,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -4820,7 +4856,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -4828,7 +4864,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -4836,7 +4872,7 @@
    "ok": true,
    "count": 19,
    "error": "",
-   "last_ok": "2026-12-21T02:04:35.884863+00:00"
+   "last_ok": "2026-12-21T08:54:23.979059+00:00"
   }
  ],
  "cases": {},
