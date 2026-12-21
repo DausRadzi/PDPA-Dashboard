@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:23:49.692810+00:00",
+ "generated": "2026-12-21T02:04:35.884863+00:00",
  "items": [
   {
    "id": "c600a4a6c5ed",
@@ -17,8 +17,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-20T18:22:19.367417+00:00",
-   "story": "c600a4a6c5ed",
-   "alerted": true
+   "alerted": true,
+   "story": "c600a4a6c5ed"
   },
   {
    "id": "7d00ec5c470c",
@@ -241,6 +241,24 @@
    "lang": "BM",
    "first_seen": "2026-12-20T22:23:49.692810+00:00",
    "story": "0dad302d8734"
+  },
+  {
+   "id": "bdff0d37ea02",
+   "title": "Peningkatan Tahap Ancaman Tuntut Kesiapsiagaan Menyeluruh Hadapi Serangan Siber - Pakar",
+   "url": "https://www.bernama.com/bm/wilayah/news.php?id=2650142",
+   "source": "Bing News (BM)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-19T16:00:00+00:00",
+   "snippet": "KUALA LUMPUR, 20 Dis (Bernama) -- Peningkatan Tahap Ancaman Keselamatan Siber Negara (NCTL) daripada Sederhana kepada Waspada menuntut kesiapsiagaan lebih menyeluruh bagi mendepani ancaman siber yang ...",
+   "score": 4,
+   "reasons": [
+    "Malaysian place",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-21T02:04:35.884863+00:00",
+   "story": "2d2027fcd508"
   },
   {
    "id": "195b786ed1c4",
@@ -4634,7 +4652,7 @@
    "ok": true,
    "count": 5,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -4642,7 +4660,7 @@
    "ok": true,
    "count": 9,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -4650,7 +4668,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -4658,15 +4676,15 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -4674,7 +4692,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -4682,7 +4700,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -4690,7 +4708,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -4713,7 +4731,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-11-09T06:29:11.579296+00:00"
   },
   {
@@ -4722,7 +4740,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "The Record",
@@ -4730,7 +4748,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -4738,7 +4756,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "The Hacker News",
@@ -4746,7 +4764,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -4754,7 +4772,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -4762,14 +4780,14 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
    "type": "Tracker",
    "ok": false,
    "count": 0,
-   "error": "IncompleteRead(98036 bytes read, 382722 more expected)",
+   "error": "IncompleteRead(98036 bytes read, 382319 more expected)",
    "last_ok": "2026-12-20T06:19:38.427513+00:00"
   },
   {
@@ -4786,7 +4804,7 @@
    "ok": true,
    "count": 33,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -4794,7 +4812,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -4802,7 +4820,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -4810,7 +4828,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -4818,7 +4836,7 @@
    "ok": true,
    "count": 19,
    "error": "",
-   "last_ok": "2026-12-20T22:23:49.692810+00:00"
+   "last_ok": "2026-12-21T02:04:35.884863+00:00"
   }
  ],
  "cases": {},
