@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T18:57:50.723856+00:00",
+ "generated": "2026-12-22T01:25:42.440084+00:00",
  "items": [
   {
    "id": "579e72550b2e",
@@ -19,8 +19,8 @@
    ],
    "lang": "BM",
    "first_seen": "2026-12-21T18:57:50.723856+00:00",
-   "story": "579e72550b2e",
-   "alerted": true
+   "alerted": true,
+   "story": "579e72550b2e"
   },
   {
    "id": "2a25d9b8d7fa",
@@ -40,6 +40,24 @@
    "story": "2a25d9b8d7fa"
   },
   {
+   "id": "47a13e8e8e68",
+   "title": "Tentera Malaysia telah meletakkan dirinya pada tahap berjaga-jaga tertinggi di tengah-tengah ancaman serangan siber. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObm9FU0NIQm1NT1dFeGdpMll6aXhvT09PSDE1R3pmSHNsdU95a1Y3NkdSQjRjT2ZIRXVEc2VhWHkwS2FqbGh5MzNrSWNCd01UV2xNTUJxMDMxU01DdE5ZN0xDdEpUWWZjbEFjRWpSNkoxNEpBT2prZUE4NWRrVDBDOEtoc2tSeWtzNVJnZGVsbnREYi15WE9qX1FrRzQ?oc=5",
+   "source": "Vietnam.vn (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-21T08:40:56+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-22T01:25:42.440084+00:00",
+   "story": "4e5e4edcfa16"
+  },
+  {
    "id": "4e5e4edcfa16",
    "title": "Militer Malaysia telah menempatkan diri pada tingkat siaga tertinggi di tengah ancaman serangan siber. - Vietnam.vn",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTk1hNWhyZE1ZR0xwMERJR1lUQ2VIQnlpa2NyNm5fTFljTUJYbGlMcGlITjBTUXdkZEt5LW0xaEl5NU9zT3Z2SGVfRkVnclAyVTBaVUpwNlhSNmVNN3ZtdXRfNTQ4OFp5eHdQaFJiOUtXaURSbFJtVDB2alp0SnBCUTQ3NVBUOE83N2V5NDMwMnBjdzZLZ2Z6TzM5RHo?oc=5",
@@ -57,6 +75,42 @@
    "first_seen": "2026-12-21T08:54:23.979059+00:00",
    "alerted": true,
    "story": "4e5e4edcfa16"
+  },
+  {
+   "id": "aea9ba0935ff",
+   "title": "Malaysia must wake up to cyber threats",
+   "url": "https://www.thestar.com.my/business/insight/2026/12/22/malaysia-must-wake-up-to-cyber-threats",
+   "source": "Bing News (EN)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-21T00:16:00+00:00",
+   "snippet": "Over the past month, there has been an unprecedented global surge in cyberattacks, targeting critical sectors including banks, airports, airlines, hotels, hospitals, transport operators, government ...",
+   "score": 3,
+   "reasons": [
+    "mentions Malaysia"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-22T01:25:42.440084+00:00",
+   "story": "aea9ba0935ff"
+  },
+  {
+   "id": "df8bc96817d9",
+   "title": "Sistem Kewangan Kekal Kukuh, Caj MDR TnG Hanya Untuk Akaun Peniaga - Liew",
+   "url": "https://www.bernama.com/bm/news.php?id=2650483",
+   "source": "Bing News (BM)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-20T16:00:00+00:00",
+   "snippet": "KUALA LUMPUR, 21 Dis (Bernama) -- Sistem kewangan negara kekal kukuh dan berdaya tahan meskipun berdepan ancaman serangan siber yang semakin mencabar pada peringkat global, dengan orang ramai boleh te ...",
+   "score": 4,
+   "reasons": [
+    "Malaysian place",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-22T01:25:42.440084+00:00",
+   "story": "df8bc96817d9",
+   "alerted": true
   },
   {
    "id": "c600a4a6c5ed",
@@ -316,6 +370,23 @@
    "lang": "BM",
    "first_seen": "2026-12-21T02:04:35.884863+00:00",
    "story": "2d2027fcd508"
+  },
+  {
+   "id": "624e95625445",
+   "title": "Malaysia is getting hit by cyberattacks, is your e-wallet getting caught in the crossfire?",
+   "url": "https://www.msn.com/en-my/lifestyle/other/malaysia-is-getting-hit-by-cyberattacks-is-your-e-wallet-getting-caught-in-the-crossfire/ar-AA2jV7JJ",
+   "source": "Bing News (EN)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-18T23:29:23+00:00",
+   "snippet": "From struggling to access your Boost money to BigPay disruptions and warnings from the Prime Minister, Malaysia's growing cybersecurity problem is becoming harder for ordinary Malaysians to ignore.",
+   "score": 3,
+   "reasons": [
+    "mentions Malaysia"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-22T01:25:42.440084+00:00",
+   "story": "624e95625445"
   },
   {
    "id": "195b786ed1c4",
@@ -4697,26 +4768,6 @@
    "v": 2,
    "first_seen": "2026-10-02T02:08:16.107722+00:00",
    "story": "97e510ce8d4b"
-  },
-  {
-   "id": "7a16e6ac3fe8",
-   "title": "CTOS遭网络攻击 部分消费者资料遭非法访问",
-   "url": "https://www.klsescreener.com/v2/news/view/1796407/ctos%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB-%E9%83%A8%E5%88%86%E6%B6%88%E8%B4%B9%E8%80%85%E8%B5%84%E6%96%99%E9%81%AD%E9%9D%9E%E6%B3%95%E8%AE%BF%E9%97%AE",
-   "source": "ransomware.live cyberattacks (MY)",
-   "type": "Cyberattack log",
-   "trust": "Media report",
-   "date": "2026-09-23T00:00:00+00:00",
-   "snippet": "CTOS Digital a subi un incident de cybersécurité où des données personnelles de consommateurs ont été accédées sans autorisation. L'entreprise a immédiatement activé ses plans d'urgence, a réussi à contenir et à bloquer ",
-   "score": 6,
-   "reasons": [
-    "Country = MY per ransomware.live"
-   ],
-   "lang": "EN",
-   "group": "",
-   "sector": "",
-   "v": 2,
-   "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "7a16e6ac3fe8"
   }
  ],
  "health": [
@@ -4726,15 +4777,15 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "Google News (BM)",
    "type": "News",
    "ok": true,
-   "count": 10,
+   "count": 11,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -4742,15 +4793,15 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "Bing News (EN)",
    "type": "News",
    "ok": true,
-   "count": 1,
+   "count": 3,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -4758,7 +4809,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -4766,7 +4817,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -4774,7 +4825,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -4782,7 +4833,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -4814,7 +4865,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "The Record",
@@ -4822,7 +4873,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -4830,7 +4881,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "The Hacker News",
@@ -4838,7 +4889,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -4846,7 +4897,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -4854,7 +4905,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -4862,7 +4913,7 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -4878,15 +4929,15 @@
    "ok": true,
    "count": 33,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
    "type": "Cyberattack log",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -4894,7 +4945,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -4902,7 +4953,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -4910,7 +4961,7 @@
    "ok": true,
    "count": 19,
    "error": "",
-   "last_ok": "2026-12-21T18:57:50.723856+00:00"
+   "last_ok": "2026-12-22T01:25:42.440084+00:00"
   }
  ],
  "cases": {},
