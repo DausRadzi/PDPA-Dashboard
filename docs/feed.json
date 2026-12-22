@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T08:53:59.868405+00:00",
+ "generated": "2026-12-22T16:46:06.830415+00:00",
  "items": [
   {
    "id": "f9093c6f65ab",
@@ -21,8 +21,44 @@
    "sector": "Not Found",
    "v": 2,
    "first_seen": "2026-12-22T08:53:59.868405+00:00",
-   "story": "f9093c6f65ab",
+   "alerted": true,
+   "story": "f9093c6f65ab"
+  },
+  {
+   "id": "554804adc767",
+   "title": "Serangan siber AI kurang 4 minit meningkatkan permintaan keselamatan siber - Malacca Securities",
+   "url": "https://www.dagangnews.com/index.php/article/terkini/serangan-siber-ai-kurang-4-minit-meningkatkan-permintaan-keselamatan-siber-malacca-securities-79731",
+   "source": "Bing News (BM)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-22T02:21:00+00:00",
+   "snippet": "KUALA LUMPUR 22 Dis - Serangan siber menggunakan kecerdasan buatan (AI) yang mampu berlaku dalam tempoh kurang empat minit dijangka meningkatkan permintaan terhadap perkhidmatan keselamatan siber, sek ...",
+   "score": 4,
+   "reasons": [
+    "Malaysian place",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-22T16:46:06.830415+00:00",
+   "story": "554804adc767",
    "alerted": true
+  },
+  {
+   "id": "aea9ba0935ff",
+   "title": "Malaysia must wake up to cyber threats",
+   "url": "https://www.thestar.com.my/business/insight/2026/12/22/malaysia-must-wake-up-to-cyber-threats",
+   "source": "Bing News (EN)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-21T16:00:00+00:00",
+   "snippet": "Over the past month, there has been an unprecedented global surge in cyberattacks, targeting critical sectors including banks, airports, airlines, hotels, hospitals, transport operators, government ...",
+   "score": 3,
+   "reasons": [
+    "mentions Malaysia"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-22T01:25:42.440084+00:00",
+   "story": "aea9ba0935ff"
   },
   {
    "id": "579e72550b2e",
@@ -133,23 +169,6 @@
    "first_seen": "2026-12-21T08:54:23.979059+00:00",
    "alerted": true,
    "story": "4e5e4edcfa16"
-  },
-  {
-   "id": "aea9ba0935ff",
-   "title": "Malaysia must wake up to cyber threats",
-   "url": "https://www.thestar.com.my/business/insight/2026/12/22/malaysia-must-wake-up-to-cyber-threats",
-   "source": "Bing News (EN)",
-   "type": "News",
-   "trust": "Media report",
-   "date": "2026-12-21T00:16:00+00:00",
-   "snippet": "Over the past month, there has been an unprecedented global surge in cyberattacks, targeting critical sectors including banks, airports, airlines, hotels, hospitals, transport operators, government ...",
-   "score": 3,
-   "reasons": [
-    "mentions Malaysia"
-   ],
-   "lang": "EN",
-   "first_seen": "2026-12-22T01:25:42.440084+00:00",
-   "story": "aea9ba0935ff"
   },
   {
    "id": "df8bc96817d9",
@@ -2110,7 +2129,7 @@
    "type": "News",
    "trust": "Media report",
    "date": "2026-11-09T14:50:00+00:00",
-   "snippet": "Walaupun Malaysia menerima 5,110 se­rangan siber sepanjang ta­hun ini, tetapi serangan tersebut berjaya ditangani dengan pantas ekoran tahap keselamatan digital negara mempunyai keupayaan menanganinya ...",
+   "snippet": "PETALING JAYA: Walaupun Malaysia menerima 5,110 se­rangan siber sepanjang ta­hun ini, tetapi serangan tersebut berjaya ditangani dengan pantas ekoran tahap keselamatan digital negara mempunyai ...",
    "score": 4,
    "reasons": [
     "mentions Malaysia",
@@ -4851,9 +4870,9 @@
    "name": "Google News (EN)",
    "type": "News",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -4861,7 +4880,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -4869,23 +4888,23 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "Bing News (EN)",
    "type": "News",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -4893,7 +4912,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -4901,15 +4920,15 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "SoyaCincau",
    "type": "News",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -4924,7 +4943,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-11-10T09:50:28.250768+00:00"
   },
   {
@@ -4941,7 +4960,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "The Record",
@@ -4949,7 +4968,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -4957,7 +4976,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "The Hacker News",
@@ -4965,7 +4984,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -4973,7 +4992,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -4981,7 +5000,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -4989,7 +5008,7 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5005,7 +5024,7 @@
    "ok": true,
    "count": 34,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5013,7 +5032,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -5021,7 +5040,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5029,7 +5048,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -5037,7 +5056,7 @@
    "ok": true,
    "count": 19,
    "error": "",
-   "last_ok": "2026-12-22T08:53:59.868405+00:00"
+   "last_ok": "2026-12-22T16:46:06.830415+00:00"
   }
  ],
  "cases": {},
