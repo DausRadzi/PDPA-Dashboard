@@ -1,6 +1,59 @@
 {
- "generated": "2026-12-23T02:20:29.967360+00:00",
+ "generated": "2026-12-23T09:59:24.684610+00:00",
  "items": [
+  {
+   "id": "8a02e00acbea",
+   "title": "IKEA Malaysia maklumkan pelanggan mengenai kebocoran data melibatkan penyedia pihak ketiga - DagangNews",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVXMxaS1ld2dUNUlKUlZydzNVaG9hdGxVcWJpaEh6d2h0N1NGTWJDbktfbkktQXppc1ZJMEdxamU5dy1ZYlhZam5KdUtHR2M4WUhjbkpmOWlmdzJBdGNxT1VFY2tuVFpNTFpFQ0N2N0hOR211ME54dVMySTdHMWQybjc2eXFwQnRDb0lfWGtTOUFhay00bDE0VlNmYnN5YWdTWDdDenZvRzBPNnFoNFJOTkRGU20tb1FaZ2NESlpyQXNxZ1owWGktejIxWG1uVkJVcmtMZWV3?oc=5",
+   "source": "DagangNews (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-23T08:14:00+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-23T09:59:24.684610+00:00",
+   "story": "8a02e00acbea",
+   "alerted": true
+  },
+  {
+   "id": "556b33003fd1",
+   "title": "IKEA Malaysia alerts customers to data breach involving third-party provider - The Star",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMk1nOGtWc0k0QTMweXZHSWNnQlk3RFE2bHJVa3pPOTdDcm5TWDdYNmotbXJ3TGtTX19EMnc0VmpxeDVOLWFSS0lKOGhkdU40UHRIQTdPb2hOUms4ZEtJYTB6NUNoU1QzU0dLSUpsNV9KWXduS19iQ1c1WE5QOEdzVjV4MlBVcm5ZU0djZEpfSktGQ2FTcFV0ejRfWThxTWRCMURWZEtKUXdnd1FJMVJ3WWtuYnNpOE15bXdYNkpWT25pM2pp?oc=5",
+   "source": "The Star (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-23T07:16:00+00:00",
+   "snippet": "",
+   "score": 3,
+   "reasons": [
+    "mentions Malaysia"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-23T09:59:24.684610+00:00",
+   "story": "6ec87e235f57"
+  },
+  {
+   "id": "6ec87e235f57",
+   "title": "IKEA Malaysia alerts customers to data breach involving third-party provider",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/23/ikea-malaysia-alerts-customers-to-data-breach-involving-third-party-provider",
+   "source": "Bing News (PDPA)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-22T17:16:00+00:00",
+   "snippet": "IKEA Malaysia has notified customers that their personal information may have been compromised following a data breach involving a third-party service provider.",
+   "score": 3,
+   "reasons": [
+    "mentions Malaysia"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-23T09:59:24.684610+00:00",
+   "story": "6ec87e235f57"
+  },
   {
    "id": "f9093c6f65ab",
    "title": "L & Co PLT listed by incransom ransomware group",
@@ -169,6 +222,23 @@
    "first_seen": "2026-12-21T08:54:23.979059+00:00",
    "alerted": true,
    "story": "4e5e4edcfa16"
+  },
+  {
+   "id": "d7356244ce47",
+   "title": "The Malaysian military has placed itself on the highest alert level amid the threat of cyberattacks. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSWpLOXNHdThyOW5WeEtYRlVYTng0UGI0eVRid1JIZVZXdGs4UnNMUFJ0S3A3Vlpia2syOEpGQzZ0ei1iOERnN1VUUVZETUYtQUR4UXczanlKdXZnUjhzQTFZTzYzZ1JqSWxHOE5ka1FYdk1OWTNRR1RvbVNlX2tHLWJfRXNtTlQtamRlV2FqU0oyWjJ1cngzMkZXZDI?oc=5",
+   "source": "Vietnam.vn (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-21T04:18:53+00:00",
+   "snippet": "",
+   "score": 3,
+   "reasons": [
+    "mentions Malaysia"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-23T09:59:24.684610+00:00",
+   "story": "d7356244ce47"
   },
   {
    "id": "df8bc96817d9",
@@ -4870,9 +4940,9 @@
    "name": "Google News (EN)",
    "type": "News",
    "ok": true,
-   "count": 2,
+   "count": 4,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -4880,7 +4950,7 @@
    "ok": true,
    "count": 10,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -4888,31 +4958,31 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "Bing News (EN)",
    "type": "News",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "Bing News (PDPA)",
    "type": "News",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -4920,7 +4990,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -4928,14 +4998,14 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "Reddit r/malaysia",
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-10T17:50:33.773344+00:00"
   },
   {
@@ -4960,7 +5030,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "The Record",
@@ -4968,7 +5038,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -4976,7 +5046,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "The Hacker News",
@@ -4984,7 +5054,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -4992,7 +5062,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5000,7 +5070,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -5008,7 +5078,7 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5024,7 +5094,7 @@
    "ok": true,
    "count": 34,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5032,7 +5102,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -5040,7 +5110,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5048,7 +5118,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -5056,7 +5126,7 @@
    "ok": true,
    "count": 19,
    "error": "",
-   "last_ok": "2026-12-23T02:20:29.967360+00:00"
+   "last_ok": "2026-12-23T09:59:24.684610+00:00"
   }
  ],
  "cases": {},
