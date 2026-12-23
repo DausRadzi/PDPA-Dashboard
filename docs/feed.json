@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T09:59:24.684610+00:00",
+ "generated": "2026-12-23T17:17:03.412320+00:00",
  "items": [
   {
    "id": "8a02e00acbea",
@@ -17,8 +17,27 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-23T09:59:24.684610+00:00",
-   "story": "8a02e00acbea",
-   "alerted": true
+   "alerted": true,
+   "story": "ec8bf7d01fa8"
+  },
+  {
+   "id": "ec8bf7d01fa8",
+   "title": "IKEA Malaysia maklumkan pelanggan mengenai kebocoran data melibatkan penyedia pihak ketiga",
+   "url": "https://www.dagangnews.com/article/terkini/ikea-malaysia-maklumkan-pelanggan-mengenai-kebocoran-data-melibatkan-penyedia-pihak-ketiga-79836",
+   "source": "Bing News (BM)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-23T08:13:00+00:00",
+   "snippet": "KUALA LUMPUR 23 Dis - IKEA Malaysia memaklumkan kepada pelanggan bahawa maklumat peribadi mereka berkemungkinan terjejas susulan kebocoran data membabitkan penyedia perkhidmatan pihak ketiga, Yotpo.",
+   "score": 7,
+   "reasons": [
+    "mentions Malaysia",
+    "Malaysian place",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-23T17:17:03.412320+00:00",
+   "story": "ec8bf7d01fa8"
   },
   {
    "id": "556b33003fd1",
@@ -35,7 +54,7 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-23T09:59:24.684610+00:00",
-   "story": "6ec87e235f57"
+   "story": "556b33003fd1"
   },
   {
    "id": "6ec87e235f57",
@@ -44,7 +63,7 @@
    "source": "Bing News (PDPA)",
    "type": "News",
    "trust": "Media report",
-   "date": "2026-12-22T17:16:00+00:00",
+   "date": "2026-12-23T07:16:00+00:00",
    "snippet": "IKEA Malaysia has notified customers that their personal information may have been compromised following a data breach involving a third-party service provider.",
    "score": 3,
    "reasons": [
@@ -52,7 +71,28 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-23T09:59:24.684610+00:00",
-   "story": "6ec87e235f57"
+   "story": "556b33003fd1"
+  },
+  {
+   "id": "209a090e9a18",
+   "title": "Panda Eyes tangguh penyenaraian di Bursa Malaysia kepada Jun 2027",
+   "url": "https://www.utusan.com.my/ekonomi/2026/12/panda-eyes-tangguh-penyenaraian-di-bursa-malaysia-kepada-jun-2027/",
+   "source": "Bing News (BM)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-22T06:33:00+00:00",
+   "snippet": "Peruncit fesyen tempatan, Panda Eyes Group Bhd menangguhkan penyenaraian sulung di Pasaran ACE Bursa Malaysia selama lima bulan kepada Jun 2027 berikutan perkembangan politik semasa dan serangan siber ...",
+   "score": 8,
+   "reasons": [
+    "mentions Malaysia",
+    "Malaysian organisation",
+    "Malaysian finance term",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-23T17:17:03.412320+00:00",
+   "story": "209a090e9a18",
+   "alerted": true
   },
   {
    "id": "f9093c6f65ab",
@@ -4942,15 +4982,15 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "Google News (BM)",
    "type": "News",
    "ok": true,
-   "count": 10,
+   "count": 8,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -4958,7 +4998,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -4966,15 +5006,15 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
    "ok": true,
-   "count": 0,
+   "count": 5,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -4982,7 +5022,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -4990,7 +5030,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -4998,14 +5038,14 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "Reddit r/malaysia",
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-11-10T17:50:33.773344+00:00"
   },
   {
@@ -5013,7 +5053,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-10T09:50:28.250768+00:00"
   },
   {
@@ -5030,7 +5070,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "The Record",
@@ -5038,7 +5078,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -5046,7 +5086,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "The Hacker News",
@@ -5054,7 +5094,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -5062,7 +5102,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5070,7 +5110,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -5078,7 +5118,7 @@
    "ok": true,
    "count": 17,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5094,7 +5134,7 @@
    "ok": true,
    "count": 34,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5102,7 +5142,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -5110,7 +5150,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5118,7 +5158,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -5126,7 +5166,7 @@
    "ok": true,
    "count": 19,
    "error": "",
-   "last_ok": "2026-12-23T09:59:24.684610+00:00"
+   "last_ok": "2026-12-23T17:17:03.412320+00:00"
   }
  ],
  "cases": {},
