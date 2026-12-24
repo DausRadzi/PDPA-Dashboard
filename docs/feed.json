@@ -1,6 +1,69 @@
 {
- "generated": "2026-12-24T03:14:50.666619+00:00",
+ "generated": "2026-12-24T10:38:37.419944+00:00",
  "items": [
+  {
+   "id": "de9a74606389",
+   "title": "PDPA exemption leaves government data breach gap, expert warns - Newswav",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU2NLQ1I2NXE3cmIyNlQySnh2bnQ0SmNMaUxJZHhXYzNkam9vSExHWmdEelVMMWkyWXMxXy1fcktLQkJOZktyWnZHRnA5STVwR3U0ME1kOEFGLTllNGlnMlhjVU54Nl9JcTlPZzNFaWJMOE5GbjdDY1ZNOVBxNTMyanRVZWh6VGo0YThtVEhGdUpqSlI2RXNfaE02UTdyT210VFA0dA?oc=5",
+   "source": "Newswav (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-24T08:11:01+00:00",
+   "snippet": "",
+   "score": 3,
+   "reasons": [
+    "Malaysian regulator/law"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-24T10:38:37.419944+00:00",
+   "story": "de9a74606389"
+  },
+  {
+   "id": "0956ac64e50f",
+   "title": "MCMC listed by everest ransomware group",
+   "url": "https://www.ransomlook.io/group/everest",
+   "source": "RansomLook (MY filter)",
+   "type": "Tracker",
+   "trust": "Actor claim",
+   "date": "2026-12-24T03:18:39.959423+00:00",
+   "snippet": "",
+   "score": 4,
+   "reasons": [
+    "Malaysian regulator/law"
+   ],
+   "lang": "EN",
+   "group": "everest",
+   "victim": "MCMC",
+   "site": "",
+   "sector": "",
+   "v": 2,
+   "first_seen": "2026-12-24T10:38:37.419944+00:00",
+   "story": "2c586e6ec17f",
+   "alerted": true
+  },
+  {
+   "id": "2c586e6ec17f",
+   "title": "MCMC listed by everest ransomware group",
+   "url": "https://www.ransomware.live/group/everest",
+   "source": "ransomware.live victims (MY)",
+   "type": "Tracker",
+   "trust": "Actor claim",
+   "date": "2026-12-24T01:46:29.118586+00:00",
+   "snippet": "[AI generated] N/A",
+   "score": 6,
+   "reasons": [
+    "Country = MY per tracker"
+   ],
+   "lang": "EN",
+   "group": "everest",
+   "victim": "MCMC",
+   "site": "",
+   "sector": "Other",
+   "v": 2,
+   "first_seen": "2026-12-24T10:38:37.419944+00:00",
+   "story": "2c586e6ec17f",
+   "alerted": true
+  },
   {
    "id": "8a02e00acbea",
    "title": "IKEA Malaysia maklumkan pelanggan mengenai kebocoran data melibatkan penyedia pihak ketiga - DagangNews",
@@ -4998,25 +5061,25 @@
    "name": "Google News (EN)",
    "type": "News",
    "ok": true,
-   "count": 4,
+   "count": 2,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "Google News (BM)",
    "type": "News",
    "ok": true,
-   "count": 8,
+   "count": 9,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "Google News (PDPA)",
    "type": "News",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -5024,15 +5087,15 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
    "ok": true,
-   "count": 3,
+   "count": 1,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -5040,7 +5103,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -5048,7 +5111,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -5056,7 +5119,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -5079,7 +5142,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-11-09T06:29:11.579296+00:00"
   },
   {
@@ -5088,7 +5151,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "The Record",
@@ -5096,7 +5159,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -5104,7 +5167,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "The Hacker News",
@@ -5112,7 +5175,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -5120,7 +5183,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5128,15 +5191,15 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
    "type": "Tracker",
    "ok": true,
-   "count": 17,
+   "count": 18,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5150,9 +5213,9 @@
    "name": "ransomware.live victims (MY)",
    "type": "Tracker",
    "ok": true,
-   "count": 34,
+   "count": 35,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5160,7 +5223,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -5168,7 +5231,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5176,7 +5239,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -5184,7 +5247,7 @@
    "ok": true,
    "count": 19,
    "error": "",
-   "last_ok": "2026-12-24T03:14:50.666619+00:00"
+   "last_ok": "2026-12-24T10:38:37.419944+00:00"
   }
  ],
  "cases": {},
