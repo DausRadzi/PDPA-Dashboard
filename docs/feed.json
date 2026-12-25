@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-25T17:45:52.254920+00:00",
+ "generated": "2026-12-25T22:55:03.337505+00:00",
  "items": [
+  {
+   "id": "bd4e59dfbb4b",
+   "title": "BInfinite listed by thegentlemen ransomware group",
+   "url": "https://www.ransomware.live/group/thegentlemen",
+   "source": "ransomware.live search: malaysia",
+   "type": "Tracker",
+   "trust": "Actor claim",
+   "date": "2026-12-25T14:03:00.704174+00:00",
+   "snippet": "biz.binfinite.com.my BInfinite (formerly BCard), launched in 2010 by Vincent Tan's Berjaya group and run by BLoyalty Sdn Bhd from Menara Cosway in Kuala Lumpur, operates Malaysia's multi-partner loyalty programme. A cons",
+   "score": 6,
+   "reasons": [
+    "Malaysian company name or .my domain"
+   ],
+   "lang": "EN",
+   "group": "thegentlemen",
+   "victim": "BInfinite",
+   "site": "biz.binfinite.com.my",
+   "sector": "Retail & E-Commerce",
+   "v": 2,
+   "first_seen": "2026-12-25T22:55:03.337505+00:00",
+   "story": "bd4e59dfbb4b",
+   "alerted": true
+  },
   {
    "id": "de9a74606389",
    "title": "PDPA exemption leaves government data breach gap, expert warns - Newswav",
@@ -40,6 +63,23 @@
    "first_seen": "2026-12-24T10:38:37.419944+00:00",
    "alerted": true,
    "story": "2c586e6ec17f"
+  },
+  {
+   "id": "f2e26d722454",
+   "title": "Malaysia urges stronger personal data protection amid heightened cyber threat alert",
+   "url": "https://www.klsescreener.com/v2/news/view/1845303/malaysia-urges-stronger-personal-data-protection-amid-heightened-cyber-threat-alert",
+   "source": "Bing News (EN)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-24T03:04:00+00:00",
+   "snippet": "Individuals and organisations in Malaysia have been urged to strengthen safeguards against data breaches amid elevated cybersecurity threats.",
+   "score": 3,
+   "reasons": [
+    "mentions Malaysia"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-25T22:55:03.337505+00:00",
+   "story": "f2e26d722454"
   },
   {
    "id": "2c586e6ec17f",
@@ -117,7 +157,7 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-23T09:59:24.684610+00:00",
-   "story": "556b33003fd1"
+   "story": "7127205a0e35"
   },
   {
    "id": "6ec87e235f57",
@@ -134,7 +174,24 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-23T09:59:24.684610+00:00",
-   "story": "556b33003fd1"
+   "story": "7127205a0e35"
+  },
+  {
+   "id": "7127205a0e35",
+   "title": "IKEA Malaysia alerts customers to data breach involving third-party provider",
+   "url": "https://www.msn.com/en-my/news/national/ikea-malaysia-alerts-customers-to-data-breach-involving-third-party-provider/ar-AA2kaB8G",
+   "source": "Bing News (EN)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-22T23:16:00+00:00",
+   "snippet": "PETALING JAYA: IKEA Malaysia has notified customers that their personal information may have been compromised following a data breach involving a third-party service provider.",
+   "score": 3,
+   "reasons": [
+    "mentions Malaysia"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-25T22:55:03.337505+00:00",
+   "story": "7127205a0e35"
   },
   {
    "id": "209a090e9a18",
@@ -342,6 +399,23 @@
    "lang": "EN",
    "first_seen": "2026-12-23T09:59:24.684610+00:00",
    "story": "d7356244ce47"
+  },
+  {
+   "id": "1bf61435252b",
+   "title": "Malaysia’s military on highest alert against cyberthreats amid heightened national security concerns",
+   "url": "https://www.channelnewsasia.com/asia/malaysia-cybersecurity-military-armed-forces-ai-threats-6728806",
+   "source": "Bing News (EN)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-21T02:44:00+00:00",
+   "snippet": "The armed forces said earlier that it had detected nearly 200,000 attempted cyberattacks targeting its systems this year.",
+   "score": 3,
+   "reasons": [
+    "mentions Malaysia"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-25T22:55:03.337505+00:00",
+   "story": "1bf61435252b"
   },
   {
    "id": "df8bc96817d9",
@@ -5063,7 +5137,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -5071,7 +5145,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -5079,23 +5153,23 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "Bing News (EN)",
    "type": "News",
    "ok": true,
-   "count": 1,
+   "count": 4,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -5103,7 +5177,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -5111,7 +5185,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -5119,7 +5193,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -5134,7 +5208,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-10T09:50:28.250768+00:00"
   },
   {
@@ -5151,7 +5225,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "The Record",
@@ -5159,7 +5233,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -5167,7 +5241,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "The Hacker News",
@@ -5175,7 +5249,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -5183,7 +5257,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5191,7 +5265,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -5199,7 +5273,7 @@
    "ok": true,
    "count": 18,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5213,9 +5287,9 @@
    "name": "ransomware.live victims (MY)",
    "type": "Tracker",
    "ok": true,
-   "count": 35,
+   "count": 36,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5223,15 +5297,15 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
    "type": "Tracker",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5239,15 +5313,15 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
    "type": "Tracker",
    "ok": true,
-   "count": 19,
+   "count": 20,
    "error": "",
-   "last_ok": "2026-12-25T17:45:52.254920+00:00"
+   "last_ok": "2026-12-25T22:55:03.337505+00:00"
   }
  ],
  "cases": {},
