@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T07:15:13.535808+00:00",
+ "generated": "2026-12-27T14:40:08.423349+00:00",
  "items": [
   {
    "id": "a8e610ee31ed",
@@ -5175,15 +5175,15 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "Google News (BM)",
    "type": "News",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -5191,7 +5191,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -5199,7 +5199,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -5207,7 +5207,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -5215,7 +5215,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -5223,7 +5223,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -5231,7 +5231,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -5246,7 +5246,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-10T09:50:28.250768+00:00"
   },
   {
@@ -5263,7 +5263,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "The Record",
@@ -5271,7 +5271,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -5279,7 +5279,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "The Hacker News",
@@ -5287,7 +5287,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -5295,7 +5295,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5303,7 +5303,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -5311,23 +5311,23 @@
    "ok": true,
    "count": 18,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
    "type": "Tracker",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 401: Unauthorized",
+   "error": "HTTP Error 403: Forbidden",
    "last_ok": "2026-12-01T19:16:19.102012+00:00"
   },
   {
    "name": "ransomware.live victims (MY)",
    "type": "Tracker",
    "ok": true,
-   "count": 36,
+   "count": 35,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5335,7 +5335,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -5343,7 +5343,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5351,7 +5351,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -5359,7 +5359,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "last_ok": "2026-12-27T07:15:13.535808+00:00"
+   "last_ok": "2026-12-27T14:40:08.423349+00:00"
   }
  ],
  "cases": {},
