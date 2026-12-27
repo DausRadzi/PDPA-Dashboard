@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-27T19:46:53.601630+00:00",
+ "generated": "2026-12-27T23:54:37.908670+00:00",
  "items": [
+  {
+   "id": "b38eb0fb3236",
+   "title": "Maybank Singapore hit by cyberattack; unauthorised fund transfers total $227,000",
+   "url": "https://www.straitstimes.com/singapore/maybank-singapore-hit-by-cyberattack-unauthorised-fund-transfers-total-227000",
+   "source": "Bing News (EN)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-27T15:28:00+00:00",
+   "snippet": "Maybank Singapore’s Maybank2u SG Web platform was hit by a cyberattack. About 1,160 customers saw unauthorised activity, and 138 lost $227,000 in fund transfers.",
+   "score": 6,
+   "reasons": [
+    "Malaysian organisation",
+    "Watchlist: maybank"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-27T23:54:37.908670+00:00",
+   "story": "b38eb0fb3236",
+   "alerted": true
+  },
   {
    "id": "c9ab789375a0",
    "title": "Your bank’s app went dark. That doesn’t mean the hackers won",
@@ -5161,28 +5180,6 @@
    "first_seen": "2026-10-02T02:08:16.107722+00:00",
    "alerted": true,
    "story": "cd4f966a4217"
-  },
-  {
-   "id": "97e510ce8d4b",
-   "title": "M*** P**** M*** listed by netrunner ransomware group",
-   "url": "https://www.ransomware.live/group/netrunner",
-   "source": "ransomware.live victims (MY)",
-   "type": "Tracker",
-   "trust": "Actor claim",
-   "date": "2026-09-28T23:34:34.191580+00:00",
-   "snippet": "",
-   "score": 6,
-   "reasons": [
-    "Country = MY per tracker"
-   ],
-   "lang": "EN",
-   "group": "netrunner",
-   "victim": "M*** P**** M***",
-   "site": "w**.m********.c**.m*",
-   "sector": "Not Found",
-   "v": 2,
-   "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "story": "97e510ce8d4b"
   }
  ],
  "health": [
@@ -5192,7 +5189,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -5200,7 +5197,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -5208,15 +5205,15 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "Bing News (EN)",
    "type": "News",
    "ok": true,
-   "count": 2,
+   "count": 5,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -5224,7 +5221,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -5232,7 +5229,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -5240,7 +5237,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -5248,7 +5245,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -5280,7 +5277,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "The Record",
@@ -5288,7 +5285,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -5296,7 +5293,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "The Hacker News",
@@ -5304,7 +5301,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -5312,7 +5309,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5320,7 +5317,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -5328,7 +5325,7 @@
    "ok": true,
    "count": 18,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5344,7 +5341,7 @@
    "ok": true,
    "count": 35,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5352,7 +5349,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -5360,7 +5357,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5368,7 +5365,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -5376,7 +5373,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "last_ok": "2026-12-27T19:46:53.601630+00:00"
+   "last_ok": "2026-12-27T23:54:37.908670+00:00"
   }
  ],
  "cases": {},
