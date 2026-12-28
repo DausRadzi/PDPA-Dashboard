@@ -1,6 +1,24 @@
 {
- "generated": "2026-12-27T23:54:37.908670+00:00",
+ "generated": "2026-12-28T06:33:24.844033+00:00",
  "items": [
+  {
+   "id": "df26e80e6347",
+   "title": "Maybank Singapore Hit By Cyberattack",
+   "url": "https://www.lowyat.net/2026/412276/maybank-singapore-hit-by-cyberattack/",
+   "source": "Lowyat.NET",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-28T04:48:55+00:00",
+   "snippet": "Maybank announced over the weekend that its Maybank2u will be unavailable until further notice, as part of additional precautionary measures against evolving cyber incidents. While not necessarily related, it turns out t",
+   "score": 6,
+   "reasons": [
+    "Malaysian organisation",
+    "Watchlist: maybank"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-28T06:33:24.844033+00:00",
+   "story": "008bd3c4905c"
+  },
   {
    "id": "b38eb0fb3236",
    "title": "Maybank Singapore hit by cyberattack; unauthorised fund transfers total $227,000",
@@ -17,8 +35,48 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-27T23:54:37.908670+00:00",
-   "story": "b38eb0fb3236",
+   "story": "008bd3c4905c",
    "alerted": true
+  },
+  {
+   "id": "8000637b9e20",
+   "title": "Maybank2u Malaysia paparkan notis penyelenggaraan, 138 pelanggan Singapura pula rugi S$227,000 akibat serangan siber",
+   "url": "https://www.dagangnews.com/index.php/article/terkini/maybank2u-malaysia-paparkan-notis-penyelenggaraan-138-pelanggan-singapura-pula-rugi-s227000-akibat-serangan-siber-79924",
+   "source": "Bing News (BM)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-27T11:33:00+00:00",
+   "snippet": "KUALA LUMPUR 28 Dis – Laman web perbankan internet Maybank2u di Malaysia memaparkan notis penyelenggaraan namun pelanggan individu dan pemilik tunggal masih boleh menjalankan urusan perbankan menerusi ...",
+   "score": 10,
+   "reasons": [
+    "mentions Malaysia",
+    "Malaysian place",
+    "Malaysian organisation",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-28T06:33:24.844033+00:00",
+   "story": "8000637b9e20",
+   "alerted": true
+  },
+  {
+   "id": "008bd3c4905c",
+   "title": "Malaysia's Maybank Singapore Branch Hit by Cyberattack, 227,000 SGD Unauthorized Transfers Reported",
+   "url": "https://www.kucoin.com/news/flash/malaysia-s-maybank-singapore-branch-hit-by-cyberattack-227-000-sgd-unauthorized-transfers-reported",
+   "source": "Bing News (EN)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-27T09:45:00+00:00",
+   "snippet": "On December 28, Maybank’s Singapore operations experienced a cybersecurity incident. The bank reported that on December 24, it detected unusu ...",
+   "score": 9,
+   "reasons": [
+    "mentions Malaysia",
+    "Malaysian organisation",
+    "Watchlist: maybank"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-28T06:33:24.844033+00:00",
+   "story": "008bd3c4905c"
   },
   {
    "id": "c9ab789375a0",
@@ -5189,15 +5247,15 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "Google News (BM)",
    "type": "News",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -5205,15 +5263,15 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "Bing News (EN)",
    "type": "News",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -5221,7 +5279,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -5229,15 +5287,15 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "Lowyat.NET",
    "type": "News",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -5245,14 +5303,14 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "Reddit r/malaysia",
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-10T17:50:33.773344+00:00"
   },
   {
@@ -5277,7 +5335,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "The Record",
@@ -5285,7 +5343,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -5293,7 +5351,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "The Hacker News",
@@ -5301,7 +5359,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -5309,7 +5367,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5317,7 +5375,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -5325,7 +5383,7 @@
    "ok": true,
    "count": 18,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5341,7 +5399,7 @@
    "ok": true,
    "count": 35,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5349,7 +5407,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -5357,7 +5415,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5365,7 +5423,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -5373,7 +5431,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "last_ok": "2026-12-27T23:54:37.908670+00:00"
+   "last_ok": "2026-12-28T06:33:24.844033+00:00"
   }
  ],
  "cases": {},
