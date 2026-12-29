@@ -1,6 +1,23 @@
 {
- "generated": "2026-12-28T17:49:04.442272+00:00",
+ "generated": "2026-12-29T01:54:16.892199+00:00",
  "items": [
+  {
+   "id": "ffd6c5943ad9",
+   "title": "Penang detects data breach in state admin system - Free Malaysia Today",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanYxZHROX3loWUVsOHZmNTdSZTg0eTduN3BqOUVfWi1WX0p2OUlWZDFPbTNmXzlGeGtqdUhaLWhFaDVsdDdqSkhqdFlFNFAzSHIxN3doa2RNd0RIVlV4bzREOVlZeDRmSHpQSU51Y3RaMU0yRThLZGx2SDJ5dExMRkFZR0lfRTRqcThYY0Y5ZFRXRFI3bFpVRHUwMHdHSkJvYWxnOXNLd1I3a2QtblE?oc=5",
+   "source": "Free Malaysia Today (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-28T13:55:00+00:00",
+   "snippet": "",
+   "score": 3,
+   "reasons": [
+    "Malaysian place"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-29T01:54:16.892199+00:00",
+   "story": "92099c659dd7"
+  },
   {
    "id": "0cace1ae6b66",
    "title": "Penang detects data breach in state administration system – Exco - The Sun Malaysia",
@@ -10,6 +27,40 @@
    "trust": "Media report",
    "date": "2026-12-28T13:30:51+00:00",
    "snippet": "",
+   "score": 3,
+   "reasons": [
+    "Malaysian place"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-28T17:49:04.442272+00:00",
+   "story": "92099c659dd7"
+  },
+  {
+   "id": "3a4c7b44406f",
+   "title": "Penang exco confirms data breach in state govt’s testing server - The Edge Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02d1pkbFR0NTV0MDBCb2prZGN0MGZ0cEplXzVoZ3ZjajNNcF9WWGd3WEtUNzE0Y1JiX1pOb1dPNFhBZEdsOGlCXzdqN3prNXVS?oc=5",
+   "source": "The Edge Malaysia (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-28T13:18:34+00:00",
+   "snippet": "",
+   "score": 3,
+   "reasons": [
+    "Malaysian place"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-29T01:54:16.892199+00:00",
+   "story": "3a4c7b44406f"
+  },
+  {
+   "id": "92099c659dd7",
+   "title": "Penang Detects Data Breach In State Administration System - Exco",
+   "url": "https://www.bernama.com/en/general/news.php?id=2652757",
+   "source": "Bing News (EN)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-28T13:10:00+00:00",
+   "snippet": "The state government has detected a data breach in its administration system, state Infrastructure, Transport and Digital Committee chairman Zairil Khir Johari said. He said preliminary investigations ...",
    "score": 3,
    "reasons": [
     "Malaysian place"
@@ -34,8 +85,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-28T17:49:04.442272+00:00",
-   "story": "ae214bec4ace",
-   "alerted": true
+   "alerted": true,
+   "story": "ae214bec4ace"
   },
   {
    "id": "b430c3c83e4a",
@@ -54,8 +105,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-28T17:49:04.442272+00:00",
-   "story": "b430c3c83e4a",
-   "alerted": true
+   "alerted": true,
+   "story": "b430c3c83e4a"
   },
   {
    "id": "1728fcb3ce19",
@@ -74,8 +125,8 @@
    ],
    "lang": "BM",
    "first_seen": "2026-12-28T17:49:04.442272+00:00",
-   "story": "1728fcb3ce19",
-   "alerted": true
+   "alerted": true,
+   "story": "1728fcb3ce19"
   },
   {
    "id": "df26e80e6347",
@@ -117,6 +168,26 @@
    "story": "8000637b9e20"
   },
   {
+   "id": "0a785b5efbd5",
+   "title": "Maybank Singapore hit by cyber breach, RM727k transferred - NST Online",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSzZ5ME80UjZVakpGTzc1V3NYa09mMFhfLWxnV2hqV1dGMlZIYjFwQTV3dUh5UlhHa0d0M2cxSmtEUEVEY05EWmlaQ3gwYkJlbnFQYWs4NGtUZnlNd0hDRUhqY20tSTl2RjdPeVRka2hWRElub05peXdNMElGZ2w4ZWpIOFVSaGVId1RJb1hwSlZhdTZaTWpoWHN3Mm11aE9jdHhLTUdZUXHSAa4BQVVfeXFMTWJVSEVTYkg4TjZwclpVR3VxSGxaX1N1MjFKcW01R2pzd0szMmJRYk9OVWh1eUs5Si0yRHVSMno4YTRXZDVpS0tHWFBybVdmNzdCRG1ZYXlJSXhqMXJXbEJtenM4UmNBeFJnNUN4bzl0ZmxleGVmUWZpeldPR0U5WWRjQzI5d0V1Y2EtWk1zbWhBNXI4ME5uSXFaTTg3LVV0aVV6QUlvbDU4TEg4NXFn?oc=5",
+   "source": "NST Online (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-28T01:16:49+00:00",
+   "snippet": "",
+   "score": 7,
+   "reasons": [
+    "Malaysian organisation",
+    "Malaysian finance term",
+    "Watchlist: maybank"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-29T01:54:16.892199+00:00",
+   "story": "0a785b5efbd5",
+   "alerted": true
+  },
+  {
    "id": "912a86a91559",
    "title": "Maybank Singapore's banking platform hit by cyberattack, resulting in S$227,000 in unauthorised fund transfers - The Edge Malaysia",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45UzdWNS1yNzdseEpwMU5ZVVdJQXMwM1hqNklOem5XUFlsOHNuV0FpdXdyNGNFZEFZLWg2VjlYSGpxMlRXc19ZMEE2VDBibWxI?oc=5",
@@ -134,23 +205,6 @@
    "first_seen": "2026-12-28T17:49:04.442272+00:00",
    "story": "912a86a91559",
    "alerted": true
-  },
-  {
-   "id": "92099c659dd7",
-   "title": "Penang Detects Data Breach In State Administration System - Exco",
-   "url": "https://www.bernama.com/en/general/news.php?id=2652757",
-   "source": "Bing News (EN)",
-   "type": "News",
-   "trust": "Media report",
-   "date": "2026-12-27T16:00:00+00:00",
-   "snippet": "The state government has detected a data breach in its administration system, state Infrastructure, Transport and Digital Committee chairman Zairil Khir Johari said. He said preliminary investigations ...",
-   "score": 3,
-   "reasons": [
-    "Malaysian place"
-   ],
-   "lang": "EN",
-   "first_seen": "2026-12-28T17:49:04.442272+00:00",
-   "story": "92099c659dd7"
   },
   {
    "id": "b38eb0fb3236",
@@ -3230,7 +3284,7 @@
    "type": "News",
    "trust": "Media report",
    "date": "2026-11-02T18:43:00+00:00",
-   "snippet": "KUALA LUMPUR: Malaysia ialah antara negara berpotensi menjadi sasaran serangan siber, kata Datuk Seri Anwar Ibrahim.",
+   "snippet": "KUALA LUMPUR: Malaysia ialah antara negara berpotensi menjadi sasaran serangan siber, kata Datuk Seri Anwar Ibrahim. Perdana Menteri menjelaskan walaupun tidak semua maklumat boleh didedahkan, ...",
    "score": 7,
    "reasons": [
     "mentions Malaysia",
@@ -5050,7 +5104,7 @@
    "v": 2,
    "first_seen": "2026-10-11T01:53:56.903682+00:00",
    "alerted": true,
-   "story": "cd4f966a4217"
+   "story": "0a73cf66cc3f"
   },
   {
    "id": "6008507af6c9",
@@ -5327,29 +5381,6 @@
    "first_seen": "2026-10-02T05:37:46.187966+00:00",
    "alerted": true,
    "story": "a50447253c98"
-  },
-  {
-   "id": "cd4f966a4217",
-   "title": "PCA Group Sdn. Bhd. listed by Majinahanashi ransomware group",
-   "url": "https://cti.fyi/",
-   "source": "CTI.FYI (MY filter)",
-   "type": "Tracker",
-   "trust": "Actor claim",
-   "date": "2026-09-30T00:12:20.024574+00:00",
-   "snippet": "",
-   "score": 4,
-   "reasons": [
-    "Malaysian organisation"
-   ],
-   "lang": "EN",
-   "group": "majinahanashi",
-   "victim": "PCA Group Sdn. Bhd.",
-   "site": "",
-   "sector": "",
-   "v": 2,
-   "first_seen": "2026-10-02T02:08:16.107722+00:00",
-   "alerted": true,
-   "story": "cd4f966a4217"
   }
  ],
  "health": [
@@ -5357,9 +5388,9 @@
    "name": "Google News (EN)",
    "type": "News",
    "ok": true,
-   "count": 4,
+   "count": 5,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -5367,7 +5398,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -5375,7 +5406,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -5383,15 +5414,15 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -5399,7 +5430,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -5407,7 +5438,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -5415,7 +5446,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -5430,7 +5461,7 @@
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-11-10T09:50:28.250768+00:00"
   },
   {
@@ -5447,7 +5478,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "The Record",
@@ -5455,7 +5486,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -5463,7 +5494,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "The Hacker News",
@@ -5471,7 +5502,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -5479,7 +5510,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5487,7 +5518,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -5495,7 +5526,7 @@
    "ok": true,
    "count": 18,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5511,7 +5542,7 @@
    "ok": true,
    "count": 35,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5519,7 +5550,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -5527,7 +5558,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5535,7 +5566,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -5543,7 +5574,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "last_ok": "2026-12-28T17:49:04.442272+00:00"
+   "last_ok": "2026-12-29T01:54:16.892199+00:00"
   }
  ],
  "cases": {},
