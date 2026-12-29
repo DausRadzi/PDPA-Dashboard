@@ -1,6 +1,97 @@
 {
- "generated": "2026-12-29T01:54:16.892199+00:00",
+ "generated": "2026-12-29T09:36:17.837078+00:00",
  "items": [
+  {
+   "id": "26ab8c00a343",
+   "title": "100,000 MyKad records leaked? Penang confirms breach of test server",
+   "url": "https://soyacincau.com/2026/12/29/100000-mykad-records-leaked-penang-confirms-breach-of-test-server/",
+   "source": "SoyaCincau",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-29T08:44:35+00:00",
+   "snippet": "The Penang state government has confirmed a data breach on one of its testing servers after an online post claimed personal details tied to more than 100,000 MyKad numbers were leaked. On 28 December 2026, Penang Infrast",
+   "score": 6,
+   "reasons": [
+    "Malaysian place",
+    "MyKad / MyDigital ID"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-29T09:36:17.837078+00:00",
+   "story": "ae214bec4ace"
+  },
+  {
+   "id": "a86655912399",
+   "title": "Penang confirms data breach, shuts down affected server - The Star",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWi10a2Z3a0tZQWhsejVKLTdnN0k2d25wMXQ1QnJZRlBwck1vQ0xsZGtpbVRSdUVTd2wyc1FURC1nRXhxbWdaeFAtOFU4SVZvRUtMVC1XeFNVel9ZYzc4Y181X0diS21tQVlhSFFuUDRyWTZlVXoyNnc3cW56ZkNpRkg5WHRQeFJ3QnZja19qMFlfWlJoSm9zamJzaXppMFFOdDBtZngycw?oc=5",
+   "source": "The Star (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-29T03:43:00+00:00",
+   "snippet": "",
+   "score": 3,
+   "reasons": [
+    "Malaysian place"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-29T09:36:17.837078+00:00",
+   "story": "a86655912399"
+  },
+  {
+   "id": "a296a5dec85a",
+   "title": "Penang Data Breach: Here’s What We Know About The Alleged Leak Of Over 100,000 MyKad Records - SAYS",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMaFJCU0JvbUdlS1BpbjJTbUE4WVVWS0FyREs3a2EtS2d4R0tHajZydzlZa2dWb0JraU42TlY1MUlKcUVNdFRwQVRKcUVGbnE5UUhVbkFzOHJiX3BaUVFtN3ZNZmh3VkVX?oc=5",
+   "source": "SAYS (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-29T03:20:00+00:00",
+   "snippet": "",
+   "score": 6,
+   "reasons": [
+    "Malaysian place",
+    "MyKad / MyDigital ID"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-29T09:36:17.837078+00:00",
+   "story": "688ba28a248e",
+   "alerted": true
+  },
+  {
+   "id": "cdba99e97242",
+   "title": "Penang Confirms Testing Server Breach After 100,000 MyKad Data Leak Claim - PenangToday",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVVJoeXJWQUdOSU1hRldJT1BTU2dDbWtjcDlVUWhJMkxSTEtxUTZqRU1YamxrOTRjZUhCS0FILVQzXzU4ZjFDRHBqUDVzYUFINlAxbF9OZWpNNTFRcnc3cF9wdGFRLXBBNlVmakEyOVRsZVJwcm5rV3NlckdOMC1XWEpsWk42WHRkSTRQaGJ3aS1rdzJ4MzVJWXpmc1VvVURVZVZRbnlFTUx2SUk?oc=5",
+   "source": "PenangToday (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-29T00:27:21+00:00",
+   "snippet": "",
+   "score": 6,
+   "reasons": [
+    "Malaysian place",
+    "MyKad / MyDigital ID"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-29T09:36:17.837078+00:00",
+   "story": "ae214bec4ace"
+  },
+  {
+   "id": "ee9250491ed6",
+   "title": "Penang detects data breach in government IT system",
+   "url": "https://ciosea.economictimes.indiatimes.com/news/security/penang-detects-data-breach-in-government-it-system/137133500",
+   "source": "Bing News (PDPA)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-29T00:00:00+00:00",
+   "snippet": "Malaysia’s Penang state government has detected a data breach within its IT testing environment. Authorities have restricted server access, enforced mandatory password resets and initiated forensic ...",
+   "score": 6,
+   "reasons": [
+    "mentions Malaysia",
+    "Malaysian place"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-29T09:36:17.837078+00:00",
+   "story": "92099c659dd7",
+   "alerted": true
+  },
   {
    "id": "ffd6c5943ad9",
    "title": "Penang detects data breach in state admin system - Free Malaysia Today",
@@ -16,7 +107,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-29T01:54:16.892199+00:00",
-   "story": "92099c659dd7"
+   "story": "92099c659dd7",
+   "alerted": true
   },
   {
    "id": "0cace1ae6b66",
@@ -33,7 +125,27 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-28T17:49:04.442272+00:00",
-   "story": "92099c659dd7"
+   "story": "92099c659dd7",
+   "alerted": true
+  },
+  {
+   "id": "688ba28a248e",
+   "title": "Penang Data Breach: Here’s What We Know About The Alleged Leak Of Over 100,000 MyKad Records",
+   "url": "https://says.com/my/tech/tech-news/penang-mykad-data-leak",
+   "source": "Bing News (PDPA)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-28T13:20:00+00:00",
+   "snippet": "Penang has confirmed a data breach involving its testing server after a hacker claimed to have leaked over 100,000 MyKad records.",
+   "score": 6,
+   "reasons": [
+    "Malaysian place",
+    "MyKad / MyDigital ID"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-29T09:36:17.837078+00:00",
+   "story": "688ba28a248e",
+   "alerted": true
   },
   {
    "id": "3a4c7b44406f",
@@ -67,7 +179,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-28T17:49:04.442272+00:00",
-   "story": "92099c659dd7"
+   "story": "92099c659dd7",
+   "alerted": true
   },
   {
    "id": "ae214bec4ace",
@@ -89,8 +202,28 @@
    "story": "ae214bec4ace"
   },
   {
+   "id": "e82e5d429aff",
+   "title": "Malaysia's Maybank says cybersecurity breach in Singapore 'localised' - Malaysiakini",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWlhN3Rvd1VKbkNIQkRibklfQkFTbzJCclprR2Q4dWZKYjVwZDFhbGMzQm1kSl9QVTA5M3FSaFJSUzNSb2pQak5YeS1WM2MtNjFHZ0VCWUlUcFlRSmVWMkJuTDBRanRZOEpzNkFpWHktcFZMWFE1d1g0TUlCVjZYRmM1UkRWQlNVcHE3eGZ6Q0YtRHF3T1A5M0h1dkNOZ0xKSXJQNGNVTkpWVkE?oc=5",
+   "source": "Malaysiakini (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-28T10:02:00+00:00",
+   "snippet": "",
+   "score": 9,
+   "reasons": [
+    "mentions Malaysia",
+    "Malaysian organisation",
+    "Watchlist: maybank"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-29T09:36:17.837078+00:00",
+   "story": "e82e5d429aff",
+   "alerted": true
+  },
+  {
    "id": "b430c3c83e4a",
-   "title": "Serangan Siber Maybank: MAS Pantau Rapat, $227,000 Hilang - www.beritaharian.sg",
+   "title": "MAS pantau rapi Maybank S’pura susulan serangan siber - www.beritaharian.sg",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWDdpM3VYdEIzcU0zNXd1Q25fOTFpTlVaVmtoZlg1UGZIYTJtSy00TUFTUFR2WXo5aU03WmEwZm9vSW1BM2o3Q0VwMGUyV3FDOTZma3RrS1N2emZZN3JHTjRGOFlVSTNSTnNYTDJwMVQwblJkXy1MeXJWOGVoNjNMQmVMVXhiRFhUUmw4MWpuOHhNclNU?oc=5",
    "source": "www.beritaharian.sg (Google News)",
    "type": "News",
@@ -126,7 +259,7 @@
    "lang": "BM",
    "first_seen": "2026-12-28T17:49:04.442272+00:00",
    "alerted": true,
-   "story": "1728fcb3ce19"
+   "story": "b430c3c83e4a"
   },
   {
    "id": "df26e80e6347",
@@ -145,6 +278,26 @@
    "lang": "EN",
    "first_seen": "2026-12-28T06:33:24.844033+00:00",
    "story": "008bd3c4905c"
+  },
+  {
+   "id": "cc543ca418fb",
+   "title": "Maybank Singapore Cyberattack: Here’s All You Need To Know After Hackers Steal RM726,000 - SAYS",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsQm5fVFZZeGs5YlUzZTM3Wjdqb004cFBackZoaHVPU1BMeDhic0hvdzZpanJyd3JkaHUyNHJrY21wWFZaRjY4X3p1cEtObTdNRWRaOU9ldFFMRDFtMDhYYW5CNGg2RU5obHdWbXhmbncyZw?oc=5",
+   "source": "SAYS (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-28T04:38:00+00:00",
+   "snippet": "",
+   "score": 7,
+   "reasons": [
+    "Malaysian organisation",
+    "Malaysian finance term",
+    "Watchlist: maybank"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-29T09:36:17.837078+00:00",
+   "story": "cc543ca418fb",
+   "alerted": true
   },
   {
    "id": "8000637b9e20",
@@ -5388,9 +5541,9 @@
    "name": "Google News (EN)",
    "type": "News",
    "ok": true,
-   "count": 5,
+   "count": 8,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -5398,7 +5551,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -5406,31 +5559,31 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "Bing News (EN)",
    "type": "News",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "Bing News (PDPA)",
    "type": "News",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -5438,22 +5591,22 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "SoyaCincau",
    "type": "News",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "Reddit r/malaysia",
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-10T17:50:33.773344+00:00"
   },
   {
@@ -5478,7 +5631,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "The Record",
@@ -5486,7 +5639,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -5494,7 +5647,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "The Hacker News",
@@ -5502,7 +5655,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -5510,7 +5663,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5518,7 +5671,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -5526,7 +5679,7 @@
    "ok": true,
    "count": 18,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5542,7 +5695,7 @@
    "ok": true,
    "count": 35,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5550,7 +5703,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -5558,7 +5711,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5566,7 +5719,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -5574,7 +5727,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "last_ok": "2026-12-29T01:54:16.892199+00:00"
+   "last_ok": "2026-12-29T09:36:17.837078+00:00"
   }
  ],
  "cases": {},
