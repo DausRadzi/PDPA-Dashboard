@@ -1,6 +1,23 @@
 {
- "generated": "2026-12-30T06:26:59.473619+00:00",
+ "generated": "2026-12-30T15:10:31.461241+00:00",
  "items": [
+  {
+   "id": "047b161988e4",
+   "title": "Penang government data breach confined to test server, says Exco Zairil - 联合早报",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY0hrTlpIQ2ZiQkZOU2RkVlFSQ2NwNzNxb1VTV1RaM2JTSnlSQm1lMHgzTEFkcF9UZVQ0RUdNV0lhdFE2Q21vQ0ZQVDFjRG96ZHozQjY4c2doQU5qMEZlNlZTTUFkMEg2NW5ydXpUZ1BXUGNTZzRZZWRkdC10S0hsODRiMVFEV1V5WE9IeWJ2eDU5WVAwT2puM2swdjRyVnFOajRxSHNXUnU?oc=5",
+   "source": "联合早报 (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-30T08:33:32+00:00",
+   "snippet": "",
+   "score": 3,
+   "reasons": [
+    "Malaysian place"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-30T15:10:31.461241+00:00",
+   "story": "047b161988e4"
+  },
   {
    "id": "cb1255fda324",
    "title": "Serangan Siber: Jaminan Sistem Kewangan Kukuh Malaysia - www.beritaharian.sg",
@@ -17,8 +34,25 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-30T06:26:59.473619+00:00",
-   "story": "cb1255fda324",
-   "alerted": true
+   "alerted": true,
+   "story": "cb1255fda324"
+  },
+  {
+   "id": "590d769fcb83",
+   "title": "Penang Test Server Hacked, State Says Official Systems Not Involved - PenangToday",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWW9pSU9pVDBPQl9qVlVfWUNvdzRRWlctT3QxMlpzdmdySkNRbkhhTGRVem03OHdCRzJITTBJeHdWNW1MSnJ3QmtZOGdvVFk0Q3YzM25tanY1WHQxTHl4a3BqdE5PeGdXdEk1N1kxM0VNWlZKYW1SVWZJY1pseFRvY3ZtNzJ1QVQ3RW9OVVV4UFNiZ0ZZYmFMVUl4NFJOX2tQc21Z?oc=5",
+   "source": "PenangToday (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-30T00:51:18+00:00",
+   "snippet": "",
+   "score": 3,
+   "reasons": [
+    "Malaysian place"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-30T15:10:31.461241+00:00",
+   "story": "590d769fcb83"
   },
   {
    "id": "e16487fcd8cf",
@@ -36,6 +70,27 @@
    "lang": "EN",
    "first_seen": "2026-12-30T06:26:59.473619+00:00",
    "story": "a86655912399"
+  },
+  {
+   "id": "74b34ddd25e8",
+   "title": "Serangan siber dilaporkan, ejen pelancongan berdepan kerugian jutaan ringgit dan risiko operasi terjejas - MATTA",
+   "url": "https://www.dagangnews.com/index.php/article/terkini/serangan-siber-dilaporkan-ejen-pelancongan-berdepan-kerugian-jutaan-ringgit-dan-risiko-operasi-terjejas-matta-80049",
+   "source": "Bing News (BM)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-29T19:30:00+00:00",
+   "snippet": "KUALA LUMPUR 30 Dis – Ejen pelancongan di Malaysia berdepan kemungkinan kerugian jutaan ringgit susulan serangan siber yang dilaporkan melibatkan pengeluaran tiket penerbangan tanpa pengetahuan atau k ...",
+   "score": 8,
+   "reasons": [
+    "mentions Malaysia",
+    "Malaysian place",
+    "Malaysian finance term",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-30T15:10:31.461241+00:00",
+   "story": "74b34ddd25e8",
+   "alerted": true
   },
   {
    "id": "abaa809a5d05",
@@ -312,7 +367,7 @@
   },
   {
    "id": "b430c3c83e4a",
-   "title": "MAS pantau rapi Maybank S’pura susulan serangan siber - www.beritaharian.sg",
+   "title": "Serangan Siber Maybank: MAS Pantau Rapat, $227,000 Hilang - www.beritaharian.sg",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWDdpM3VYdEIzcU0zNXd1Q25fOTFpTlVaVmtoZlg1UGZIYTJtSy00TUFTUFR2WXo5aU03WmEwZm9vSW1BM2o3Q0VwMGUyV3FDOTZma3RrS1N2emZZN3JHTjRGOFlVSTNSTnNYTDJwMVQwblJkXy1MeXJWOGVoNjNMQmVMVXhiRFhUUmw4MWpuOHhNclNU?oc=5",
    "source": "www.beritaharian.sg (Google News)",
    "type": "News",
@@ -5666,17 +5721,17 @@
    "name": "Google News (EN)",
    "type": "News",
    "ok": true,
-   "count": 11,
+   "count": 12,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "Google News (BM)",
    "type": "News",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -5684,23 +5739,23 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "Bing News (EN)",
    "type": "News",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -5708,7 +5763,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -5716,15 +5771,15 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "SoyaCincau",
    "type": "News",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -5756,7 +5811,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "The Record",
@@ -5764,7 +5819,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -5772,7 +5827,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "The Hacker News",
@@ -5780,7 +5835,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -5788,7 +5843,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5796,7 +5851,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -5804,7 +5859,7 @@
    "ok": true,
    "count": 18,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5820,7 +5875,7 @@
    "ok": true,
    "count": 35,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5828,7 +5883,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -5836,7 +5891,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5844,7 +5899,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -5852,7 +5907,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "last_ok": "2026-12-30T06:26:59.473619+00:00"
+   "last_ok": "2026-12-30T15:10:31.461241+00:00"
   }
  ],
  "cases": {},
