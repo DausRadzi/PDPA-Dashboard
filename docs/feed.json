@@ -1,22 +1,23 @@
 {
- "generated": "2026-12-30T15:10:31.461241+00:00",
+ "generated": "2026-12-30T21:23:53.497369+00:00",
  "items": [
   {
    "id": "047b161988e4",
-   "title": "Penang government data breach confined to test server, says Exco Zairil - 联合早报",
+   "title": "Penang government confirms data breach, MyKad data of over 100,000 people feared stolen - 联合早报",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY0hrTlpIQ2ZiQkZOU2RkVlFSQ2NwNzNxb1VTV1RaM2JTSnlSQm1lMHgzTEFkcF9UZVQ0RUdNV0lhdFE2Q21vQ0ZQVDFjRG96ZHozQjY4c2doQU5qMEZlNlZTTUFkMEg2NW5ydXpUZ1BXUGNTZzRZZWRkdC10S0hsODRiMVFEV1V5WE9IeWJ2eDU5WVAwT2puM2swdjRyVnFOajRxSHNXUnU?oc=5",
    "source": "联合早报 (Google News)",
    "type": "News",
    "trust": "Media report",
    "date": "2026-12-30T08:33:32+00:00",
    "snippet": "",
-   "score": 3,
+   "score": 6,
    "reasons": [
-    "Malaysian place"
+    "Malaysian place",
+    "MyKad / MyDigital ID"
    ],
    "lang": "EN",
    "first_seen": "2026-12-30T15:10:31.461241+00:00",
-   "story": "047b161988e4"
+   "story": "3d10d7b26589"
   },
   {
    "id": "cb1255fda324",
@@ -72,6 +73,25 @@
    "story": "a86655912399"
   },
   {
+   "id": "76fa69987c36",
+   "title": "Malaysia Airlines Discloses Data Breach that Lasted for 9 Years - CISO Mag",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjdjX2NvZi1nTkNLeEZ1WFlhdG9XOEJtdnJ1aDZhVmJHb2VlVmIySTN2TldYWXg2c0FzXzNycEN4Z09vQTVlOHpzTFpCZFEwZTBnUmFsYnFEaDRvd1Jfdld6NFByeXA5aHZpa0xlR0hMUEQ3TnQ3bG8zb0VNRnljdlJiN3F4dzNxaU5MUtIBjAFBVV95cUxOZjdjX2NvZi1nTkNLeEZ1WFlhdG9XOEJtdnJ1aDZhVmJHb2VlVmIySTN2TldYWXg2c0FzXzNycEN4Z09vQTVlOHpzTFpCZFEwZTBnUmFsYnFEaDRvd1Jfdld6NFByeXA5aHZpa0xlR0hMUEQ3TnQ3bG8zb0VNRnljdlJiN3F4dzNxaU5MUg?oc=5",
+   "source": "CISO Mag (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-29T19:41:32+00:00",
+   "snippet": "",
+   "score": 6,
+   "reasons": [
+    "mentions Malaysia",
+    "Watchlist: malaysia airlines"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-11-15T10:53:51.967183+00:00",
+   "alerted": true,
+   "story": "76fa69987c36"
+  },
+  {
    "id": "74b34ddd25e8",
    "title": "Serangan siber dilaporkan, ejen pelancongan berdepan kerugian jutaan ringgit dan risiko operasi terjejas - MATTA",
    "url": "https://www.dagangnews.com/index.php/article/terkini/serangan-siber-dilaporkan-ejen-pelancongan-berdepan-kerugian-jutaan-ringgit-dan-risiko-operasi-terjejas-matta-80049",
@@ -89,8 +109,27 @@
    ],
    "lang": "BM",
    "first_seen": "2026-12-30T15:10:31.461241+00:00",
-   "story": "74b34ddd25e8",
+   "story": "b8c764cd7efc",
    "alerted": true
+  },
+  {
+   "id": "b8c764cd7efc",
+   "title": "Serangan Siber: Ejen Pelancongan Berdepan Risiko Kerugian Jutaan Ringgit",
+   "url": "https://www.bernama.com/bm/news.php?id=2653335",
+   "source": "Bing News (BM)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-29T16:00:00+00:00",
+   "snippet": "KUALA LUMPUR, 30 Dis (Bernama) -- Ejen pelancongan dan tiket di negara ini berdepan risiko kerugian jutaan ringgit susulan serangan siber yang dilaporkan membabitkan pengeluaran tiket penerbangan tanp ...",
+   "score": 5,
+   "reasons": [
+    "Malaysian place",
+    "Malaysian finance term",
+    "Bahasa Malaysia breach terms"
+   ],
+   "lang": "BM",
+   "first_seen": "2026-12-30T21:23:53.497369+00:00",
+   "story": "b8c764cd7efc"
   },
   {
    "id": "abaa809a5d05",
@@ -325,6 +364,25 @@
    "first_seen": "2026-12-28T17:49:04.442272+00:00",
    "story": "92099c659dd7",
    "alerted": true
+  },
+  {
+   "id": "5cc19f9b7790",
+   "title": "Serangan Siber Maybank: MAS Pantau Rapat, $227,000 Hilang - www.beritaharian.sg",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcVRteVUteEx0M0xyQlAxam5XZ0NEOFRxTWx4bktNM1J6NWhDcmdxZmlZbVdwRkpxZmJBaWlaNTRPMHprWDI0ZlhnZVY1R1VnNV9sUFhvN2JsV2J5Z0hzYXVwYmJFSWNVTHZYd2NVOTVfd1c3b3pPT3cxWDhPd2VFRFptNTFVZTVqUTBES0loSS13NDg?oc=5",
+   "source": "www.beritaharian.sg (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-28T11:05:22+00:00",
+   "snippet": "",
+   "score": 7,
+   "reasons": [
+    "Malaysian organisation",
+    "Bahasa Malaysia breach terms",
+    "Watchlist: maybank"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-30T21:23:53.497369+00:00",
+   "story": "b430c3c83e4a"
   },
   {
    "id": "ae214bec4ace",
@@ -2197,25 +2255,6 @@
    "first_seen": "2026-12-04T09:40:55.868368+00:00",
    "alerted": true,
    "story": "16e5e72c45e8"
-  },
-  {
-   "id": "76fa69987c36",
-   "title": "Malaysia Airlines Discloses Data Breach that Lasted for 9 Years - CISO Mag",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjdjX2NvZi1nTkNLeEZ1WFlhdG9XOEJtdnJ1aDZhVmJHb2VlVmIySTN2TldYWXg2c0FzXzNycEN4Z09vQTVlOHpzTFpCZFEwZTBnUmFsYnFEaDRvd1Jfdld6NFByeXA5aHZpa0xlR0hMUEQ3TnQ3bG8zb0VNRnljdlJiN3F4dzNxaU5MUtIBjAFBVV95cUxOZjdjX2NvZi1nTkNLeEZ1WFlhdG9XOEJtdnJ1aDZhVmJHb2VlVmIySTN2TldYWXg2c0FzXzNycEN4Z09vQTVlOHpzTFpCZFEwZTBnUmFsYnFEaDRvd1Jfdld6NFByeXA5aHZpa0xlR0hMUEQ3TnQ3bG8zb0VNRnljdlJiN3F4dzNxaU5MUg?oc=5",
-   "source": "CISO Mag (Google News)",
-   "type": "News",
-   "trust": "Media report",
-   "date": "2026-12-02T14:55:42+00:00",
-   "snippet": "",
-   "score": 6,
-   "reasons": [
-    "mentions Malaysia",
-    "Watchlist: malaysia airlines"
-   ],
-   "lang": "EN",
-   "first_seen": "2026-11-15T10:53:51.967183+00:00",
-   "alerted": true,
-   "story": "76fa69987c36"
   },
   {
    "id": "eb66384a789b",
@@ -5721,9 +5760,9 @@
    "name": "Google News (EN)",
    "type": "News",
    "ok": true,
-   "count": 12,
+   "count": 13,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -5731,15 +5770,15 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "Google News (PDPA)",
    "type": "News",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -5747,7 +5786,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -5755,7 +5794,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -5763,7 +5802,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -5771,7 +5810,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -5779,7 +5818,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -5811,7 +5850,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "The Record",
@@ -5819,7 +5858,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -5827,7 +5866,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "The Hacker News",
@@ -5835,7 +5874,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -5843,7 +5882,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5851,7 +5890,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -5859,7 +5898,7 @@
    "ok": true,
    "count": 18,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5875,7 +5914,7 @@
    "ok": true,
    "count": 35,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5883,7 +5922,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -5891,7 +5930,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5899,7 +5938,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -5907,7 +5946,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "last_ok": "2026-12-30T15:10:31.461241+00:00"
+   "last_ok": "2026-12-30T21:23:53.497369+00:00"
   }
  ],
  "cases": {},
