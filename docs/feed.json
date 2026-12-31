@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T21:23:53.497369+00:00",
+ "generated": "2026-12-31T02:42:11.838884+00:00",
  "items": [
   {
    "id": "047b161988e4",
@@ -362,8 +362,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-28T17:49:04.442272+00:00",
-   "story": "92099c659dd7",
-   "alerted": true
+   "alerted": true,
+   "story": "92099c659dd7"
   },
   {
    "id": "5cc19f9b7790",
@@ -4598,7 +4598,7 @@
    "sector": "",
    "v": 2,
    "first_seen": "2026-10-27T18:43:00.075089+00:00",
-   "story": "a50447253c98"
+   "story": "e05f4de66ec1"
   },
   {
    "id": "ce50054cc62f",
@@ -4778,7 +4778,7 @@
    "approx": true,
    "v": 2,
    "first_seen": "2026-10-28T21:39:08.776035+00:00",
-   "story": "a50447253c98"
+   "story": "e05f4de66ec1"
   },
   {
    "id": "6d6f4a54ba58",
@@ -4801,7 +4801,7 @@
    "approx": true,
    "v": 2,
    "first_seen": "2026-11-11T15:12:08.174220+00:00",
-   "story": "a50447253c98"
+   "story": "e05f4de66ec1"
   },
   {
    "id": "36f74f192ee7",
@@ -4823,7 +4823,7 @@
    "sector": "",
    "v": 2,
    "first_seen": "2026-10-25T11:29:37.102057+00:00",
-   "story": "a50447253c98"
+   "story": "e05f4de66ec1"
   },
   {
    "id": "fd8e84af3973",
@@ -4845,7 +4845,7 @@
    "sector": "Retail & E-Commerce",
    "v": 2,
    "first_seen": "2026-10-24T16:35:18.872494+00:00",
-   "story": "a50447253c98"
+   "story": "e05f4de66ec1"
   },
   {
    "id": "c115b5a6f898",
@@ -5706,7 +5706,7 @@
    "v": 2,
    "first_seen": "2026-10-04T21:26:10.520207+00:00",
    "alerted": true,
-   "story": "a50447253c98"
+   "story": "e05f4de66ec1"
   },
   {
    "id": "7be33597563e",
@@ -5730,29 +5730,6 @@
    "first_seen": "2026-10-02T18:25:11.951265+00:00",
    "alerted": true,
    "story": "7be33597563e"
-  },
-  {
-   "id": "a50447253c98",
-   "title": "Main Place Mall listed by netrunner ransomware group",
-   "url": "https://www.ransomware.live/group/netrunner",
-   "source": "ransomware.live victims (MY)",
-   "type": "Tracker",
-   "trust": "Actor claim",
-   "date": "2026-10-02T00:05:15.514808+00:00",
-   "snippet": "Main Place is part of a mixed development that combines residence, leisure, retail and dining to bring you the ultimate city-suburban lifestyle.",
-   "score": 6,
-   "reasons": [
-    "Country = MY per tracker"
-   ],
-   "lang": "EN",
-   "group": "netrunner",
-   "victim": "Main Place Mall",
-   "site": "www.mainplace.com.my",
-   "sector": "Retail & E-Commerce",
-   "v": 2,
-   "first_seen": "2026-10-02T05:37:46.187966+00:00",
-   "alerted": true,
-   "story": "a50447253c98"
   }
  ],
  "health": [
@@ -5762,7 +5739,7 @@
    "ok": true,
    "count": 13,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -5770,7 +5747,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -5778,15 +5755,15 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "Bing News (EN)",
    "type": "News",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -5794,7 +5771,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -5802,7 +5779,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -5810,7 +5787,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -5818,7 +5795,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -5850,7 +5827,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "The Record",
@@ -5858,7 +5835,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -5866,7 +5843,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "The Hacker News",
@@ -5874,7 +5851,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -5882,7 +5859,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5890,7 +5867,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -5898,7 +5875,7 @@
    "ok": true,
    "count": 18,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5912,9 +5889,9 @@
    "name": "ransomware.live victims (MY)",
    "type": "Tracker",
    "ok": true,
-   "count": 35,
+   "count": 34,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5922,7 +5899,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -5930,7 +5907,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5938,7 +5915,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -5946,7 +5923,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "last_ok": "2026-12-30T21:23:53.497369+00:00"
+   "last_ok": "2026-12-31T02:42:11.838884+00:00"
   }
  ],
  "cases": {},
