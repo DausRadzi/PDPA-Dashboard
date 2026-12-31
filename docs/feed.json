@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T10:55:19.849751+00:00",
+ "generated": "2026-12-31T18:45:20.130630+00:00",
  "items": [
   {
    "id": "dca97bad2a43",
@@ -17,8 +17,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-31T10:55:19.849751+00:00",
-   "story": "dca97bad2a43",
-   "alerted": true
+   "alerted": true,
+   "story": "dca97bad2a43"
   },
   {
    "id": "a1d3fcc6f04f",
@@ -36,7 +36,26 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-31T10:55:19.849751+00:00",
-   "story": "a1d3fcc6f04f",
+   "alerted": true,
+   "story": "a1d3fcc6f04f"
+  },
+  {
+   "id": "84b41a225d65",
+   "title": "Maybank Singapore hacker exploited online authentication flaws - The Star",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUzdGejNZd3JIdVh3V0FSWWpFT3Q2Vk40RjRsRXhrQjBpbzhnZ0xyOEk5Sk9KVktpejZqbmpORTkxUFVhSzQ4eGVHSDlCdFE0UEdOM1NiWjlIWXdITGw2WFljVGxlOTdsUlpvTDVvSVlNR2MyZmhNUDFhLVhpNG5XVFlFUnprd0FJcTBveFZfWEVqSldwMS1ZTHlLdU56MkpUVjBHSUx0bnNXS3RQX2VTakZjak1QUQ?oc=5",
+   "source": "The Star (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-31T02:00:00+00:00",
+   "snippet": "",
+   "score": 6,
+   "reasons": [
+    "Malaysian organisation",
+    "Watchlist: maybank"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-31T18:45:20.130630+00:00",
+   "story": "84b41a225d65",
    "alerted": true
   },
   {
@@ -5745,29 +5764,6 @@
    "first_seen": "2026-10-04T21:26:10.520207+00:00",
    "alerted": true,
    "story": "e05f4de66ec1"
-  },
-  {
-   "id": "7be33597563e",
-   "title": "Tong Kong E & E Sdn Bhd (95907X) listed by Black X ransomware group",
-   "url": "https://cti.fyi/",
-   "source": "CTI.FYI (MY filter)",
-   "type": "Tracker",
-   "trust": "Actor claim",
-   "date": "2026-10-02T18:08:26.739294+00:00",
-   "snippet": "",
-   "score": 4,
-   "reasons": [
-    "Malaysian organisation"
-   ],
-   "lang": "EN",
-   "group": "blackx",
-   "victim": "Tong Kong E & E Sdn Bhd (95907X)",
-   "site": "",
-   "sector": "",
-   "v": 2,
-   "first_seen": "2026-10-02T18:25:11.951265+00:00",
-   "alerted": true,
-   "story": "7be33597563e"
   }
  ],
  "health": [
@@ -5775,9 +5771,9 @@
    "name": "Google News (EN)",
    "type": "News",
    "ok": true,
-   "count": 13,
+   "count": 14,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -5785,23 +5781,23 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "Google News (PDPA)",
    "type": "News",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "Bing News (EN)",
    "type": "News",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -5809,7 +5805,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -5817,7 +5813,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -5825,7 +5821,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -5833,7 +5829,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -5865,7 +5861,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "The Record",
@@ -5873,7 +5869,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -5881,7 +5877,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "The Hacker News",
@@ -5889,7 +5885,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -5897,7 +5893,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5905,7 +5901,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -5913,7 +5909,7 @@
    "ok": true,
    "count": 18,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5929,7 +5925,7 @@
    "ok": true,
    "count": 34,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5937,7 +5933,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -5945,7 +5941,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5953,7 +5949,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -5961,7 +5957,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "last_ok": "2026-12-31T10:55:19.849751+00:00"
+   "last_ok": "2026-12-31T18:45:20.130630+00:00"
   }
  ],
  "cases": {},
