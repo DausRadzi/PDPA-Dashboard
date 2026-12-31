@@ -1,6 +1,44 @@
 {
- "generated": "2026-12-31T02:42:11.838884+00:00",
+ "generated": "2026-12-31T10:55:19.849751+00:00",
  "items": [
+  {
+   "id": "dca97bad2a43",
+   "title": "MAS and CSA trace SGD 227,000 Maybank Singapore breach to two flaws, customers reimbursed",
+   "url": "https://soyacincau.com/2026/12/31/mas-and-csa-trace-sgd-227000-maybank-singapore-breach-to-two-flaws-customers-reimbursed/",
+   "source": "SoyaCincau",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-31T04:12:36+00:00",
+   "snippet": "The recent cyberattack on Maybank Singapore was caused by weaknesses specific to the authentication process of the bank’s proprietary consumer internet banking application, according to a joint statement by the Cyber Sec",
+   "score": 6,
+   "reasons": [
+    "Malaysian organisation",
+    "Watchlist: maybank"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-31T10:55:19.849751+00:00",
+   "story": "dca97bad2a43",
+   "alerted": true
+  },
+  {
+   "id": "a1d3fcc6f04f",
+   "title": "MATTA warns of cyberattack on Malaysian travel agents, losses may hit millions",
+   "url": "https://soyacincau.com/2026/12/31/matta-warns-of-cyberattack-on-malaysian-travel-agents-losses-may-hit-millions/",
+   "source": "SoyaCincau",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-31T03:17:12+00:00",
+   "snippet": "The Malaysian Association of Tour and Travel Agents (MATTA) has flagged a reported cyberattack targeting travel and ticketing agents across the country, warning that it could run into millions of ringgit in losses. In a ",
+   "score": 4,
+   "reasons": [
+    "mentions Malaysia",
+    "Malaysian finance term"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-31T10:55:19.849751+00:00",
+   "story": "a1d3fcc6f04f",
+   "alerted": true
+  },
   {
    "id": "047b161988e4",
    "title": "Penang government confirms data breach, MyKad data of over 100,000 people feared stolen - 联合早报",
@@ -79,7 +117,7 @@
    "source": "CISO Mag (Google News)",
    "type": "News",
    "trust": "Media report",
-   "date": "2026-12-29T19:41:32+00:00",
+   "date": "2026-12-29T21:46:42+00:00",
    "snippet": "",
    "score": 6,
    "reasons": [
@@ -5739,7 +5777,7 @@
    "ok": true,
    "count": 13,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -5747,7 +5785,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -5755,7 +5793,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -5763,7 +5801,7 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -5771,7 +5809,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -5779,30 +5817,30 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "Lowyat.NET",
    "type": "News",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "SoyaCincau",
    "type": "News",
    "ok": true,
-   "count": 0,
+   "count": 2,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "Reddit r/malaysia",
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-10T17:50:33.773344+00:00"
   },
   {
@@ -5827,7 +5865,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "The Record",
@@ -5835,7 +5873,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -5843,7 +5881,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "The Hacker News",
@@ -5851,7 +5889,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -5859,7 +5897,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5867,7 +5905,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -5875,7 +5913,7 @@
    "ok": true,
    "count": 18,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5891,7 +5929,7 @@
    "ok": true,
    "count": 34,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5899,7 +5937,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -5907,7 +5945,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5915,7 +5953,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -5923,7 +5961,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "last_ok": "2026-12-31T02:42:11.838884+00:00"
+   "last_ok": "2026-12-31T10:55:19.849751+00:00"
   }
  ],
  "cases": {},
