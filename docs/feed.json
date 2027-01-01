@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T18:45:20.130630+00:00",
+ "generated": "2027-01-01T00:35:14.209052+00:00",
  "items": [
   {
    "id": "dca97bad2a43",
@@ -55,8 +55,8 @@
    ],
    "lang": "EN",
    "first_seen": "2026-12-31T18:45:20.130630+00:00",
-   "story": "84b41a225d65",
-   "alerted": true
+   "alerted": true,
+   "story": "84b41a225d65"
   },
   {
    "id": "047b161988e4",
@@ -189,6 +189,25 @@
    "story": "b8c764cd7efc"
   },
   {
+   "id": "ee9250491ed6",
+   "title": "Penang detects data breach in government IT system",
+   "url": "https://ciosea.economictimes.indiatimes.com/news/security/penang-detects-data-breach-in-government-it-system/137133500",
+   "source": "Bing News (PDPA)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-29T14:00:00+00:00",
+   "snippet": "Malaysia’s Penang state government has detected a data breach within its IT testing environment. Authorities have restricted server access, enforced mandatory password resets and initiated forensic ...",
+   "score": 6,
+   "reasons": [
+    "mentions Malaysia",
+    "Malaysian place"
+   ],
+   "lang": "EN",
+   "first_seen": "2026-12-29T09:36:17.837078+00:00",
+   "alerted": true,
+   "story": "92099c659dd7"
+  },
+  {
    "id": "abaa809a5d05",
    "title": "Penang detects data breach in government IT system - ET CIO SEA",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQemtmM0VxeGJabEJVdEdTdXNjQ3VCajUzMTRrVllCMDl6YkJhOW5ZSGlTNS1NSjFoSUVIN1ZQV2NpTEI3M2tBay1EdXVUVDBpYkVMdll1Q1ZyWHpSRG9ueGh5WGk0aFNBb1NneV8tNXZRYWhhSjFnR0dTZUJWcW5uQ0huWDdEeXBpRHNpckljRDNnU1paSTYzYU1HTWpHQWJXUDZndUZKOGFnbFMyZm5nVmVuSmp0dG1ET1E?oc=5",
@@ -258,6 +277,25 @@
    "lang": "EN",
    "first_seen": "2026-12-29T09:36:17.837078+00:00",
    "story": "ae214bec4ace"
+  },
+  {
+   "id": "aae453975d2f",
+   "title": "Maybank Singapore restricts web banking after cyberattack - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeHRMQ2ozenh5WG91X19OYk8wdmlGWUgyckpiWUhtU2JTMkhDOTBnOUJUOF9pM1U4cXN2UEVqcjI3YlBhSTNFUUVYTnZadnZHX25zYVpuTVdCZFcyWjlNT1VxV2FDT3FncUZBVjNFd3BYRTIzSVpzWXFidC1WWUtuSHdTLTkwWThpQlhzS1BXcjRGS09wZ1huM3F5dFlVZnJvaWk2NGNHMTFMdjVFWDl6R2plaFR5bWoyeGZqRzc2MA?oc=5",
+   "source": "Reuters (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-29T08:36:51+00:00",
+   "snippet": "",
+   "score": 6,
+   "reasons": [
+    "Malaysian organisation",
+    "Watchlist: maybank"
+   ],
+   "lang": "EN",
+   "first_seen": "2027-01-01T00:35:14.209052+00:00",
+   "story": "aae453975d2f",
+   "alerted": true
   },
   {
    "id": "a86655912399",
@@ -331,25 +369,6 @@
    "lang": "EN",
    "first_seen": "2026-12-29T09:36:17.837078+00:00",
    "story": "ae214bec4ace"
-  },
-  {
-   "id": "ee9250491ed6",
-   "title": "Penang detects data breach in government IT system",
-   "url": "https://ciosea.economictimes.indiatimes.com/news/security/penang-detects-data-breach-in-government-it-system/137133500",
-   "source": "Bing News (PDPA)",
-   "type": "News",
-   "trust": "Media report",
-   "date": "2026-12-29T00:00:00+00:00",
-   "snippet": "Malaysia’s Penang state government has detected a data breach within its IT testing environment. Authorities have restricted server access, enforced mandatory password resets and initiated forensic ...",
-   "score": 6,
-   "reasons": [
-    "mentions Malaysia",
-    "Malaysian place"
-   ],
-   "lang": "EN",
-   "first_seen": "2026-12-29T09:36:17.837078+00:00",
-   "story": "92099c659dd7",
-   "alerted": true
   },
   {
    "id": "ffd6c5943ad9",
@@ -4655,7 +4674,7 @@
    "sector": "",
    "v": 2,
    "first_seen": "2026-10-27T18:43:00.075089+00:00",
-   "story": "e05f4de66ec1"
+   "story": "fd8e84af3973"
   },
   {
    "id": "ce50054cc62f",
@@ -4835,7 +4854,7 @@
    "approx": true,
    "v": 2,
    "first_seen": "2026-10-28T21:39:08.776035+00:00",
-   "story": "e05f4de66ec1"
+   "story": "fd8e84af3973"
   },
   {
    "id": "6d6f4a54ba58",
@@ -4858,7 +4877,7 @@
    "approx": true,
    "v": 2,
    "first_seen": "2026-11-11T15:12:08.174220+00:00",
-   "story": "e05f4de66ec1"
+   "story": "fd8e84af3973"
   },
   {
    "id": "36f74f192ee7",
@@ -4880,7 +4899,7 @@
    "sector": "",
    "v": 2,
    "first_seen": "2026-10-25T11:29:37.102057+00:00",
-   "story": "e05f4de66ec1"
+   "story": "fd8e84af3973"
   },
   {
    "id": "fd8e84af3973",
@@ -4902,7 +4921,7 @@
    "sector": "Retail & E-Commerce",
    "v": 2,
    "first_seen": "2026-10-24T16:35:18.872494+00:00",
-   "story": "e05f4de66ec1"
+   "story": "fd8e84af3973"
   },
   {
    "id": "c115b5a6f898",
@@ -5740,30 +5759,6 @@
    "first_seen": "2026-10-05T16:00:17.366473+00:00",
    "alerted": true,
    "story": "b08972cf0389"
-  },
-  {
-   "id": "e05f4de66ec1",
-   "title": "Main Place Mall listed by netrunner ransomware group",
-   "url": "https://socradar.io/free-tools/ransomware-intelligence/victims/main-place-mall-netrunner-3b2a8405",
-   "source": "SOCRadar ransomware (MY)",
-   "type": "Tracker",
-   "trust": "Actor claim",
-   "date": "2026-10-02T21:27:22.794247+00:00",
-   "snippet": "Source: SOCRadar free ransomware tracker. Date is approximate (page shows relative age).",
-   "score": 6,
-   "reasons": [
-    "Country = MY per SOCRadar"
-   ],
-   "lang": "EN",
-   "group": "netrunner",
-   "victim": "Main Place Mall",
-   "sector": "Manufacturing",
-   "site": "mainplace.com.my",
-   "approx": true,
-   "v": 2,
-   "first_seen": "2026-10-04T21:26:10.520207+00:00",
-   "alerted": true,
-   "story": "e05f4de66ec1"
   }
  ],
  "health": [
@@ -5771,9 +5766,9 @@
    "name": "Google News (EN)",
    "type": "News",
    "ok": true,
-   "count": 14,
+   "count": 15,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -5781,7 +5776,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -5789,7 +5784,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -5797,7 +5792,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -5805,15 +5800,15 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "Bing News (PDPA)",
    "type": "News",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -5821,7 +5816,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -5829,14 +5824,14 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "Reddit r/malaysia",
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 404: Not Found",
+   "error": "HTTP Error 429: Too Many Requests",
    "last_ok": "2026-11-10T17:50:33.773344+00:00"
   },
   {
@@ -5861,7 +5856,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "The Record",
@@ -5869,7 +5864,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -5877,7 +5872,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "The Hacker News",
@@ -5885,7 +5880,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -5893,7 +5888,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5901,7 +5896,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -5909,7 +5904,7 @@
    "ok": true,
    "count": 18,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5925,7 +5920,7 @@
    "ok": true,
    "count": 34,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5933,7 +5928,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -5941,7 +5936,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5949,7 +5944,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -5957,7 +5952,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "last_ok": "2026-12-31T18:45:20.130630+00:00"
+   "last_ok": "2027-01-01T00:35:14.209052+00:00"
   }
  ],
  "cases": {},
