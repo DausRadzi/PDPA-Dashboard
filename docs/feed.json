@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T06:15:25.671211+00:00",
+ "generated": "2027-01-02T14:28:21.486142+00:00",
  "items": [
   {
    "id": "7ae4c2cb6f5e",
@@ -571,6 +571,24 @@
    "lang": "EN",
    "first_seen": "2027-01-02T06:15:25.671211+00:00",
    "story": "e82e5d429aff"
+  },
+  {
+   "id": "d908cf3372e1",
+   "title": "Maybank Singapore cyberattack triggers $174,000 in unauthorized transfers - VnExpress International",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU0tGTF9kdFEtcUgzQTBuelRnTVMxbVdhZWNZMHMtODJ2YldjSGhZT2FEYV9HQ09EQU0yZnE1d29wTk01RnF0N05GbURvbF9idFdvNHFFQjNiZVNtMExOcE9rQlV4am5hY21lc0IwV0p3b1JYNW1TU0k0TUltVW9TV3ItbVpjdXg2ZHFZUUJyS3dfdE13RV9BVDBTWjhKNmhaR29KSm5xekd1ci1pV0RjQmUxZUFLSzBCandfWWhSdTdmcG1UYmxMNnh6Y0xrUQ?oc=5",
+   "source": "VnExpress International (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-28T07:59:13+00:00",
+   "snippet": "",
+   "score": 6,
+   "reasons": [
+    "Malaysian organisation",
+    "Watchlist: maybank"
+   ],
+   "lang": "EN",
+   "first_seen": "2027-01-02T14:28:21.486142+00:00",
+   "story": "008bd3c4905c"
   },
   {
    "id": "b430c3c83e4a",
@@ -5839,9 +5857,9 @@
    "name": "Google News (EN)",
    "type": "News",
    "ok": true,
-   "count": 12,
+   "count": 11,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -5849,7 +5867,7 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -5857,7 +5875,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "Bing News (EN)",
@@ -5865,15 +5883,15 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "Bing News (BM)",
    "type": "News",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -5881,7 +5899,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -5889,7 +5907,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -5897,7 +5915,7 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "Reddit r/malaysia",
@@ -5929,7 +5947,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "The Record",
@@ -5937,7 +5955,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -5945,7 +5963,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "The Hacker News",
@@ -5953,7 +5971,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -5961,7 +5979,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5969,7 +5987,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -5977,7 +5995,7 @@
    "ok": true,
    "count": 18,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5993,7 +6011,7 @@
    "ok": true,
    "count": 34,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -6001,7 +6019,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -6009,7 +6027,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -6017,7 +6035,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -6025,7 +6043,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "last_ok": "2027-01-02T06:15:25.671211+00:00"
+   "last_ok": "2027-01-02T14:28:21.486142+00:00"
   }
  ],
  "cases": {},
