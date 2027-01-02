@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T23:37:34.347483+00:00",
+ "generated": "2027-01-02T06:15:25.671211+00:00",
  "items": [
   {
    "id": "7ae4c2cb6f5e",
@@ -34,8 +34,8 @@
    ],
    "lang": "BM",
    "first_seen": "2027-01-01T23:37:34.347483+00:00",
-   "story": "9afa24020c7a",
-   "alerted": true
+   "alerted": true,
+   "story": "9afa24020c7a"
   },
   {
    "id": "dca97bad2a43",
@@ -164,6 +164,24 @@
    "lang": "EN",
    "first_seen": "2026-12-30T06:26:59.473619+00:00",
    "story": "a86655912399"
+  },
+  {
+   "id": "e423f0d94236",
+   "title": "Malaysia Airlines Discloses Data Breach that Lasted for 9 Years - CISO Mag",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjdjX2NvZi1nTkNLeEZ1WFlhdG9XOEJtdnJ1aDZhVmJHb2VlVmIySTN2TldYWXg2c0FzXzNycEN4Z09vQTVlOHpzTFpCZFEwZTBnUmFsYnFEaDRvd1Jfdld6NFByeXA5aHZpa0xlR0hMUEQ3TnQ3bG8zb0VNRnljdlJiN3F4dzNxaU5MUtIBkgFBVV95cUxOSnBzYkZPRmpaLXphQkh2Q0pkNXE4NlhLaHFJMmpwaEo1LTFJeUhEQnRyOGhnU2psSS01SllqSDV3NThkd3pMTjRmTmNIQ0tYVjd1ZXhRWkVtREl2cFdBWGJFSDZ1M3YyN2F5UTE5UFNjb3V4Z3h5bmtZX2xIVXJDTUd2QW4zdlMxTExJaDZYS2c5dw?oc=5",
+   "source": "CISO Mag (Google News)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-29T22:25:37+00:00",
+   "snippet": "",
+   "score": 6,
+   "reasons": [
+    "mentions Malaysia",
+    "Watchlist: malaysia airlines"
+   ],
+   "lang": "EN",
+   "first_seen": "2027-01-02T06:15:25.671211+00:00",
+   "story": "76fa69987c36"
   },
   {
    "id": "74b34ddd25e8",
@@ -533,6 +551,25 @@
    "lang": "EN",
    "first_seen": "2026-12-29T09:36:17.837078+00:00",
    "alerted": true,
+   "story": "e82e5d429aff"
+  },
+  {
+   "id": "4fa84df2220e",
+   "title": "Malaysia's Maybank says cybersecurity breach in Singapore 'localised'",
+   "url": "https://www.malaysiakini.com/news/917328-malaysias-maybank-says-cybersecurity-breach-in-singapore-localised",
+   "source": "Bing News (EN)",
+   "type": "News",
+   "trust": "Media report",
+   "date": "2026-12-28T10:02:00+00:00",
+   "snippet": "Earlier today, Malaysiakini reported that Maybank Singapore had detected the cybersecurity breach on Dec 24, a day before access to its Maybank2u website was restricted. According to the bank, it has ...",
+   "score": 9,
+   "reasons": [
+    "mentions Malaysia",
+    "Malaysian organisation",
+    "Watchlist: maybank"
+   ],
+   "lang": "EN",
+   "first_seen": "2027-01-02T06:15:25.671211+00:00",
    "story": "e82e5d429aff"
   },
   {
@@ -5802,9 +5839,9 @@
    "name": "Google News (EN)",
    "type": "News",
    "ok": true,
-   "count": 11,
+   "count": 12,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "Google News (BM)",
@@ -5812,7 +5849,7 @@
    "ok": true,
    "count": 4,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "Google News (PDPA)",
@@ -5820,15 +5857,15 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "Bing News (EN)",
    "type": "News",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "Bing News (BM)",
@@ -5836,7 +5873,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "Bing News (PDPA)",
@@ -5844,7 +5881,7 @@
    "ok": true,
    "count": 3,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "Lowyat.NET",
@@ -5852,7 +5889,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "SoyaCincau",
@@ -5860,14 +5897,14 @@
    "ok": true,
    "count": 2,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "Reddit r/malaysia",
    "type": "Reddit",
    "ok": false,
    "count": 0,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "HTTP Error 404: Not Found",
    "last_ok": "2026-11-10T17:50:33.773344+00:00"
   },
   {
@@ -5892,7 +5929,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "The Record",
@@ -5900,7 +5937,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "SecurityWeek",
@@ -5908,7 +5945,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "The Hacker News",
@@ -5916,7 +5953,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "DataBreaches.net",
@@ -5924,7 +5961,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "SOCRadar ransomware (MY)",
@@ -5932,7 +5969,7 @@
    "ok": true,
    "count": 0,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "RansomLook (MY filter)",
@@ -5940,7 +5977,7 @@
    "ok": true,
    "count": 18,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "CTI.FYI (MY filter)",
@@ -5956,7 +5993,7 @@
    "ok": true,
    "count": 34,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "ransomware.live cyberattacks (MY)",
@@ -5964,7 +6001,7 @@
    "ok": true,
    "count": 1,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "ransomware.live search: sdn bhd",
@@ -5972,7 +6009,7 @@
    "ok": true,
    "count": 8,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "ransomware.live search: berhad",
@@ -5980,7 +6017,7 @@
    "ok": true,
    "count": 7,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   },
   {
    "name": "ransomware.live search: malaysia",
@@ -5988,7 +6025,7 @@
    "ok": true,
    "count": 20,
    "error": "",
-   "last_ok": "2027-01-01T23:37:34.347483+00:00"
+   "last_ok": "2027-01-02T06:15:25.671211+00:00"
   }
  ],
  "cases": {},
